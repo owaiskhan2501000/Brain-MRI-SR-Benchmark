@@ -1,0 +1,18 @@
+{
+  "source_root": "/content/drive/MyDrive/Brain Tumor Dataset /Training",
+  "total_unique_after_exact_dedup": 1916,
+  "removed_exact_sha256": 28,
+  "removed_exact_phash": 56,
+  "corrupt_skipped": 0,
+  "sampled_total": 1916,
+  "near_dup_hamming_threshold": 6,
+  "near_dup_pairs_found": 405,
+  "unique_clusters_for_group_split": 1584,
+  "degradations_generated": [
+    "bicubic",
+    "kspace_rician",
+    "blur_rician"
+  ],
+  "rician_sigma": 5.0,
+  "blur_sigma": 1.6
+}

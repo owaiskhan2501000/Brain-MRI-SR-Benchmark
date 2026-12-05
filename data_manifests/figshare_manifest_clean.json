@@ -1,0 +1,6752 @@
+[
+ {
+  "id": "mri_0000",
+  "class": "glioma",
+  "cluster_id": "cluster_0000",
+  "source_file": "pid_MR051586_2929.png",
+  "phash": "d13e3b7469e16560",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0001",
+  "class": "glioma",
+  "cluster_id": "cluster_0001",
+  "source_file": "pid_MR049453B_1943.png",
+  "phash": "871e78c1254f663e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0002",
+  "class": "glioma",
+  "cluster_id": "cluster_0002",
+  "source_file": "pid_MR038469_2146.png",
+  "phash": "96e7693a21c69699",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0003",
+  "class": "glioma",
+  "cluster_id": "cluster_0003",
+  "source_file": "pid_MR029209E_3029.png",
+  "phash": "9eb6694b66a58c16",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0004",
+  "class": "glioma",
+  "cluster_id": "cluster_0004",
+  "source_file": "pid_101020_829.png",
+  "phash": "d0376a7e21792569",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0005",
+  "class": "glioma",
+  "cluster_id": "cluster_0005",
+  "source_file": "pid_101020_760.png",
+  "phash": "93d76c5c64619336",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0006",
+  "class": "glioma",
+  "cluster_id": "cluster_0006",
+  "source_file": "pid_MR038469_2753.png",
+  "phash": "951a1e5a3bda3949",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0007",
+  "class": "glioma",
+  "cluster_id": "cluster_0007",
+  "source_file": "pid_MR032322C_2701.png",
+  "phash": "c3346f6a70713365",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0008",
+  "class": "glioma",
+  "cluster_id": "cluster_0008",
+  "source_file": "pid_112105_864.png",
+  "phash": "851e7e687ae06927",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0009",
+  "class": "glioma",
+  "cluster_id": "cluster_0009",
+  "source_file": "pid_MR049453B_2289.png",
+  "phash": "c41f3a782de168b5",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0010",
+  "class": "glioma",
+  "cluster_id": "cluster_0010",
+  "source_file": "pid_MR049942B_2610.png",
+  "phash": "946b3f1a698c7869",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0011",
+  "class": "glioma",
+  "cluster_id": "cluster_0011",
+  "source_file": "pid_MR034997_3023.png",
+  "phash": "963c3b606c636567",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0012",
+  "class": "glioma",
+  "cluster_id": "cluster_0012",
+  "source_file": "pid_96587_906.png",
+  "phash": "95936e382f61386d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0013",
+  "class": "glioma",
+  "cluster_id": "cluster_0013",
+  "source_file": "pid_MR024780E_2349.png",
+  "phash": "c24f2f94741e723a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0014",
+  "class": "glioma",
+  "cluster_id": "cluster_0014",
+  "source_file": "pid_MR049104_2246.png",
+  "phash": "c33c3b683cb26c35",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0015",
+  "class": "glioma",
+  "cluster_id": "cluster_0015",
+  "source_file": "pid_MR024780B_2820.png",
+  "phash": "97347a6761c324ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0016",
+  "class": "glioma",
+  "cluster_id": "cluster_0016",
+  "source_file": "pid_MR029209I_2533.png",
+  "phash": "86c93e9b389dd81c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0017",
+  "class": "glioma",
+  "cluster_id": "cluster_0017",
+  "source_file": "pid_MR051796_2951.png",
+  "phash": "857e1e5e6ab82c61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0018",
+  "class": "glioma",
+  "cluster_id": "cluster_0018",
+  "source_file": "pid_MR048621B_1854.png",
+  "phash": "c7973b68642530dd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0019",
+  "class": "glioma",
+  "cluster_id": "cluster_0019",
+  "source_file": "pid_MR040240_2451.png",
+  "phash": "c51f3f4a3c916835",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0020",
+  "class": "glioma",
+  "cluster_id": "cluster_0020",
+  "source_file": "pid_MR048994_2242.png",
+  "phash": "c7386f302cb3e466",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0021",
+  "class": "glioma",
+  "cluster_id": "cluster_0021",
+  "source_file": "pid_MR048294B_2834.png",
+  "phash": "913f3a607ae16d61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0022",
+  "class": "glioma",
+  "cluster_id": "cluster_0022",
+  "source_file": "pid_MR040240C_2366.png",
+  "phash": "c2c43f9b6d99344c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0023",
+  "class": "glioma",
+  "cluster_id": "cluster_0023",
+  "source_file": "pid_MR048994B_1888.png",
+  "phash": "c73c78c13587e61c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0024",
+  "class": "glioma",
+  "cluster_id": "cluster_0024",
+  "source_file": "pid_88670_798.png",
+  "phash": "c23c2f2d3cf03cb2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0025",
+  "class": "glioma",
+  "cluster_id": "cluster_0025",
+  "source_file": "pid_MR049453B_1939.png",
+  "phash": "859c7ad2614d656d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0026",
+  "class": "glioma",
+  "cluster_id": "cluster_0026",
+  "source_file": "pid_MR029209I_2530.png",
+  "phash": "97c93a9b781c483d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0027",
+  "class": "glioma",
+  "cluster_id": "cluster_0027",
+  "source_file": "pid_MR034694_2629.png",
+  "phash": "86617a0f3d592d3c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0028",
+  "class": "glioma",
+  "cluster_id": "cluster_0028",
+  "source_file": "pid_MR049019G_2135.png",
+  "phash": "c23b3ee02dc36167",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0029",
+  "class": "glioma",
+  "cluster_id": "cluster_0014",
+  "source_file": "pid_MR049104_2245.png",
+  "phash": "c23c3b683cf26d25",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0030",
+  "class": "glioma",
+  "cluster_id": "cluster_0029",
+  "source_file": "pid_95142_900.png",
+  "phash": "850f7e7c2ad36868",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0031",
+  "class": "glioma",
+  "cluster_id": "cluster_0030",
+  "source_file": "pid_100820_749.png",
+  "phash": "c33c7c70658533f2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0032",
+  "class": "glioma",
+  "cluster_id": "cluster_0031",
+  "source_file": "pid_MR051796B_2971.png",
+  "phash": "95cb3ed83a9a2968",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0033",
+  "class": "glioma",
+  "cluster_id": "cluster_0032",
+  "source_file": "pid_97609_813.png",
+  "phash": "c36f3c34349233b3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0034",
+  "class": "glioma",
+  "cluster_id": "cluster_0033",
+  "source_file": "pid_MR037458C_2186.png",
+  "phash": "c6c4786b313967b2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0035",
+  "class": "glioma",
+  "cluster_id": "cluster_0034",
+  "source_file": "pid_95142_903.png",
+  "phash": "843f7a702bc36665",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0036",
+  "class": "glioma",
+  "cluster_id": "cluster_0035",
+  "source_file": "pid_MR032322C_2763.png",
+  "phash": "917a1f7a68696195",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0037",
+  "class": "glioma",
+  "cluster_id": "cluster_0036",
+  "source_file": "pid_100820_747.png",
+  "phash": "d32d3c7067d130c7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0038",
+  "class": "glioma",
+  "cluster_id": "cluster_0037",
+  "source_file": "pid_MR048294B_2417.png",
+  "phash": "c01d2fd83df02d78",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0039",
+  "class": "glioma",
+  "cluster_id": "cluster_0038",
+  "source_file": "pid_108479_858.png",
+  "phash": "c49b3e4a397a7861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0040",
+  "class": "glioma",
+  "cluster_id": "cluster_0039",
+  "source_file": "pid_MR049019C_2914.png",
+  "phash": "95623f1e6b783861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0041",
+  "class": "glioma",
+  "cluster_id": "cluster_0040",
+  "source_file": "pid_MR049019G_2747.png",
+  "phash": "94c30b1e0b5ffa58",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0042",
+  "class": "glioma",
+  "cluster_id": "cluster_0041",
+  "source_file": "pid_MR040240C_2512.png",
+  "phash": "c23d7b64a4c396ca",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0043",
+  "class": "glioma",
+  "cluster_id": "cluster_0042",
+  "source_file": "pid_MR026175E_2351.png",
+  "phash": "87e67a9d6d383038",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0044",
+  "class": "glioma",
+  "cluster_id": "cluster_0043",
+  "source_file": "pid_MR034694_3005.png",
+  "phash": "815e5e331e7a4b38",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0045",
+  "class": "glioma",
+  "cluster_id": "cluster_0044",
+  "source_file": "pid_MR051461_2918.png",
+  "phash": "956d7a6838e33561",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0046",
+  "class": "glioma",
+  "cluster_id": "cluster_0045",
+  "source_file": "pid_MR050687_2311.png",
+  "phash": "96693da4689363ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0047",
+  "class": "glioma",
+  "cluster_id": "cluster_0046",
+  "source_file": "pid_MR026175C_1996.png",
+  "phash": "c26b3d9570b2664b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0048",
+  "class": "glioma",
+  "cluster_id": "cluster_0047",
+  "source_file": "pid_112027_779.png",
+  "phash": "c43f6a7c21f024f3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0049",
+  "class": "glioma",
+  "cluster_id": "cluster_0048",
+  "source_file": "pid_101020_718.png",
+  "phash": "836638b13cc6e3ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0050",
+  "class": "glioma",
+  "cluster_id": "cluster_0049",
+  "source_file": "pid_MR050791B_2317.png",
+  "phash": "96c93e3e78c52c38",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0051",
+  "class": "glioma",
+  "cluster_id": "cluster_0050",
+  "source_file": "pid_MR049142_1884.png",
+  "phash": "c7c939966432c667",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0052",
+  "class": "glioma",
+  "cluster_id": "cluster_0051",
+  "source_file": "pid_MR051651_2036.png",
+  "phash": "c67c3dd3300ec66c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0053",
+  "class": "glioma",
+  "cluster_id": "cluster_0052",
+  "source_file": "pid_MR049019G_2745.png",
+  "phash": "95c42b862b5fde18",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0054",
+  "class": "glioma",
+  "cluster_id": "cluster_0053",
+  "source_file": "pid_MR033420_2816.png",
+  "phash": "954e7e687ae06139",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0055",
+  "class": "glioma",
+  "cluster_id": "cluster_0054",
+  "source_file": "pid_MR040240_2443.png",
+  "phash": "c08b3fe06d3ce436",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0056",
+  "class": "glioma",
+  "cluster_id": "cluster_0055",
+  "source_file": "pid_88670_792.png",
+  "phash": "c23d2f3430d392e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0057",
+  "class": "glioma",
+  "cluster_id": "cluster_0056",
+  "source_file": "pid_MR051586_2927.png",
+  "phash": "c03f6b706dc126d3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0058",
+  "class": "glioma",
+  "cluster_id": "cluster_0057",
+  "source_file": "pid_MR051586_2011.png",
+  "phash": "c3383cc360cfa79c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0059",
+  "class": "glioma",
+  "cluster_id": "cluster_0058",
+  "source_file": "pid_MR051586_2005.png",
+  "phash": "c23a3ce171ce638e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0060",
+  "class": "glioma",
+  "cluster_id": "cluster_0059",
+  "source_file": "pid_106494_850.png",
+  "phash": "912f3e626d686167",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0061",
+  "class": "glioma",
+  "cluster_id": "cluster_0060",
+  "source_file": "pid_MR050135B_2895.png",
+  "phash": "95623e5b6a786863",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0062",
+  "class": "glioma",
+  "cluster_id": "cluster_0061",
+  "source_file": "pid_MR048994B_2864.png",
+  "phash": "956a7a686a706967",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0063",
+  "class": "glioma",
+  "cluster_id": "cluster_0062",
+  "source_file": "pid_100820_822.png",
+  "phash": "d23c6b64e194c79a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0064",
+  "class": "glioma",
+  "cluster_id": "cluster_0063",
+  "source_file": "pid_MR029209I_2400.png",
+  "phash": "969a38cb616d6666",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0065",
+  "class": "glioma",
+  "cluster_id": "cluster_0064",
+  "source_file": "pid_MR051651_2946.png",
+  "phash": "913e7b6465d027c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0066",
+  "class": "glioma",
+  "cluster_id": "cluster_0065",
+  "source_file": "pid_MR049453_2278.png",
+  "phash": "c23d39e436c33696",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0067",
+  "class": "glioma",
+  "cluster_id": "cluster_0066",
+  "source_file": "pid_MR052550_2980.png",
+  "phash": "950f3a6a3b706969",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0068",
+  "class": "glioma",
+  "cluster_id": "cluster_0067",
+  "source_file": "pid_MR049358_2867.png",
+  "phash": "95367a726949256d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0069",
+  "class": "glioma",
+  "cluster_id": "cluster_0068",
+  "source_file": "pid_MR050687_2905.png",
+  "phash": "942b7a6d78c625c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0070",
+  "class": "glioma",
+  "cluster_id": "cluster_0069",
+  "source_file": "pid_MR048294B_2836.png",
+  "phash": "941b1e4b3afe2970",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0071",
+  "class": "glioma",
+  "cluster_id": "cluster_0070",
+  "source_file": "pid_MR040240B_2796.png",
+  "phash": "94c22b1c6bdb7839",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0072",
+  "class": "glioma",
+  "cluster_id": "cluster_0071",
+  "source_file": "pid_MR040240D_3048.png",
+  "phash": "911f5e582b783963",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0073",
+  "class": "glioma",
+  "cluster_id": "cluster_0072",
+  "source_file": "pid_MR017260F_2392.png",
+  "phash": "c64c3dd3301a736d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0074",
+  "class": "glioma",
+  "cluster_id": "cluster_0073",
+  "source_file": "pid_MR049358_2262.png",
+  "phash": "96493e0f39e4783c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0075",
+  "class": "glioma",
+  "cluster_id": "cluster_0074",
+  "source_file": "pid_MR032322C_2699.png",
+  "phash": "c33c6f6a78332562",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0076",
+  "class": "glioma",
+  "cluster_id": "cluster_0075",
+  "source_file": "pid_MR050687C_2108.png",
+  "phash": "966a6f3578e2219a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0077",
+  "class": "glioma",
+  "cluster_id": "cluster_0076",
+  "source_file": "pid_MR051796_2575.png",
+  "phash": "c43e6f7869b16164",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0078",
+  "class": "glioma",
+  "cluster_id": "cluster_0077",
+  "source_file": "pid_MR040240B_2215.png",
+  "phash": "976978b56112279b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0079",
+  "class": "glioma",
+  "cluster_id": "cluster_0078",
+  "source_file": "pid_93825_891.png",
+  "phash": "973c7a642997249b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0080",
+  "class": "glioma",
+  "cluster_id": "cluster_0079",
+  "source_file": "pid_MR054875_2102.png",
+  "phash": "c6c7689e31387339",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0081",
+  "class": "glioma",
+  "cluster_id": "cluster_0080",
+  "source_file": "pid_MR053110B_2621.png",
+  "phash": "855a7eb968e13865",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0082",
+  "class": "glioma",
+  "cluster_id": "cluster_0081",
+  "source_file": "pid_MR040240B_2453.png",
+  "phash": "c11e7a253d706637",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0083",
+  "class": "glioma",
+  "cluster_id": "cluster_0082",
+  "source_file": "pid_MR050687C_2638.png",
+  "phash": "86486f2d38e6783d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0084",
+  "class": "glioma",
+  "cluster_id": "cluster_0083",
+  "source_file": "pid_112105_745.png",
+  "phash": "c1792f643cf33186",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0085",
+  "class": "glioma",
+  "cluster_id": "cluster_0072",
+  "source_file": "pid_MR017260F_2393.png",
+  "phash": "c64c3d97301ab33d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0086",
+  "class": "glioma",
+  "cluster_id": "cluster_0084",
+  "source_file": "pid_MR048294B_2831.png",
+  "phash": "973e7ae465c124c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0087",
+  "class": "glioma",
+  "cluster_id": "cluster_0085",
+  "source_file": "pid_MR051644C_2603.png",
+  "phash": "c2c93f9e2d2e3069",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0088",
+  "class": "glioma",
+  "cluster_id": "cluster_0086",
+  "source_file": "pid_MR051644_2941.png",
+  "phash": "953c7a6065c437d3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0089",
+  "class": "glioma",
+  "cluster_id": "cluster_0087",
+  "source_file": "pid_MR032322C_2153.png",
+  "phash": "c5163b6938e3654e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0090",
+  "class": "glioma",
+  "cluster_id": "cluster_0023",
+  "source_file": "pid_MR048994B_1887.png",
+  "phash": "873c7ac13587661e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0091",
+  "class": "glioma",
+  "cluster_id": "cluster_0088",
+  "source_file": "pid_MR050135B_2303.png",
+  "phash": "97387ae169e72492",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0092",
+  "class": "glioma",
+  "cluster_id": "cluster_0089",
+  "source_file": "pid_MR029209G_2467.png",
+  "phash": "c334796c31e72696",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0093",
+  "class": "glioma",
+  "cluster_id": "cluster_0090",
+  "source_file": "pid_MR049453B_2287.png",
+  "phash": "d33c69c325d2989b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0094",
+  "class": "glioma",
+  "cluster_id": "cluster_0091",
+  "source_file": "pid_102075_838.png",
+  "phash": "967c3b6065c3a4e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0095",
+  "class": "glioma",
+  "cluster_id": "cluster_0016",
+  "source_file": "pid_MR029209I_2532.png",
+  "phash": "96c92e9b38bdc81c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0096",
+  "class": "glioma",
+  "cluster_id": "cluster_0092",
+  "source_file": "pid_106494_732.png",
+  "phash": "c26b3f94741b33c8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0097",
+  "class": "glioma",
+  "cluster_id": "cluster_0093",
+  "source_file": "pid_MR049453_2879.png",
+  "phash": "804f1f5e7ab82e61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0098",
+  "class": "glioma",
+  "cluster_id": "cluster_0094",
+  "source_file": "pid_MR039473_2713.png",
+  "phash": "86697e35703661b6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0099",
+  "class": "glioma",
+  "cluster_id": "cluster_0001",
+  "source_file": "pid_MR049453B_1942.png",
+  "phash": "871e7ac1256f6634",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0100",
+  "class": "glioma",
+  "cluster_id": "cluster_0095",
+  "source_file": "pid_MR036496B_2471.png",
+  "phash": "c2792f343d637464",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0101",
+  "class": "glioma",
+  "cluster_id": "cluster_0096",
+  "source_file": "pid_MR040240C_3042.png",
+  "phash": "916a6d69e4839e99",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0102",
+  "class": "glioma",
+  "cluster_id": "cluster_0097",
+  "source_file": "pid_MR051461_2340.png",
+  "phash": "c29e6f68396d3164",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0103",
+  "class": "glioma",
+  "cluster_id": "cluster_0098",
+  "source_file": "pid_MR050135B_1953.png",
+  "phash": "c3cb3d9c343e3330",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0104",
+  "class": "glioma",
+  "cluster_id": "cluster_0099",
+  "source_file": "pid_MR051651B_2584.png",
+  "phash": "853a7a6171c76566",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0105",
+  "class": "glioma",
+  "cluster_id": "cluster_0100",
+  "source_file": "pid_MR048621B_1858.png",
+  "phash": "c4943bdb356d206d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0106",
+  "class": "glioma",
+  "cluster_id": "cluster_0101",
+  "source_file": "pid_MR037458B_2703.png",
+  "phash": "96693e3960b67166",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0107",
+  "class": "glioma",
+  "cluster_id": "cluster_0019",
+  "source_file": "pid_MR040240_2452.png",
+  "phash": "c51f3f4a38c97825",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0108",
+  "class": "glioma",
+  "cluster_id": "cluster_0102",
+  "source_file": "pid_MR048994_1870.png",
+  "phash": "9794784b216d6736",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0109",
+  "class": "glioma",
+  "cluster_id": "cluster_0103",
+  "source_file": "pid_MR039473B_2784.png",
+  "phash": "d40b3ef9297e2960",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0110",
+  "class": "glioma",
+  "cluster_id": "cluster_0104",
+  "source_file": "pid_MR049942B_2993.png",
+  "phash": "957a1f2a3ae26968",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0111",
+  "class": "glioma",
+  "cluster_id": "cluster_0105",
+  "source_file": "pid_MR029209I_2398.png",
+  "phash": "969638cb6169636d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0112",
+  "class": "glioma",
+  "cluster_id": "cluster_0106",
+  "source_file": "pid_MR038469_2686.png",
+  "phash": "96693e2f29857869",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0113",
+  "class": "glioma",
+  "cluster_id": "cluster_0025",
+  "source_file": "pid_MR049453B_1940.png",
+  "phash": "859e7ac2254d656d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0114",
+  "class": "glioma",
+  "cluster_id": "cluster_0107",
+  "source_file": "pid_MR053110E_2738.png",
+  "phash": "952f7a6869e02c67",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0115",
+  "class": "glioma",
+  "cluster_id": "cluster_0108",
+  "source_file": "pid_MR033389B_3036.png",
+  "phash": "900b575d1adb187e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0116",
+  "class": "glioma",
+  "cluster_id": "cluster_0109",
+  "source_file": "pid_MR037458C_2190.png",
+  "phash": "c3c63c93714c27b9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0117",
+  "class": "glioma",
+  "cluster_id": "cluster_0110",
+  "source_file": "pid_MR051586_2926.png",
+  "phash": "c03f6f6034c336ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0118",
+  "class": "glioma",
+  "cluster_id": "cluster_0111",
+  "source_file": "pid_MR029209I_3060.png",
+  "phash": "956d1e423d783965",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0119",
+  "class": "glioma",
+  "cluster_id": "cluster_0112",
+  "source_file": "pid_MR049242C_2645.png",
+  "phash": "c2c12f8f6d3c316c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0120",
+  "class": "glioma",
+  "cluster_id": "cluster_0113",
+  "source_file": "pid_MR051586_2546.png",
+  "phash": "976878b570c66396",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0121",
+  "class": "glioma",
+  "cluster_id": "cluster_0114",
+  "source_file": "pid_MR049019G_2676.png",
+  "phash": "c51a6ee53cf43033",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0122",
+  "class": "glioma",
+  "cluster_id": "cluster_0115",
+  "source_file": "pid_88670_866.png",
+  "phash": "c23f2d7a34693661",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0123",
+  "class": "glioma",
+  "cluster_id": "cluster_0116",
+  "source_file": "pid_MR049358_1901.png",
+  "phash": "97967a69696d2530",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0124",
+  "class": "glioma",
+  "cluster_id": "cluster_0117",
+  "source_file": "pid_90284_804.png",
+  "phash": "d22d2f3c39663463",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0125",
+  "class": "glioma",
+  "cluster_id": "cluster_0118",
+  "source_file": "pid_MR051644_2565.png",
+  "phash": "c73c3b2924e73893",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0126",
+  "class": "glioma",
+  "cluster_id": "cluster_0119",
+  "source_file": "pid_MR033389B_2490.png",
+  "phash": "d31c2e783c916979",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0127",
+  "class": "glioma",
+  "cluster_id": "cluster_0120",
+  "source_file": "pid_MR049453_2880.png",
+  "phash": "811e1f7e7a382c63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0128",
+  "class": "glioma",
+  "cluster_id": "cluster_0121",
+  "source_file": "pid_MR051586_2342.png",
+  "phash": "9769382570c5e2b7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0129",
+  "class": "glioma",
+  "cluster_id": "cluster_0122",
+  "source_file": "pid_88670_865.png",
+  "phash": "c03f2d6836cdb247",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0130",
+  "class": "glioma",
+  "cluster_id": "cluster_0123",
+  "source_file": "pid_107747_853.png",
+  "phash": "956a3a6860b565e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0131",
+  "class": "glioma",
+  "cluster_id": "cluster_0124",
+  "source_file": "pid_MR017260F_2386.png",
+  "phash": "c39b3dcc348c3339",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0132",
+  "class": "glioma",
+  "cluster_id": "cluster_0125",
+  "source_file": "pid_MR048994B_1891.png",
+  "phash": "863c39c3678e9e38",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0133",
+  "class": "glioma",
+  "cluster_id": "cluster_0126",
+  "source_file": "pid_MR050791B_1977.png",
+  "phash": "90e76e3a61c5b698",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0134",
+  "class": "glioma",
+  "cluster_id": "cluster_0127",
+  "source_file": "pid_100416_821.png",
+  "phash": "c41d6b3e61697c25",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0135",
+  "class": "glioma",
+  "cluster_id": "cluster_0128",
+  "source_file": "pid_MR033420_2486.png",
+  "phash": "c03f2f786d343561",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0136",
+  "class": "glioma",
+  "cluster_id": "cluster_0129",
+  "source_file": "pid_MR040240_2789.png",
+  "phash": "95da2e523bcc603d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0137",
+  "class": "glioma",
+  "cluster_id": "cluster_0130",
+  "source_file": "pid_MR038469_2149.png",
+  "phash": "97c3381f653c2669",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0138",
+  "class": "glioma",
+  "cluster_id": "cluster_0058",
+  "source_file": "pid_MR051586_2007.png",
+  "phash": "c23a3de131c7668e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0139",
+  "class": "glioma",
+  "cluster_id": "cluster_0131",
+  "source_file": "pid_103148_766.png",
+  "phash": "86693e3d68e63163",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0140",
+  "class": "glioma",
+  "cluster_id": "cluster_0132",
+  "source_file": "pid_MR036496B_2473.png",
+  "phash": "c26c3f692db67068",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0141",
+  "class": "glioma",
+  "cluster_id": "cluster_0133",
+  "source_file": "pid_MR050791B_2318.png",
+  "phash": "96611b7a2d19687d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0142",
+  "class": "glioma",
+  "cluster_id": "cluster_0134",
+  "source_file": "pid_MR054683_2631.png",
+  "phash": "d6682f3f78e03c24",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0143",
+  "class": "glioma",
+  "cluster_id": "cluster_0135",
+  "source_file": "pid_MR039473_2776.png",
+  "phash": "915a1f6a3aec2939",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0144",
+  "class": "glioma",
+  "cluster_id": "cluster_0001",
+  "source_file": "pid_MR049019C_1984.png",
+  "phash": "971a78c1654f6738",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0145",
+  "class": "glioma",
+  "cluster_id": "cluster_0136",
+  "source_file": "pid_MR034997_2112.png",
+  "phash": "ce6e39b171c63618",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0146",
+  "class": "glioma",
+  "cluster_id": "cluster_0137",
+  "source_file": "pid_MR036496B_2227.png",
+  "phash": "c31c3de1723ec370",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0147",
+  "class": "glioma",
+  "cluster_id": "cluster_0138",
+  "source_file": "pid_MR048994_2853.png",
+  "phash": "966d3a6a65c16566",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0148",
+  "class": "glioma",
+  "cluster_id": "cluster_0139",
+  "source_file": "pid_MR040240_2205.png",
+  "phash": "876a78853196667b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0149",
+  "class": "glioma",
+  "cluster_id": "cluster_0140",
+  "source_file": "pid_MR051644_2560.png",
+  "phash": "87787a2565936696",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0150",
+  "class": "glioma",
+  "cluster_id": "cluster_0141",
+  "source_file": "pid_MR040240B_2798.png",
+  "phash": "91ce3b1d6b396861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0151",
+  "class": "glioma",
+  "cluster_id": "cluster_0142",
+  "source_file": "pid_MR024780G_2285.png",
+  "phash": "85ca6a9d3de43c38",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0152",
+  "class": "glioma",
+  "cluster_id": "cluster_0143",
+  "source_file": "pid_MR052585B_2081.png",
+  "phash": "c3312d3c34c7729e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0153",
+  "class": "glioma",
+  "cluster_id": "cluster_0097",
+  "source_file": "pid_MR051461_2339.png",
+  "phash": "c29e2f783d613564",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0154",
+  "class": "glioma",
+  "cluster_id": "cluster_0144",
+  "source_file": "pid_MR048994B_2861.png",
+  "phash": "957a7e6268606367",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0155",
+  "class": "glioma",
+  "cluster_id": "cluster_0145",
+  "source_file": "pid_MR039473_2778.png",
+  "phash": "815a5f3b3ae83938",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0156",
+  "class": "glioma",
+  "cluster_id": "cluster_0146",
+  "source_file": "pid_MR040240D_2374.png",
+  "phash": "c7a63a4b79916199",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0157",
+  "class": "glioma",
+  "cluster_id": "cluster_0147",
+  "source_file": "pid_112105_744.png",
+  "phash": "c13b3b646ce670c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0158",
+  "class": "glioma",
+  "cluster_id": "cluster_0044",
+  "source_file": "pid_MR051461_2920.png",
+  "phash": "95297a6c28e33567",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0159",
+  "class": "glioma",
+  "cluster_id": "cluster_0148",
+  "source_file": "pid_MR049242C_2641.png",
+  "phash": "c2d42d5b3c6d31e4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0160",
+  "class": "glioma",
+  "cluster_id": "cluster_0149",
+  "source_file": "pid_MR038469_2756.png",
+  "phash": "957b3e4a39782949",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0161",
+  "class": "glioma",
+  "cluster_id": "cluster_0150",
+  "source_file": "pid_101020_828.png",
+  "phash": "d0374b7a2d5b2561",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0162",
+  "class": "glioma",
+  "cluster_id": "cluster_0151",
+  "source_file": "pid_MR053110B_2091.png",
+  "phash": "97873a1a6169666d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0163",
+  "class": "glioma",
+  "cluster_id": "cluster_0068",
+  "source_file": "pid_MR050687_2904.png",
+  "phash": "946f7a6d68c125c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0164",
+  "class": "glioma",
+  "cluster_id": "cluster_0152",
+  "source_file": "pid_100820_717.png",
+  "phash": "939e7ec861693325",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0165",
+  "class": "glioma",
+  "cluster_id": "cluster_0153",
+  "source_file": "pid_112105_784.png",
+  "phash": "c53a7aa5619393c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0166",
+  "class": "glioma",
+  "cluster_id": "cluster_0154",
+  "source_file": "pid_MR037458C_2727.png",
+  "phash": "c3382f2d3c957872",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0167",
+  "class": "glioma",
+  "cluster_id": "cluster_0155",
+  "source_file": "pid_MR053110E_2741.png",
+  "phash": "c33e69e065c994ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0168",
+  "class": "glioma",
+  "cluster_id": "cluster_0156",
+  "source_file": "pid_MR033389B_2344.png",
+  "phash": "96967959616d6661",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0169",
+  "class": "glioma",
+  "cluster_id": "cluster_0157",
+  "source_file": "pid_MR051796B_2588.png",
+  "phash": "c01f3b686df26561",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0170",
+  "class": "glioma",
+  "cluster_id": "cluster_0158",
+  "source_file": "pid_MR049453_2274.png",
+  "phash": "c23f3c616db433e0",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0171",
+  "class": "glioma",
+  "cluster_id": "cluster_0159",
+  "source_file": "pid_MR051644_2943.png",
+  "phash": "c33e6be025c33699",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0172",
+  "class": "glioma",
+  "cluster_id": "cluster_0160",
+  "source_file": "pid_MR034997_3027.png",
+  "phash": "957a1f6b6a186169",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0173",
+  "class": "glioma",
+  "cluster_id": "cluster_0161",
+  "source_file": "pid_97609_815.png",
+  "phash": "c36b3e2474993333",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0174",
+  "class": "glioma",
+  "cluster_id": "cluster_0162",
+  "source_file": "pid_MR048621B_2839.png",
+  "phash": "942f3a686b786563",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0175",
+  "class": "glioma",
+  "cluster_id": "cluster_0163",
+  "source_file": "pid_MR038469_2147.png",
+  "phash": "86e6781961b6b659",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0176",
+  "class": "glioma",
+  "cluster_id": "cluster_0164",
+  "source_file": "pid_MR024780D_2145.png",
+  "phash": "d3cb3f9c603c2670",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0177",
+  "class": "glioma",
+  "cluster_id": "cluster_0165",
+  "source_file": "pid_102075_837.png",
+  "phash": "d33479e124c3369e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0178",
+  "class": "glioma",
+  "cluster_id": "cluster_0166",
+  "source_file": "pid_MR048994_2438.png",
+  "phash": "c67939613186f273",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0179",
+  "class": "glioma",
+  "cluster_id": "cluster_0167",
+  "source_file": "pid_103148_765.png",
+  "phash": "86683e3d6ce23749",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0180",
+  "class": "glioma",
+  "cluster_id": "cluster_0168",
+  "source_file": "pid_MR050135B_2899.png",
+  "phash": "855a3e793a706b2c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0181",
+  "class": "glioma",
+  "cluster_id": "cluster_0169",
+  "source_file": "pid_MR040240C_2368.png",
+  "phash": "c2cb2f8c399c64da",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0182",
+  "class": "glioma",
+  "cluster_id": "cluster_0170",
+  "source_file": "pid_MR033420_2232.png",
+  "phash": "c49c3bd2794b644d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0183",
+  "class": "glioma",
+  "cluster_id": "cluster_0171",
+  "source_file": "pid_MR017260F_2529.png",
+  "phash": "863a7be461c32ce6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0184",
+  "class": "glioma",
+  "cluster_id": "cluster_0172",
+  "source_file": "pid_MR051651B_2958.png",
+  "phash": "956a7a6461b167c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0185",
+  "class": "glioma",
+  "cluster_id": "cluster_0173",
+  "source_file": "pid_MR039473B_2717.png",
+  "phash": "c31c7a483df16d61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0186",
+  "class": "glioma",
+  "cluster_id": "cluster_0174",
+  "source_file": "pid_MR050791B_1980.png",
+  "phash": "87d27b0f386d64c8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0187",
+  "class": "glioma",
+  "cluster_id": "cluster_0175",
+  "source_file": "pid_MR051644_2554.png",
+  "phash": "967968e527929a8b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0188",
+  "class": "glioma",
+  "cluster_id": "cluster_0176",
+  "source_file": "pid_MR049142_1882.png",
+  "phash": "c7c8399d34726633",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0189",
+  "class": "glioma",
+  "cluster_id": "cluster_0177",
+  "source_file": "pid_MR049104_2857.png",
+  "phash": "915a1f597a726961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0190",
+  "class": "glioma",
+  "cluster_id": "cluster_0178",
+  "source_file": "pid_MR040240C_2367.png",
+  "phash": "c2c63f99699c34c9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0191",
+  "class": "glioma",
+  "cluster_id": "cluster_0179",
+  "source_file": "pid_MR034694_2093.png",
+  "phash": "c2c22f8f3c9c7478",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0192",
+  "class": "glioma",
+  "cluster_id": "cluster_0180",
+  "source_file": "pid_MR036496B_2470.png",
+  "phash": "c26d2f306c727473",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0193",
+  "class": "glioma",
+  "cluster_id": "cluster_0181",
+  "source_file": "pid_MR048994B_1890.png",
+  "phash": "c63c39c365cec698",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0194",
+  "class": "glioma",
+  "cluster_id": "cluster_0182",
+  "source_file": "pid_MR051644C_2991.png",
+  "phash": "956e3e186b693c61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0195",
+  "class": "glioma",
+  "cluster_id": "cluster_0183",
+  "source_file": "pid_95142_898.png",
+  "phash": "95065ff438d84a7a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0196",
+  "class": "glioma",
+  "cluster_id": "cluster_0184",
+  "source_file": "pid_MR048944_2433.png",
+  "phash": "c6693e6134a6c39e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0197",
+  "class": "glioma",
+  "cluster_id": "cluster_0126",
+  "source_file": "pid_MR050791B_1976.png",
+  "phash": "90a67e3861c7b699",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0198",
+  "class": "glioma",
+  "cluster_id": "cluster_0185",
+  "source_file": "pid_MR036496B_2805.png",
+  "phash": "90355a3c6b783c67",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0199",
+  "class": "glioma",
+  "cluster_id": "cluster_0186",
+  "source_file": "pid_MR052550_2975.png",
+  "phash": "95257a3b2b683c63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0200",
+  "class": "glioma",
+  "cluster_id": "cluster_0187",
+  "source_file": "pid_MR024780D_2680.png",
+  "phash": "96693e6e79946161",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0201",
+  "class": "glioma",
+  "cluster_id": "cluster_0188",
+  "source_file": "pid_MR052550_2592.png",
+  "phash": "96693e2e39c77031",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0202",
+  "class": "glioma",
+  "cluster_id": "cluster_0189",
+  "source_file": "pid_MR029209I_3057.png",
+  "phash": "c1963f4b34696176",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0203",
+  "class": "glioma",
+  "cluster_id": "cluster_0190",
+  "source_file": "pid_MR038469_2151.png",
+  "phash": "c6c73999717c3324",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0204",
+  "class": "glioma",
+  "cluster_id": "cluster_0038",
+  "source_file": "pid_108479_857.png",
+  "phash": "c49b1e58397a7961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0205",
+  "class": "glioma",
+  "cluster_id": "cluster_0191",
+  "source_file": "pid_MR050687_1968.png",
+  "phash": "969e794b346d2331",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0206",
+  "class": "glioma",
+  "cluster_id": "cluster_0192",
+  "source_file": "pid_MR026175E_2350.png",
+  "phash": "87677b9c6819263a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0207",
+  "class": "glioma",
+  "cluster_id": "cluster_0193",
+  "source_file": "pid_MR049453B_2288.png",
+  "phash": "c41f7a702da564a7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0208",
+  "class": "glioma",
+  "cluster_id": "cluster_0194",
+  "source_file": "pid_MR051461_2921.png",
+  "phash": "97617a6c68336566",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0209",
+  "class": "glioma",
+  "cluster_id": "cluster_0195",
+  "source_file": "pid_MR026175E_2505.png",
+  "phash": "c26d3d3632c263d9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0210",
+  "class": "glioma",
+  "cluster_id": "cluster_0196",
+  "source_file": "pid_MR040240B_2799.png",
+  "phash": "915b3a7d6a782c61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0211",
+  "class": "glioma",
+  "cluster_id": "cluster_0197",
+  "source_file": "pid_MR029209I_2537.png",
+  "phash": "96493c5a2d783975",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0212",
+  "class": "glioma",
+  "cluster_id": "cluster_0198",
+  "source_file": "pid_MR049453_1919.png",
+  "phash": "976a78a561966798",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0213",
+  "class": "glioma",
+  "cluster_id": "cluster_0199",
+  "source_file": "pid_MR029209G_2221.png",
+  "phash": "973878e1619666ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0214",
+  "class": "glioma",
+  "cluster_id": "cluster_0200",
+  "source_file": "pid_MR040240B_2211.png",
+  "phash": "874b3ab5701627f2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0215",
+  "class": "glioma",
+  "cluster_id": "cluster_0201",
+  "source_file": "pid_112105_785.png",
+  "phash": "c53b7e64619332c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0216",
+  "class": "glioma",
+  "cluster_id": "cluster_0202",
+  "source_file": "pid_MR049453B_1944.png",
+  "phash": "973c78e1250f669c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0217",
+  "class": "glioma",
+  "cluster_id": "cluster_0203",
+  "source_file": "pid_101384_835.png",
+  "phash": "943f6a3c63702d63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0218",
+  "class": "glioma",
+  "cluster_id": "cluster_0204",
+  "source_file": "pid_MR054683_2097.png",
+  "phash": "c4323b693ce4338f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0219",
+  "class": "glioma",
+  "cluster_id": "cluster_0205",
+  "source_file": "pid_MR049358_1903.png",
+  "phash": "96967ac9304d656d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0220",
+  "class": "glioma",
+  "cluster_id": "cluster_0206",
+  "source_file": "pid_MR048994_2849.png",
+  "phash": "956a3e6a39e36125",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0221",
+  "class": "glioma",
+  "cluster_id": "cluster_0207",
+  "source_file": "pid_MR048944_2430.png",
+  "phash": "c6683f78e0c633c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0222",
+  "class": "glioma",
+  "cluster_id": "cluster_0208",
+  "source_file": "pid_MR048294_2407.png",
+  "phash": "c39d2fd8388be149",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0223",
+  "class": "glioma",
+  "cluster_id": "cluster_0209",
+  "source_file": "pid_100416_820.png",
+  "phash": "c03d2b7a3d696465",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0224",
+  "class": "glioma",
+  "cluster_id": "cluster_0195",
+  "source_file": "pid_MR026175E_2504.png",
+  "phash": "c26d3d3632c329cb",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0225",
+  "class": "glioma",
+  "cluster_id": "cluster_0210",
+  "source_file": "pid_MR040240D_2377.png",
+  "phash": "87cc3a9b61d0672d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0226",
+  "class": "glioma",
+  "cluster_id": "cluster_0211",
+  "source_file": "pid_MR048294_2404.png",
+  "phash": "c19f2ed83949316d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0227",
+  "class": "glioma",
+  "cluster_id": "cluster_0212",
+  "source_file": "pid_MR048297_2824.png",
+  "phash": "9634694365dba4dc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0228",
+  "class": "glioma",
+  "cluster_id": "cluster_0213",
+  "source_file": "pid_MR053110B_2087.png",
+  "phash": "97973a1b61686726",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0229",
+  "class": "glioma",
+  "cluster_id": "cluster_0100",
+  "source_file": "pid_MR048621B_1857.png",
+  "phash": "c4943adb316d646d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0230",
+  "class": "glioma",
+  "cluster_id": "cluster_0214",
+  "source_file": "pid_MR040240C_2369.png",
+  "phash": "c4c93fcc39b4649a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0231",
+  "class": "glioma",
+  "cluster_id": "cluster_0215",
+  "source_file": "pid_MR047953C_2085.png",
+  "phash": "85993bda784f2529",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0232",
+  "class": "glioma",
+  "cluster_id": "cluster_0199",
+  "source_file": "pid_MR029209G_2220.png",
+  "phash": "973878e1618667ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0233",
+  "class": "glioma",
+  "cluster_id": "cluster_0056",
+  "source_file": "pid_MR051586_2928.png",
+  "phash": "c03e2b746dc126f3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0234",
+  "class": "glioma",
+  "cluster_id": "cluster_0216",
+  "source_file": "pid_MR049142_2249.png",
+  "phash": "c24d3be43d38e433",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0235",
+  "class": "glioma",
+  "cluster_id": "cluster_0217",
+  "source_file": "pid_MR049453B_2298.png",
+  "phash": "851f7aa129a567a6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0236",
+  "class": "glioma",
+  "cluster_id": "cluster_0218",
+  "source_file": "pid_MR039473B_2720.png",
+  "phash": "951f3a5838f06979",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0237",
+  "class": "glioma",
+  "cluster_id": "cluster_0219",
+  "source_file": "pid_92897_808.png",
+  "phash": "c23c2f3469b67466",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0238",
+  "class": "glioma",
+  "cluster_id": "cluster_0220",
+  "source_file": "pid_MR050135B_1958.png",
+  "phash": "c2d22f4f3ccd303c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0239",
+  "class": "glioma",
+  "cluster_id": "cluster_0221",
+  "source_file": "pid_MR050791B_2912.png",
+  "phash": "d02f3a4a397c3365",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0240",
+  "class": "glioma",
+  "cluster_id": "cluster_0222",
+  "source_file": "pid_MR040240B_2462.png",
+  "phash": "851f6a5f69156865",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0241",
+  "class": "glioma",
+  "cluster_id": "cluster_0208",
+  "source_file": "pid_MR048294_2406.png",
+  "phash": "c19d2fd839cb6149",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0242",
+  "class": "glioma",
+  "cluster_id": "cluster_0223",
+  "source_file": "pid_102075_724.png",
+  "phash": "973c7af029c334c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0243",
+  "class": "glioma",
+  "cluster_id": "cluster_0224",
+  "source_file": "pid_MR051644C_2607.png",
+  "phash": "c2d83d363c697466",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0244",
+  "class": "glioma",
+  "cluster_id": "cluster_0225",
+  "source_file": "pid_MR040240_2794.png",
+  "phash": "905a3f7029f96867",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0245",
+  "class": "glioma",
+  "cluster_id": "cluster_0226",
+  "source_file": "pid_98889_915.png",
+  "phash": "859f7e6862396165",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0246",
+  "class": "glioma",
+  "cluster_id": "cluster_0227",
+  "source_file": "pid_MR029209E_2658.png",
+  "phash": "d2693f0e39693435",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0247",
+  "class": "glioma",
+  "cluster_id": "cluster_0228",
+  "source_file": "pid_MR050791B_2908.png",
+  "phash": "d2363b6834e17467",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0248",
+  "class": "glioma",
+  "cluster_id": "cluster_0229",
+  "source_file": "pid_MR048294_2545.png",
+  "phash": "956a3a466a69396d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0249",
+  "class": "glioma",
+  "cluster_id": "cluster_0230",
+  "source_file": "pid_MR037458C_2188.png",
+  "phash": "c6c67899316d65b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0250",
+  "class": "meningioma",
+  "cluster_id": "cluster_0231",
+  "source_file": "pid_101127_462.png",
+  "phash": "943d5a70699a7969",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0251",
+  "class": "meningioma",
+  "cluster_id": "cluster_0232",
+  "source_file": "pid_108590_114.png",
+  "phash": "cb693896329bc72c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0252",
+  "class": "meningioma",
+  "cluster_id": "cluster_0233",
+  "source_file": "pid_114359_404.png",
+  "phash": "c33f6e603cb33134",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0253",
+  "class": "meningioma",
+  "cluster_id": "cluster_0234",
+  "source_file": "pid_101016_11.png",
+  "phash": "c12f2ed139c67299",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0254",
+  "class": "meningioma",
+  "cluster_id": "cluster_0235",
+  "source_file": "pid_112648_152.png",
+  "phash": "c0c12f9e3c7e2639",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0255",
+  "class": "meningioma",
+  "cluster_id": "cluster_0236",
+  "source_file": "pid_101016_224.png",
+  "phash": "c33d2f2466d319c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0256",
+  "class": "meningioma",
+  "cluster_id": "cluster_0237",
+  "source_file": "pid_107494_100.png",
+  "phash": "c2633b3c6d6630b3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0257",
+  "class": "meningioma",
+  "cluster_id": "cluster_0238",
+  "source_file": "pid_114417_656.png",
+  "phash": "d4086b7f20f636d1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0258",
+  "class": "meningioma",
+  "cluster_id": "cluster_0239",
+  "source_file": "pid_106720_80.png",
+  "phash": "c42d6b9234cb63cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0259",
+  "class": "meningioma",
+  "cluster_id": "cluster_0240",
+  "source_file": "pid_102714_481.png",
+  "phash": "d03f6a6469960fd2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0260",
+  "class": "meningioma",
+  "cluster_id": "cluster_0241",
+  "source_file": "pid_108550_332.png",
+  "phash": "877a6eb168a68693",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0261",
+  "class": "meningioma",
+  "cluster_id": "cluster_0242",
+  "source_file": "pid_104167_506.png",
+  "phash": "d23f2f7035c086cb",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0262",
+  "class": "meningioma",
+  "cluster_id": "cluster_0243",
+  "source_file": "pid_102818_487.png",
+  "phash": "d40f7a7c2a6161e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0263",
+  "class": "meningioma",
+  "cluster_id": "cluster_0244",
+  "source_file": "pid_111696_596.png",
+  "phash": "841f5efc3a6069e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0264",
+  "class": "meningioma",
+  "cluster_id": "cluster_0245",
+  "source_file": "pid_102818_488.png",
+  "phash": "d50f7a7c29666960",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0265",
+  "class": "meningioma",
+  "cluster_id": "cluster_0246",
+  "source_file": "pid_97607_664.png",
+  "phash": "946b3e616db027e2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0266",
+  "class": "meningioma",
+  "cluster_id": "cluster_0247",
+  "source_file": "pid_102985_35.png",
+  "phash": "876e38b56096659b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0267",
+  "class": "meningioma",
+  "cluster_id": "cluster_0248",
+  "source_file": "pid_112062_368.png",
+  "phash": "c2643d7331d2a6ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0268",
+  "class": "meningioma",
+  "cluster_id": "cluster_0249",
+  "source_file": "pid_106665_78.png",
+  "phash": "96683987649ea799",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0269",
+  "class": "meningioma",
+  "cluster_id": "cluster_0250",
+  "source_file": "pid_99308_205.png",
+  "phash": "976c78b16596334a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0270",
+  "class": "meningioma",
+  "cluster_id": "cluster_0251",
+  "source_file": "pid_114359_171.png",
+  "phash": "933e6ce131966669",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0271",
+  "class": "meningioma",
+  "cluster_id": "cluster_0252",
+  "source_file": "pid_113805_394.png",
+  "phash": "97687a2568c56796",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0272",
+  "class": "meningioma",
+  "cluster_id": "cluster_0253",
+  "source_file": "pid_99815_705.png",
+  "phash": "853e78616b938c9d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0273",
+  "class": "meningioma",
+  "cluster_id": "cluster_0254",
+  "source_file": "pid_108945_116.png",
+  "phash": "c26d3db53092639b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0274",
+  "class": "meningioma",
+  "cluster_id": "cluster_0255",
+  "source_file": "pid_99308_440.png",
+  "phash": "c3346b0f7c2d7c21",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0275",
+  "class": "meningioma",
+  "cluster_id": "cluster_0256",
+  "source_file": "pid_104281_52.png",
+  "phash": "d23c2de065c7368e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0276",
+  "class": "meningioma",
+  "cluster_id": "cluster_0257",
+  "source_file": "pid_97943_679.png",
+  "phash": "957a2e3178e561e4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0277",
+  "class": "meningioma",
+  "cluster_id": "cluster_0258",
+  "source_file": "pid_107248_555.png",
+  "phash": "d0256a7f29f86d30",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0278",
+  "class": "meningioma",
+  "cluster_id": "cluster_0259",
+  "source_file": "pid_99288_696.png",
+  "phash": "946b3f5a396a212d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0279",
+  "class": "meningioma",
+  "cluster_id": "cluster_0260",
+  "source_file": "pid_107494_321.png",
+  "phash": "c23d2f3464b433b3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0280",
+  "class": "meningioma",
+  "cluster_id": "cluster_0261",
+  "source_file": "pid_97737_181.png",
+  "phash": "967b6984657a8639",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0281",
+  "class": "meningioma",
+  "cluster_id": "cluster_0262",
+  "source_file": "pid_53669_3030.png",
+  "phash": "d09d3f493c397261",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0282",
+  "class": "meningioma",
+  "cluster_id": "cluster_0263",
+  "source_file": "pid_104281_276.png",
+  "phash": "976a6f39649230e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0283",
+  "class": "meningioma",
+  "cluster_id": "cluster_0264",
+  "source_file": "pid_98241_428.png",
+  "phash": "c3342f6b3c31396c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0284",
+  "class": "meningioma",
+  "cluster_id": "cluster_0265",
+  "source_file": "pid_99162_693.png",
+  "phash": "c03f6e38697c25e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0285",
+  "class": "meningioma",
+  "cluster_id": "cluster_0266",
+  "source_file": "pid_103673_260.png",
+  "phash": "c08f1fd85a9eca2a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0286",
+  "class": "meningioma",
+  "cluster_id": "cluster_0267",
+  "source_file": "pid_100572_7.png",
+  "phash": "d1c37e8e3d396460",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0287",
+  "class": "meningioma",
+  "cluster_id": "cluster_0268",
+  "source_file": "pid_106720_85.png",
+  "phash": "863c6bc2b48fc36c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0288",
+  "class": "meningioma",
+  "cluster_id": "cluster_0269",
+  "source_file": "pid_113554_634.png",
+  "phash": "953b7e7829e1212d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0289",
+  "class": "meningioma",
+  "cluster_id": "cluster_0270",
+  "source_file": "pid_103673_39.png",
+  "phash": "d17e1b243c642de3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0290",
+  "class": "meningioma",
+  "cluster_id": "cluster_0271",
+  "source_file": "pid_106442_295.png",
+  "phash": "da65383170c6e6e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0291",
+  "class": "meningioma",
+  "cluster_id": "cluster_0272",
+  "source_file": "pid_109968_580.png",
+  "phash": "97397a466961616e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0292",
+  "class": "meningioma",
+  "cluster_id": "cluster_0273",
+  "source_file": "pid_113435_155.png",
+  "phash": "963a6ae56186769a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0293",
+  "class": "meningioma",
+  "cluster_id": "cluster_0274",
+  "source_file": "pid_111366_129.png",
+  "phash": "9767681c61d6a798",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0294",
+  "class": "meningioma",
+  "cluster_id": "cluster_0275",
+  "source_file": "pid_102675_478.png",
+  "phash": "973c7a6069c36c96",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0295",
+  "class": "meningioma",
+  "cluster_id": "cluster_0276",
+  "source_file": "pid_111366_131.png",
+  "phash": "97627aa46192a7ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0296",
+  "class": "meningioma",
+  "cluster_id": "cluster_0277",
+  "source_file": "pid_106665_533.png",
+  "phash": "943e3b60698764e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0297",
+  "class": "meningioma",
+  "cluster_id": "cluster_0278",
+  "source_file": "pid_103925_261.png",
+  "phash": "900f7a693bf26d30",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0298",
+  "class": "meningioma",
+  "cluster_id": "cluster_0279",
+  "source_file": "pid_97943_676.png",
+  "phash": "946b3b30656167e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0299",
+  "class": "meningioma",
+  "cluster_id": "cluster_0280",
+  "source_file": "pid_112062_604.png",
+  "phash": "853e7ae16b352496",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0300",
+  "class": "meningioma",
+  "cluster_id": "cluster_0281",
+  "source_file": "pid_108514_106.png",
+  "phash": "c2383de3249b63ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0301",
+  "class": "meningioma",
+  "cluster_id": "cluster_0282",
+  "source_file": "pid_104167_273.png",
+  "phash": "c02f3f383cf06762",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0302",
+  "class": "meningioma",
+  "cluster_id": "cluster_0283",
+  "source_file": "pid_113971_641.png",
+  "phash": "d0952bda3d4bf029",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0303",
+  "class": "meningioma",
+  "cluster_id": "cluster_0284",
+  "source_file": "pid_106914_314.png",
+  "phash": "93653c6371e66392",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0304",
+  "class": "meningioma",
+  "cluster_id": "cluster_0285",
+  "source_file": "pid_103925_265.png",
+  "phash": "956c6e1939e439b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0305",
+  "class": "meningioma",
+  "cluster_id": "cluster_0286",
+  "source_file": "pid_102714_28.png",
+  "phash": "96267af969076760",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0306",
+  "class": "meningioma",
+  "cluster_id": "cluster_0287",
+  "source_file": "pid_105555_285.png",
+  "phash": "c7343b6a68376968",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0307",
+  "class": "meningioma",
+  "cluster_id": "cluster_0288",
+  "source_file": "pid_114359_402.png",
+  "phash": "c33d686434b3b2e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0308",
+  "class": "meningioma",
+  "cluster_id": "cluster_0289",
+  "source_file": "pid_102446_476.png",
+  "phash": "956a3e7861782d63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0309",
+  "class": "meningioma",
+  "cluster_id": "cluster_0290",
+  "source_file": "pid_112252_607.png",
+  "phash": "957a3e606a656965",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0310",
+  "class": "meningioma",
+  "cluster_id": "cluster_0291",
+  "source_file": "pid_100360_211.png",
+  "phash": "973a7a6531876586",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0311",
+  "class": "meningioma",
+  "cluster_id": "cluster_0292",
+  "source_file": "pid_106914_548.png",
+  "phash": "957a3a6168e167a6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0312",
+  "class": "meningioma",
+  "cluster_id": "cluster_0293",
+  "source_file": "pid_108514_110.png",
+  "phash": "cb383cc3668e939c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0313",
+  "class": "meningioma",
+  "cluster_id": "cluster_0294",
+  "source_file": "pid_108590_571.png",
+  "phash": "943b7e7829e12d86",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0314",
+  "class": "meningioma",
+  "cluster_id": "cluster_0295",
+  "source_file": "pid_99815_708.png",
+  "phash": "953268e52f9ab499",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0315",
+  "class": "meningioma",
+  "cluster_id": "cluster_0296",
+  "source_file": "pid_97943_420.png",
+  "phash": "c23c396634d333ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0316",
+  "class": "meningioma",
+  "cluster_id": "cluster_0297",
+  "source_file": "pid_100920_454.png",
+  "phash": "851f7a782ae16d61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0317",
+  "class": "meningioma",
+  "cluster_id": "cluster_0298",
+  "source_file": "pid_100360_217.png",
+  "phash": "97397a7879612525",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0318",
+  "class": "meningioma",
+  "cluster_id": "cluster_0299",
+  "source_file": "pid_106284_290.png",
+  "phash": "956a7a2566e19b13",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0319",
+  "class": "meningioma",
+  "cluster_id": "cluster_0300",
+  "source_file": "pid_106665_301.png",
+  "phash": "857e6a3178e1a467",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0320",
+  "class": "meningioma",
+  "cluster_id": "cluster_0301",
+  "source_file": "pid_103925_264.png",
+  "phash": "851e6e5939e469b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0321",
+  "class": "meningioma",
+  "cluster_id": "cluster_0302",
+  "source_file": "pid_100572_218.png",
+  "phash": "c39d6a9a3d394c61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0322",
+  "class": "meningioma",
+  "cluster_id": "cluster_0291",
+  "source_file": "pid_100360_212.png",
+  "phash": "97387a6571876586",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0323",
+  "class": "meningioma",
+  "cluster_id": "cluster_0303",
+  "source_file": "pid_113435_159.png",
+  "phash": "9e696986679a8c69",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0324",
+  "class": "meningioma",
+  "cluster_id": "cluster_0304",
+  "source_file": "pid_106284_64.png",
+  "phash": "d03f2fe40d930dc6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0325",
+  "class": "meningioma",
+  "cluster_id": "cluster_0305",
+  "source_file": "pid_103673_500.png",
+  "phash": "811e57791e747255",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0326",
+  "class": "meningioma",
+  "cluster_id": "cluster_0306",
+  "source_file": "pid_106284_293.png",
+  "phash": "957b7e2564249d13",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0327",
+  "class": "meningioma",
+  "cluster_id": "cluster_0307",
+  "source_file": "pid_98241_196.png",
+  "phash": "c63939c6653b86cc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0328",
+  "class": "meningioma",
+  "cluster_id": "cluster_0308",
+  "source_file": "pid_114018_167.png",
+  "phash": "c4373b706cc73193",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0329",
+  "class": "meningioma",
+  "cluster_id": "cluster_0277",
+  "source_file": "pid_106665_534.png",
+  "phash": "943a3b6069cd64ed",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0330",
+  "class": "meningioma",
+  "cluster_id": "cluster_0309",
+  "source_file": "pid_105937_288.png",
+  "phash": "c15a2f3d6ce63c60",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0331",
+  "class": "meningioma",
+  "cluster_id": "cluster_0269",
+  "source_file": "pid_113554_632.png",
+  "phash": "953b5e6838e1392d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0332",
+  "class": "meningioma",
+  "cluster_id": "cluster_0310",
+  "source_file": "pid_101016_457.png",
+  "phash": "d03d6a6429d1d9b6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0333",
+  "class": "meningioma",
+  "cluster_id": "cluster_0311",
+  "source_file": "pid_107946_562.png",
+  "phash": "953e6a606ae16d17",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0334",
+  "class": "meningioma",
+  "cluster_id": "cluster_0312",
+  "source_file": "pid_106284_523.png",
+  "phash": "940f5779783368ca",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0335",
+  "class": "meningioma",
+  "cluster_id": "cluster_0198",
+  "source_file": "pid_112552_147.png",
+  "phash": "977a68a56196674a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0336",
+  "class": "meningioma",
+  "cluster_id": "cluster_0313",
+  "source_file": "pid_108550_111.png",
+  "phash": "97862e5a79393466",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0337",
+  "class": "meningioma",
+  "cluster_id": "cluster_0314",
+  "source_file": "pid_97943_422.png",
+  "phash": "cf323433e2cc9b4c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0338",
+  "class": "meningioma",
+  "cluster_id": "cluster_0315",
+  "source_file": "pid_102714_480.png",
+  "phash": "c03f6a702d928fda",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0339",
+  "class": "meningioma",
+  "cluster_id": "cluster_0316",
+  "source_file": "pid_103673_258.png",
+  "phash": "d09c0bda589a7a3b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0340",
+  "class": "meningioma",
+  "cluster_id": "cluster_0317",
+  "source_file": "pid_101127_230.png",
+  "phash": "c03d2ff03d743364",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0341",
+  "class": "meningioma",
+  "cluster_id": "cluster_0318",
+  "source_file": "pid_107494_557.png",
+  "phash": "853b7e6922e56385",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0342",
+  "class": "meningioma",
+  "cluster_id": "cluster_0319",
+  "source_file": "pid_113435_630.png",
+  "phash": "953b3e6968e521c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0343",
+  "class": "meningioma",
+  "cluster_id": "cluster_0320",
+  "source_file": "pid_108514_566.png",
+  "phash": "c23e6d6025c9b68f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0344",
+  "class": "meningioma",
+  "cluster_id": "cluster_0253",
+  "source_file": "pid_99815_707.png",
+  "phash": "853a68616b97bc99",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0345",
+  "class": "meningioma",
+  "cluster_id": "cluster_0321",
+  "source_file": "pid_102714_31.png",
+  "phash": "96267a3169676593",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0346",
+  "class": "meningioma",
+  "cluster_id": "cluster_0322",
+  "source_file": "pid_109968_582.png",
+  "phash": "951a7e526b706873",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0347",
+  "class": "meningioma",
+  "cluster_id": "cluster_0323",
+  "source_file": "pid_112062_605.png",
+  "phash": "853e7a696b236591",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0348",
+  "class": "meningioma",
+  "cluster_id": "cluster_0324",
+  "source_file": "pid_106592_532.png",
+  "phash": "903d7e60216db667",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0349",
+  "class": "meningioma",
+  "cluster_id": "cluster_0325",
+  "source_file": "pid_105555_284.png",
+  "phash": "c7353b487832653d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0350",
+  "class": "meningioma",
+  "cluster_id": "cluster_0098",
+  "source_file": "pid_109411_119.png",
+  "phash": "c3cf3d94343cb270",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0351",
+  "class": "meningioma",
+  "cluster_id": "cluster_0326",
+  "source_file": "pid_105937_522.png",
+  "phash": "953b7e683a706961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0352",
+  "class": "meningioma",
+  "cluster_id": "cluster_0327",
+  "source_file": "pid_102935_489.png",
+  "phash": "957a3e787ae02929",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0353",
+  "class": "meningioma",
+  "cluster_id": "cluster_0328",
+  "source_file": "pid_104281_50.png",
+  "phash": "d23c3df061473497",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0354",
+  "class": "meningioma",
+  "cluster_id": "cluster_0329",
+  "source_file": "pid_101127_227.png",
+  "phash": "c23d3ff031683366",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0355",
+  "class": "meningioma",
+  "cluster_id": "cluster_0330",
+  "source_file": "pid_97607_405.png",
+  "phash": "86783f34692674cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0356",
+  "class": "meningioma",
+  "cluster_id": "cluster_0331",
+  "source_file": "pid_109968_581.png",
+  "phash": "95727a526b60396b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0357",
+  "class": "meningioma",
+  "cluster_id": "cluster_0332",
+  "source_file": "pid_97875_415.png",
+  "phash": "863d7a706c7137c4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0358",
+  "class": "meningioma",
+  "cluster_id": "cluster_0249",
+  "source_file": "pid_105555_58.png",
+  "phash": "962829c7679e9699",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0359",
+  "class": "meningioma",
+  "cluster_id": "cluster_0333",
+  "source_file": "pid_108550_112.png",
+  "phash": "93963eca6919256e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0360",
+  "class": "meningioma",
+  "cluster_id": "cluster_0334",
+  "source_file": "pid_97943_677.png",
+  "phash": "946b3b38616c61e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0361",
+  "class": "meningioma",
+  "cluster_id": "cluster_0335",
+  "source_file": "pid_102960_490.png",
+  "phash": "d0973a583f687869",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0362",
+  "class": "meningioma",
+  "cluster_id": "cluster_0336",
+  "source_file": "pid_107494_556.png",
+  "phash": "943b7a2c63b40fc3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0363",
+  "class": "meningioma",
+  "cluster_id": "cluster_0258",
+  "source_file": "pid_107248_554.png",
+  "phash": "d4217a7f28f82d34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0364",
+  "class": "meningioma",
+  "cluster_id": "cluster_0337",
+  "source_file": "pid_106720_83.png",
+  "phash": "852d7bd2348fc24d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0365",
+  "class": "meningioma",
+  "cluster_id": "cluster_0338",
+  "source_file": "pid_100572_6.png",
+  "phash": "d1c33e9e2939247c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0366",
+  "class": "meningioma",
+  "cluster_id": "cluster_0339",
+  "source_file": "pid_114359_401.png",
+  "phash": "c33d6c643192f3c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0367",
+  "class": "meningioma",
+  "cluster_id": "cluster_0340",
+  "source_file": "pid_101082_460.png",
+  "phash": "c13f7a3829e16527",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0368",
+  "class": "meningioma",
+  "cluster_id": "cluster_0341",
+  "source_file": "pid_99815_703.png",
+  "phash": "853e786863e22da7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0369",
+  "class": "meningioma",
+  "cluster_id": "cluster_0342",
+  "source_file": "pid_114018_646.png",
+  "phash": "950b56785a766bc1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0370",
+  "class": "meningioma",
+  "cluster_id": "cluster_0343",
+  "source_file": "pid_112648_617.png",
+  "phash": "d02f3f71618463d6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0371",
+  "class": "meningioma",
+  "cluster_id": "cluster_0344",
+  "source_file": "pid_111366_590.png",
+  "phash": "96913a9e795a3998",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0372",
+  "class": "meningioma",
+  "cluster_id": "cluster_0345",
+  "source_file": "pid_106914_546.png",
+  "phash": "956a3a6b686065b7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0373",
+  "class": "meningioma",
+  "cluster_id": "cluster_0346",
+  "source_file": "pid_107248_551.png",
+  "phash": "d0047b2e69e22dbd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0374",
+  "class": "meningioma",
+  "cluster_id": "cluster_0347",
+  "source_file": "pid_106720_309.png",
+  "phash": "c02d3b6a3cb660e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0375",
+  "class": "meningioma",
+  "cluster_id": "cluster_0198",
+  "source_file": "pid_112552_146.png",
+  "phash": "977a68a56196666a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0376",
+  "class": "meningioma",
+  "cluster_id": "cluster_0348",
+  "source_file": "pid_100360_446.png",
+  "phash": "954a3b7869e56171",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0377",
+  "class": "meningioma",
+  "cluster_id": "cluster_0349",
+  "source_file": "pid_101797_234.png",
+  "phash": "c33c6b6a3cd1692c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0378",
+  "class": "meningioma",
+  "cluster_id": "cluster_0350",
+  "source_file": "pid_107248_94.png",
+  "phash": "c4c42b9b2d9cb09f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0379",
+  "class": "meningioma",
+  "cluster_id": "cluster_0351",
+  "source_file": "pid_112002_602.png",
+  "phash": "910f5ff81a1e2e68",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0380",
+  "class": "meningioma",
+  "cluster_id": "cluster_0352",
+  "source_file": "pid_112062_603.png",
+  "phash": "853c7a646bb124b7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0381",
+  "class": "meningioma",
+  "cluster_id": "cluster_0353",
+  "source_file": "pid_97943_187.png",
+  "phash": "d2332f4c31e3e619",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0382",
+  "class": "meningioma",
+  "cluster_id": "cluster_0354",
+  "source_file": "pid_97875_185.png",
+  "phash": "96b47a7b610ca6c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0383",
+  "class": "meningioma",
+  "cluster_id": "cluster_0355",
+  "source_file": "pid_97875_186.png",
+  "phash": "97b6385b612ca6c9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0384",
+  "class": "meningioma",
+  "cluster_id": "cluster_0356",
+  "source_file": "pid_104167_271.png",
+  "phash": "c22d3f303c71e726",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0385",
+  "class": "meningioma",
+  "cluster_id": "cluster_0254",
+  "source_file": "pid_108945_117.png",
+  "phash": "c2693db4309e639b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0386",
+  "class": "meningioma",
+  "cluster_id": "cluster_0357",
+  "source_file": "pid_112552_610.png",
+  "phash": "d02f2b7a69782d61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0387",
+  "class": "meningioma",
+  "cluster_id": "cluster_0358",
+  "source_file": "pid_105374_282.png",
+  "phash": "877a2e7069a56a87",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0388",
+  "class": "meningioma",
+  "cluster_id": "cluster_0296",
+  "source_file": "pid_97943_419.png",
+  "phash": "c23c396c34e333ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0389",
+  "class": "meningioma",
+  "cluster_id": "cluster_0359",
+  "source_file": "pid_113435_385.png",
+  "phash": "946c6b3d61e13dc2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0390",
+  "class": "meningioma",
+  "cluster_id": "cluster_0360",
+  "source_file": "pid_100360_4.png",
+  "phash": "97336e646193256d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0391",
+  "class": "meningioma",
+  "cluster_id": "cluster_0270",
+  "source_file": "pid_103673_40.png",
+  "phash": "d17a1b643c2c3d63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0392",
+  "class": "meningioma",
+  "cluster_id": "cluster_0361",
+  "source_file": "pid_98241_680.png",
+  "phash": "d2393b646cf16463",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0393",
+  "class": "meningioma",
+  "cluster_id": "cluster_0362",
+  "source_file": "pid_107494_325.png",
+  "phash": "c23c3f696cb46136",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0394",
+  "class": "meningioma",
+  "cluster_id": "cluster_0363",
+  "source_file": "pid_107248_316.png",
+  "phash": "c03d6b6c3db12cd4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0395",
+  "class": "meningioma",
+  "cluster_id": "cluster_0256",
+  "source_file": "pid_106534_71.png",
+  "phash": "c23c3de065c7369c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0396",
+  "class": "meningioma",
+  "cluster_id": "cluster_0364",
+  "source_file": "pid_105555_519.png",
+  "phash": "d2c43b4b345b786c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0397",
+  "class": "meningioma",
+  "cluster_id": "cluster_0365",
+  "source_file": "pid_105555_518.png",
+  "phash": "90e53b4a3d6b386c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0398",
+  "class": "meningioma",
+  "cluster_id": "cluster_0366",
+  "source_file": "pid_111077_125.png",
+  "phash": "909e3fd0614b657c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0399",
+  "class": "meningioma",
+  "cluster_id": "cluster_0367",
+  "source_file": "pid_114359_651.png",
+  "phash": "96693f61608567e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0400",
+  "class": "meningioma",
+  "cluster_id": "cluster_0368",
+  "source_file": "pid_112002_364.png",
+  "phash": "c26f3db431307366",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0401",
+  "class": "meningioma",
+  "cluster_id": "cluster_0369",
+  "source_file": "pid_102929_251.png",
+  "phash": "c4791e483e97396c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0402",
+  "class": "meningioma",
+  "cluster_id": "cluster_0310",
+  "source_file": "pid_101016_456.png",
+  "phash": "d03d7a6429d1c9b6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0403",
+  "class": "meningioma",
+  "cluster_id": "cluster_0289",
+  "source_file": "pid_99308_700.png",
+  "phash": "957a3e6929682c67",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0404",
+  "class": "meningioma",
+  "cluster_id": "cluster_0370",
+  "source_file": "pid_107190_550.png",
+  "phash": "d02d6b7229b265f2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0405",
+  "class": "meningioma",
+  "cluster_id": "cluster_0371",
+  "source_file": "pid_111366_591.png",
+  "phash": "96953a9a695a3339",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0406",
+  "class": "meningioma",
+  "cluster_id": "cluster_0372",
+  "source_file": "pid_97737_410.png",
+  "phash": "c31c6e6b3c6b3164",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0407",
+  "class": "meningioma",
+  "cluster_id": "cluster_0373",
+  "source_file": "pid_99089_201.png",
+  "phash": "97696896639b8669",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0408",
+  "class": "meningioma",
+  "cluster_id": "cluster_0374",
+  "source_file": "pid_113435_388.png",
+  "phash": "96683f7171b464c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0409",
+  "class": "meningioma",
+  "cluster_id": "cluster_0305",
+  "source_file": "pid_103673_499.png",
+  "phash": "801f57795c7c7251",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0410",
+  "class": "meningioma",
+  "cluster_id": "cluster_0375",
+  "source_file": "pid_108945_574.png",
+  "phash": "943f3e7029e46437",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0411",
+  "class": "meningioma",
+  "cluster_id": "cluster_0376",
+  "source_file": "pid_103925_44.png",
+  "phash": "85667adb79362581",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0412",
+  "class": "meningioma",
+  "cluster_id": "cluster_0377",
+  "source_file": "pid_104281_510.png",
+  "phash": "d33e2fe02589968e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0413",
+  "class": "meningioma",
+  "cluster_id": "cluster_0378",
+  "source_file": "pid_110808_584.png",
+  "phash": "c53c6ee035cd9686",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0414",
+  "class": "meningioma",
+  "cluster_id": "cluster_0379",
+  "source_file": "pid_106914_87.png",
+  "phash": "c7263ac96193b34e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0415",
+  "class": "meningioma",
+  "cluster_id": "cluster_0380",
+  "source_file": "pid_102675_240.png",
+  "phash": "966878e76186a59e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0416",
+  "class": "meningioma",
+  "cluster_id": "cluster_0381",
+  "source_file": "pid_105374_56.png",
+  "phash": "87366ae17183a79c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0417",
+  "class": "meningioma",
+  "cluster_id": "cluster_0198",
+  "source_file": "pid_101797_22.png",
+  "phash": "976c78b521966399",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0418",
+  "class": "meningioma",
+  "cluster_id": "cluster_0382",
+  "source_file": "pid_98241_425.png",
+  "phash": "c00f3f6938936d3c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0419",
+  "class": "meningioma",
+  "cluster_id": "cluster_0383",
+  "source_file": "pid_97607_177.png",
+  "phash": "ca293d86339bce29",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0420",
+  "class": "meningioma",
+  "cluster_id": "cluster_0384",
+  "source_file": "pid_103925_502.png",
+  "phash": "d10e7b4928772d59",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0421",
+  "class": "meningioma",
+  "cluster_id": "cluster_0385",
+  "source_file": "pid_100360_442.png",
+  "phash": "96693b6265c721e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0422",
+  "class": "meningioma",
+  "cluster_id": "cluster_0386",
+  "source_file": "pid_114359_172.png",
+  "phash": "937a6ca5319a664d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0423",
+  "class": "meningioma",
+  "cluster_id": "cluster_0387",
+  "source_file": "pid_107190_315.png",
+  "phash": "c23d2df2649633c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0424",
+  "class": "meningioma",
+  "cluster_id": "cluster_0298",
+  "source_file": "pid_100360_214.png",
+  "phash": "97397a6279216565",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0425",
+  "class": "meningioma",
+  "cluster_id": "cluster_0270",
+  "source_file": "pid_103673_38.png",
+  "phash": "d13e1b343c643d63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0426",
+  "class": "meningioma",
+  "cluster_id": "cluster_0242",
+  "source_file": "pid_104167_507.png",
+  "phash": "d23f2b703dd086c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0427",
+  "class": "meningioma",
+  "cluster_id": "cluster_0388",
+  "source_file": "pid_108945_337.png",
+  "phash": "c23c2f71359466e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0428",
+  "class": "meningioma",
+  "cluster_id": "cluster_0389",
+  "source_file": "pid_113098_622.png",
+  "phash": "c01f7a7a69697087",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0429",
+  "class": "meningioma",
+  "cluster_id": "cluster_0390",
+  "source_file": "pid_106665_302.png",
+  "phash": "857e7a2578e13166",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0430",
+  "class": "meningioma",
+  "cluster_id": "cluster_0391",
+  "source_file": "pid_100360_5.png",
+  "phash": "973d7a446193276c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0431",
+  "class": "meningioma",
+  "cluster_id": "cluster_0199",
+  "source_file": "pid_111532_358.png",
+  "phash": "973c7961618767c4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0432",
+  "class": "meningioma",
+  "cluster_id": "cluster_0392",
+  "source_file": "pid_103673_256.png",
+  "phash": "d19c0bd24cd87b2e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0433",
+  "class": "meningioma",
+  "cluster_id": "cluster_0393",
+  "source_file": "pid_112648_379.png",
+  "phash": "c2683f6c31b46bb2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0434",
+  "class": "meningioma",
+  "cluster_id": "cluster_0394",
+  "source_file": "pid_109350_578.png",
+  "phash": "853b7e686b646163",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0435",
+  "class": "meningioma",
+  "cluster_id": "cluster_0254",
+  "source_file": "pid_108945_115.png",
+  "phash": "c26a3fb53092639b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0436",
+  "class": "meningioma",
+  "cluster_id": "cluster_0395",
+  "source_file": "pid_108514_327.png",
+  "phash": "c2693f383ca76463",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0437",
+  "class": "meningioma",
+  "cluster_id": "cluster_0396",
+  "source_file": "pid_97943_190.png",
+  "phash": "c23b2fc4314f6633",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0438",
+  "class": "meningioma",
+  "cluster_id": "cluster_0397",
+  "source_file": "pid_111532_593.png",
+  "phash": "946b3e6269b46563",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0439",
+  "class": "meningioma",
+  "cluster_id": "cluster_0398",
+  "source_file": "pid_108514_109.png",
+  "phash": "c3383cc3649ec6cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0440",
+  "class": "meningioma",
+  "cluster_id": "cluster_0399",
+  "source_file": "pid_112552_373.png",
+  "phash": "c23f6d6034b493e3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0441",
+  "class": "meningioma",
+  "cluster_id": "cluster_0373",
+  "source_file": "pid_99089_200.png",
+  "phash": "97696896659ac659",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0442",
+  "class": "meningioma",
+  "cluster_id": "cluster_0400",
+  "source_file": "pid_100360_1.png",
+  "phash": "97a66a4969b3274c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0443",
+  "class": "meningioma",
+  "cluster_id": "cluster_0303",
+  "source_file": "pid_97737_182.png",
+  "phash": "9e696986671a9e29",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0444",
+  "class": "meningioma",
+  "cluster_id": "cluster_0401",
+  "source_file": "pid_112552_612.png",
+  "phash": "d03f3f702dc06665",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0445",
+  "class": "meningioma",
+  "cluster_id": "cluster_0402",
+  "source_file": "pid_101016_15.png",
+  "phash": "cb643c9333ccc738",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0446",
+  "class": "meningioma",
+  "cluster_id": "cluster_0403",
+  "source_file": "pid_104281_278.png",
+  "phash": "97683e6921b668a7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0447",
+  "class": "meningioma",
+  "cluster_id": "cluster_0404",
+  "source_file": "pid_106442_69.png",
+  "phash": "c21f3dd0704e333b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0448",
+  "class": "meningioma",
+  "cluster_id": "cluster_0305",
+  "source_file": "pid_103673_498.png",
+  "phash": "801f5ff85c3c7251",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0449",
+  "class": "meningioma",
+  "cluster_id": "cluster_0405",
+  "source_file": "pid_112552_611.png",
+  "phash": "d02f2f7829f06565",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0450",
+  "class": "meningioma",
+  "cluster_id": "cluster_0289",
+  "source_file": "pid_99308_699.png",
+  "phash": "957a3e6869782c63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0451",
+  "class": "meningioma",
+  "cluster_id": "cluster_0406",
+  "source_file": "pid_107494_101.png",
+  "phash": "c2633b3d6c963193",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0452",
+  "class": "meningioma",
+  "cluster_id": "cluster_0407",
+  "source_file": "pid_103673_259.png",
+  "phash": "d09d0fdc581a7a6a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0453",
+  "class": "meningioma",
+  "cluster_id": "cluster_0301",
+  "source_file": "pid_103925_263.png",
+  "phash": "851e6e5939a46bb1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0454",
+  "class": "meningioma",
+  "cluster_id": "cluster_0283",
+  "source_file": "pid_102960_493.png",
+  "phash": "d4972bd83c4b7069",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0455",
+  "class": "meningioma",
+  "cluster_id": "cluster_0408",
+  "source_file": "pid_106284_291.png",
+  "phash": "957b7a2566612393",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0456",
+  "class": "meningioma",
+  "cluster_id": "cluster_0409",
+  "source_file": "pid_100360_447.png",
+  "phash": "955a3e7268e56169",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0457",
+  "class": "meningioma",
+  "cluster_id": "cluster_0233",
+  "source_file": "pid_114359_403.png",
+  "phash": "c33d6e603cb33364",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0458",
+  "class": "meningioma",
+  "cluster_id": "cluster_0410",
+  "source_file": "pid_97607_666.png",
+  "phash": "947a3f6829e63172",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0459",
+  "class": "meningioma",
+  "cluster_id": "cluster_0411",
+  "source_file": "pid_105555_283.png",
+  "phash": "d33c6b583863a43d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0460",
+  "class": "meningioma",
+  "cluster_id": "cluster_0412",
+  "source_file": "pid_106665_535.png",
+  "phash": "953a3b73694c6561",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0461",
+  "class": "meningioma",
+  "cluster_id": "cluster_0413",
+  "source_file": "pid_102714_483.png",
+  "phash": "d42b7e6560b543d4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0462",
+  "class": "meningioma",
+  "cluster_id": "cluster_0414",
+  "source_file": "pid_98241_194.png",
+  "phash": "c61a39c5653366ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0463",
+  "class": "meningioma",
+  "cluster_id": "cluster_0415",
+  "source_file": "pid_100360_443.png",
+  "phash": "967a3a6269633167",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0464",
+  "class": "meningioma",
+  "cluster_id": "cluster_0416",
+  "source_file": "pid_99017_430.png",
+  "phash": "855b2e3d69747035",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0465",
+  "class": "meningioma",
+  "cluster_id": "cluster_0417",
+  "source_file": "pid_111077_586.png",
+  "phash": "95383a6839cb3567",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0466",
+  "class": "meningioma",
+  "cluster_id": "cluster_0231",
+  "source_file": "pid_101127_463.png",
+  "phash": "943d7a70699a6969",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0467",
+  "class": "meningioma",
+  "cluster_id": "cluster_0269",
+  "source_file": "pid_106534_531.png",
+  "phash": "957b3e7829e42165",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0468",
+  "class": "meningioma",
+  "cluster_id": "cluster_0418",
+  "source_file": "pid_109968_341.png",
+  "phash": "c2693f6c78b36c60",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0469",
+  "class": "meningioma",
+  "cluster_id": "cluster_0419",
+  "source_file": "pid_112002_363.png",
+  "phash": "c66f39b425b37124",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0470",
+  "class": "meningioma",
+  "cluster_id": "cluster_0374",
+  "source_file": "pid_113435_389.png",
+  "phash": "96693f3171946696",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0471",
+  "class": "meningioma",
+  "cluster_id": "cluster_0420",
+  "source_file": "pid_103673_257.png",
+  "phash": "d18c1bda4c9a6a2f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0472",
+  "class": "meningioma",
+  "cluster_id": "cluster_0421",
+  "source_file": "pid_113435_625.png",
+  "phash": "946b3e6961b42793",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0473",
+  "class": "meningioma",
+  "cluster_id": "cluster_0422",
+  "source_file": "pid_111366_128.png",
+  "phash": "93667c1c6196a7c9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0474",
+  "class": "meningioma",
+  "cluster_id": "cluster_0308",
+  "source_file": "pid_114018_166.png",
+  "phash": "c4373b726cc63097",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0475",
+  "class": "meningioma",
+  "cluster_id": "cluster_0423",
+  "source_file": "pid_112552_374.png",
+  "phash": "d02f3b6425b4b353",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0476",
+  "class": "meningioma",
+  "cluster_id": "cluster_0326",
+  "source_file": "pid_105937_520.png",
+  "phash": "951b7e7a38626961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0477",
+  "class": "meningioma",
+  "cluster_id": "cluster_0424",
+  "source_file": "pid_101127_228.png",
+  "phash": "c03d2bf425693766",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0478",
+  "class": "meningioma",
+  "cluster_id": "cluster_0294",
+  "source_file": "pid_108945_573.png",
+  "phash": "943b7e7821e46c87",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0479",
+  "class": "meningioma",
+  "cluster_id": "cluster_0425",
+  "source_file": "pid_100360_213.png",
+  "phash": "97396a6431e165a7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0480",
+  "class": "meningioma",
+  "cluster_id": "cluster_0426",
+  "source_file": "pid_110116_348.png",
+  "phash": "c44b2b2c6fb12cf4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0481",
+  "class": "meningioma",
+  "cluster_id": "cluster_0427",
+  "source_file": "pid_98241_684.png",
+  "phash": "d41b1f463b6c6c38",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0482",
+  "class": "meningioma",
+  "cluster_id": "cluster_0428",
+  "source_file": "pid_100360_2.png",
+  "phash": "97876a4c619b256d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0483",
+  "class": "meningioma",
+  "cluster_id": "cluster_0429",
+  "source_file": "pid_103925_268.png",
+  "phash": "912e7a783c616d33",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0484",
+  "class": "meningioma",
+  "cluster_id": "cluster_0430",
+  "source_file": "pid_106665_76.png",
+  "phash": "966839e565c6279a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0485",
+  "class": "meningioma",
+  "cluster_id": "cluster_0431",
+  "source_file": "pid_106534_297.png",
+  "phash": "c3596d1f601cf136",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0486",
+  "class": "meningioma",
+  "cluster_id": "cluster_0432",
+  "source_file": "pid_112062_369.png",
+  "phash": "c2643d5b34c2b3ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0487",
+  "class": "meningioma",
+  "cluster_id": "cluster_0256",
+  "source_file": "pid_104281_54.png",
+  "phash": "c23c2de164c7369e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0488",
+  "class": "meningioma",
+  "cluster_id": "cluster_0433",
+  "source_file": "pid_106914_311.png",
+  "phash": "95693e3965646197",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0489",
+  "class": "meningioma",
+  "cluster_id": "cluster_0434",
+  "source_file": "pid_106534_298.png",
+  "phash": "c3593c1e6134f333",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0490",
+  "class": "meningioma",
+  "cluster_id": "cluster_0435",
+  "source_file": "pid_109968_583.png",
+  "phash": "851a7ed23a786173",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0491",
+  "class": "meningioma",
+  "cluster_id": "cluster_0436",
+  "source_file": "pid_112650_619.png",
+  "phash": "c23f69e02761b48f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0492",
+  "class": "meningioma",
+  "cluster_id": "cluster_0249",
+  "source_file": "pid_106665_79.png",
+  "phash": "9e683987679e8619",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0493",
+  "class": "meningioma",
+  "cluster_id": "cluster_0437",
+  "source_file": "pid_106442_527.png",
+  "phash": "953c7a6669e06563",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0494",
+  "class": "meningioma",
+  "cluster_id": "cluster_0438",
+  "source_file": "pid_113805_163.png",
+  "phash": "c23d3de03093b3cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0495",
+  "class": "meningioma",
+  "cluster_id": "cluster_0439",
+  "source_file": "pid_99089_690.png",
+  "phash": "95697e7938e2252c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0496",
+  "class": "meningioma",
+  "cluster_id": "cluster_0440",
+  "source_file": "pid_101016_14.png",
+  "phash": "cb2c2c9331ce639d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0497",
+  "class": "meningioma",
+  "cluster_id": "cluster_0441",
+  "source_file": "pid_97607_179.png",
+  "phash": "cf2c34d2f319cc64",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0498",
+  "class": "meningioma",
+  "cluster_id": "cluster_0442",
+  "source_file": "pid_99308_207.png",
+  "phash": "9768689364ce93cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0499",
+  "class": "meningioma",
+  "cluster_id": "cluster_0443",
+  "source_file": "pid_102420_474.png",
+  "phash": "953e7a6829e56187",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0500",
+  "class": "pituitary",
+  "cluster_id": "cluster_0444",
+  "source_file": "pid_103671_1519.png",
+  "phash": "d02a2f392f7c3d24",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0501",
+  "class": "pituitary",
+  "cluster_id": "cluster_0445",
+  "source_file": "pid_101724_1480.png",
+  "phash": "855a6f7c6c356035",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0502",
+  "class": "pituitary",
+  "cluster_id": "cluster_0446",
+  "source_file": "pid_109898_1089.png",
+  "phash": "c09f0fda6d0c33cc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0503",
+  "class": "pituitary",
+  "cluster_id": "cluster_0447",
+  "source_file": "pid_103671_1707.png",
+  "phash": "d55a070b3e790cf8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0504",
+  "class": "pituitary",
+  "cluster_id": "cluster_0448",
+  "source_file": "pid_97461_1586.png",
+  "phash": "c55a0a2c2fbd7c25",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0505",
+  "class": "pituitary",
+  "cluster_id": "cluster_0449",
+  "source_file": "pid_101017_1025.png",
+  "phash": "c14a072a3e7d3f25",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0506",
+  "class": "pituitary",
+  "cluster_id": "cluster_0450",
+  "source_file": "pid_112847_1147.png",
+  "phash": "d00a2b2d7da73c6c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0507",
+  "class": "pituitary",
+  "cluster_id": "cluster_0451",
+  "source_file": "pid_113274_1149.png",
+  "phash": "855b2e6d39647932",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0508",
+  "class": "pituitary",
+  "cluster_id": "cluster_0452",
+  "source_file": "pid_107743_1059.png",
+  "phash": "c1cc4b8d6d0d2ddc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0509",
+  "class": "pituitary",
+  "cluster_id": "cluster_0453",
+  "source_file": "pid_112649_1254.png",
+  "phash": "819f5e951ad2539a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0510",
+  "class": "pituitary",
+  "cluster_id": "cluster_0454",
+  "source_file": "pid_97481_1784.png",
+  "phash": "950a57783e7d6831",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0511",
+  "class": "pituitary",
+  "cluster_id": "cluster_0455",
+  "source_file": "pid_112074_997.png",
+  "phash": "96363e6879c96196",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0512",
+  "class": "pituitary",
+  "cluster_id": "cluster_0456",
+  "source_file": "pid_106062_1035.png",
+  "phash": "815e7e6978297625",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0513",
+  "class": "pituitary",
+  "cluster_id": "cluster_0457",
+  "source_file": "pid_105936_921.png",
+  "phash": "941b5e1a7ac63969",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0514",
+  "class": "pituitary",
+  "cluster_id": "cluster_0458",
+  "source_file": "pid_98992_1827.png",
+  "phash": "955a1f786e3948e4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0515",
+  "class": "pituitary",
+  "cluster_id": "cluster_0459",
+  "source_file": "pid_107505_941.png",
+  "phash": "c4b10f6b7a243ce6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0516",
+  "class": "pituitary",
+  "cluster_id": "cluster_0460",
+  "source_file": "pid_104019_1537.png",
+  "phash": "d01f4a3b4af83ca9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0517",
+  "class": "pituitary",
+  "cluster_id": "cluster_0461",
+  "source_file": "pid_103478_1690.png",
+  "phash": "94c215c41ee33e7e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0518",
+  "class": "pituitary",
+  "cluster_id": "cluster_0462",
+  "source_file": "pid_110993_976.png",
+  "phash": "94613f5a78a7681e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0519",
+  "class": "pituitary",
+  "cluster_id": "cluster_0463",
+  "source_file": "pid_98992_1821.png",
+  "phash": "947b1b787a603ae1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0520",
+  "class": "pituitary",
+  "cluster_id": "cluster_0464",
+  "source_file": "pid_112847_1265.png",
+  "phash": "d40b53283fed683c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0521",
+  "class": "pituitary",
+  "cluster_id": "cluster_0465",
+  "source_file": "pid_107505_944.png",
+  "phash": "c4750f736c243cb6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0522",
+  "class": "pituitary",
+  "cluster_id": "cluster_0466",
+  "source_file": "pid_103046_1491.png",
+  "phash": "d10a0baf2c3f0cfc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0523",
+  "class": "pituitary",
+  "cluster_id": "cluster_0467",
+  "source_file": "pid_103670_1703.png",
+  "phash": "900b571d1ace7a9e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0524",
+  "class": "pituitary",
+  "cluster_id": "cluster_0468",
+  "source_file": "pid_111785_1243.png",
+  "phash": "800a57fd5a7e28ea",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0525",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_103257_1680.png",
+  "phash": "808f57fd1ad61a92",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0526",
+  "class": "pituitary",
+  "cluster_id": "cluster_0470",
+  "source_file": "pid_101017_1642.png",
+  "phash": "908c55085e6f6aef",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0527",
+  "class": "pituitary",
+  "cluster_id": "cluster_0471",
+  "source_file": "pid_104019_1721.png",
+  "phash": "950a563b2efb3834",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0528",
+  "class": "pituitary",
+  "cluster_id": "cluster_0472",
+  "source_file": "pid_101029_1650.png",
+  "phash": "9503571e1ede1a9a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0529",
+  "class": "pituitary",
+  "cluster_id": "cluster_0473",
+  "source_file": "pid_97416_1386.png",
+  "phash": "c4b53e9e3858616d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0530",
+  "class": "pituitary",
+  "cluster_id": "cluster_0474",
+  "source_file": "pid_103046_1301.png",
+  "phash": "d0700b6e2f3c3f34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0531",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_114040_1275.png",
+  "phash": "808f57dd1a561ada",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0532",
+  "class": "pituitary",
+  "cluster_id": "cluster_0475",
+  "source_file": "pid_103257_1307.png",
+  "phash": "91361e6c786565c7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0533",
+  "class": "pituitary",
+  "cluster_id": "cluster_0476",
+  "source_file": "pid_114094_1162.png",
+  "phash": "814e2b3d7c2778b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0534",
+  "class": "pituitary",
+  "cluster_id": "cluster_0477",
+  "source_file": "pid_105475_1758.png",
+  "phash": "950e7a786f7828e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0535",
+  "class": "pituitary",
+  "cluster_id": "cluster_0478",
+  "source_file": "pid_104558_1541.png",
+  "phash": "c10e7f7839f02cb1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0536",
+  "class": "pituitary",
+  "cluster_id": "cluster_0479",
+  "source_file": "pid_97461_1583.png",
+  "phash": "c45a0b2e6d3d7cb0",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0537",
+  "class": "pituitary",
+  "cluster_id": "cluster_0480",
+  "source_file": "pid_105936_1166.png",
+  "phash": "8015575b5cee6a78",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0538",
+  "class": "pituitary",
+  "cluster_id": "cluster_0481",
+  "source_file": "pid_109898_1092.png",
+  "phash": "d0872bda2d4b273c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0539",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_109898_1221.png",
+  "phash": "808a57dd1e571eca",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0540",
+  "class": "pituitary",
+  "cluster_id": "cluster_0482",
+  "source_file": "pid_110993_1231.png",
+  "phash": "8006157f56fd0ade",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0541",
+  "class": "pituitary",
+  "cluster_id": "cluster_0483",
+  "source_file": "pid_101017_1457.png",
+  "phash": "c01f4ebb6c2d2875",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0542",
+  "class": "pituitary",
+  "cluster_id": "cluster_0484",
+  "source_file": "pid_105187_1557.png",
+  "phash": "d04f0f9a6fca0ab8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0543",
+  "class": "pituitary",
+  "cluster_id": "cluster_0485",
+  "source_file": "pid_105187_1558.png",
+  "phash": "c10f0f9e78ca4bd8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0544",
+  "class": "pituitary",
+  "cluster_id": "cluster_0486",
+  "source_file": "pid_98652_1801.png",
+  "phash": "819f5ef85d1c50d1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0545",
+  "class": "pituitary",
+  "cluster_id": "cluster_0487",
+  "source_file": "pid_98472_1798.png",
+  "phash": "809f57f91a147a9a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0546",
+  "class": "pituitary",
+  "cluster_id": "cluster_0488",
+  "source_file": "pid_99223_1452.png",
+  "phash": "c5673e5868b435c3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0547",
+  "class": "pituitary",
+  "cluster_id": "cluster_0489",
+  "source_file": "pid_101145_1653.png",
+  "phash": "950a1f6a3a7c6965",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0548",
+  "class": "pituitary",
+  "cluster_id": "cluster_0490",
+  "source_file": "pid_103582_1695.png",
+  "phash": "950b5a6d2f3d6c30",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0549",
+  "class": "pituitary",
+  "cluster_id": "cluster_0491",
+  "source_file": "pid_104912_1556.png",
+  "phash": "d0cc0b2d2d4d7c79",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0550",
+  "class": "pituitary",
+  "cluster_id": "cluster_0492",
+  "source_file": "pid_105538_1382.png",
+  "phash": "d0302f333dd2e28f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0551",
+  "class": "pituitary",
+  "cluster_id": "cluster_0493",
+  "source_file": "pid_98871_1612.png",
+  "phash": "d00f1a7d2c732d74",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0552",
+  "class": "pituitary",
+  "cluster_id": "cluster_0494",
+  "source_file": "pid_98995_1444.png",
+  "phash": "c46b0f283e743eb1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0553",
+  "class": "pituitary",
+  "cluster_id": "cluster_0495",
+  "source_file": "pid_113741_1153.png",
+  "phash": "d0cf0b892b4f9b0d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0554",
+  "class": "pituitary",
+  "cluster_id": "cluster_0496",
+  "source_file": "pid_97416_1578.png",
+  "phash": "d08f1e9b58d81b78",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0555",
+  "class": "pituitary",
+  "cluster_id": "cluster_0497",
+  "source_file": "pid_97461_1774.png",
+  "phash": "941b5f7a3ae12869",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0556",
+  "class": "pituitary",
+  "cluster_id": "cluster_0498",
+  "source_file": "pid_107429_933.png",
+  "phash": "d0623b2f6d1471b3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0557",
+  "class": "pituitary",
+  "cluster_id": "cluster_0471",
+  "source_file": "pid_104019_1724.png",
+  "phash": "950a56391eef383c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0558",
+  "class": "pituitary",
+  "cluster_id": "cluster_0499",
+  "source_file": "pid_104684_1551.png",
+  "phash": "c40b6f6c2d663ccc",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0559",
+  "class": "pituitary",
+  "cluster_id": "cluster_0500",
+  "source_file": "pid_97481_1405.png",
+  "phash": "c0762f2d3c72352b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0560",
+  "class": "pituitary",
+  "cluster_id": "cluster_0501",
+  "source_file": "pid_101145_1287.png",
+  "phash": "c0643f793866259f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0561",
+  "class": "pituitary",
+  "cluster_id": "cluster_0502",
+  "source_file": "pid_98874_1617.png",
+  "phash": "851e7a6169796665",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0562",
+  "class": "pituitary",
+  "cluster_id": "cluster_0503",
+  "source_file": "pid_107429_934.png",
+  "phash": "d0633b3d2c1c74b3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0563",
+  "class": "pituitary",
+  "cluster_id": "cluster_0504",
+  "source_file": "pid_112746_1258.png",
+  "phash": "959a17511ad75b1a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0564",
+  "class": "pituitary",
+  "cluster_id": "cluster_0505",
+  "source_file": "pid_99223_1455.png",
+  "phash": "c4643bf2788d69c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0565",
+  "class": "pituitary",
+  "cluster_id": "cluster_0463",
+  "source_file": "pid_98992_1829.png",
+  "phash": "947b1f786a6168e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0566",
+  "class": "pituitary",
+  "cluster_id": "cluster_0506",
+  "source_file": "pid_110537_1226.png",
+  "phash": "859a1ed31a9e7a92",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0567",
+  "class": "pituitary",
+  "cluster_id": "cluster_0507",
+  "source_file": "pid_114361_1158.png",
+  "phash": "d04b2f2d2c7334ec",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0568",
+  "class": "pituitary",
+  "cluster_id": "cluster_0508",
+  "source_file": "pid_109898_967.png",
+  "phash": "d0720f3c2d3c3c37",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0569",
+  "class": "pituitary",
+  "cluster_id": "cluster_0509",
+  "source_file": "pid_97481_1592.png",
+  "phash": "d04b2f3c2f352d34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0570",
+  "class": "pituitary",
+  "cluster_id": "cluster_0510",
+  "source_file": "pid_103046_1673.png",
+  "phash": "808957fc145f1afa",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0571",
+  "class": "pituitary",
+  "cluster_id": "cluster_0511",
+  "source_file": "pid_106062_1172.png",
+  "phash": "b08e5791161f3b5a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0572",
+  "class": "pituitary",
+  "cluster_id": "cluster_0512",
+  "source_file": "pid_98992_1819.png",
+  "phash": "947b1e78633863e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0573",
+  "class": "pituitary",
+  "cluster_id": "cluster_0513",
+  "source_file": "pid_110518_973.png",
+  "phash": "c3c23e9f2c58643d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0574",
+  "class": "pituitary",
+  "cluster_id": "cluster_0496",
+  "source_file": "pid_97416_1579.png",
+  "phash": "c08f5e9f58982b78",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0575",
+  "class": "pituitary",
+  "cluster_id": "cluster_0514",
+  "source_file": "pid_104558_1730.png",
+  "phash": "940b157e0efc7a4a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0576",
+  "class": "pituitary",
+  "cluster_id": "cluster_0515",
+  "source_file": "pid_103731_1522.png",
+  "phash": "c14f1f686c3c656c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0577",
+  "class": "pituitary",
+  "cluster_id": "cluster_0516",
+  "source_file": "pid_97416_1577.png",
+  "phash": "c08f1edf38c83b61",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0578",
+  "class": "pituitary",
+  "cluster_id": "cluster_0517",
+  "source_file": "pid_103731_1713.png",
+  "phash": "d49b531d0efa780a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0579",
+  "class": "pituitary",
+  "cluster_id": "cluster_0518",
+  "source_file": "pid_114361_1277.png",
+  "phash": "811e5f7a4e71296c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0580",
+  "class": "pituitary",
+  "cluster_id": "cluster_0468",
+  "source_file": "pid_111785_1245.png",
+  "phash": "800b57fc5a7e686a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0581",
+  "class": "pituitary",
+  "cluster_id": "cluster_0519",
+  "source_file": "pid_97461_1403.png",
+  "phash": "d0733b93390d6d2c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0582",
+  "class": "pituitary",
+  "cluster_id": "cluster_0520",
+  "source_file": "pid_98992_1627.png",
+  "phash": "c02f4b2e2f236dac",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0583",
+  "class": "pituitary",
+  "cluster_id": "cluster_0521",
+  "source_file": "pid_104912_1741.png",
+  "phash": "900f57792a6e7961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0584",
+  "class": "pituitary",
+  "cluster_id": "cluster_0497",
+  "source_file": "pid_98871_1806.png",
+  "phash": "855a5f787e6120e5",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0585",
+  "class": "pituitary",
+  "cluster_id": "cluster_0522",
+  "source_file": "pid_103837_1530.png",
+  "phash": "d00f3a2d7c796534",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0586",
+  "class": "pituitary",
+  "cluster_id": "cluster_0523",
+  "source_file": "pid_108858_952.png",
+  "phash": "94715e6e68657187",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0587",
+  "class": "pituitary",
+  "cluster_id": "cluster_0524",
+  "source_file": "pid_112847_1008.png",
+  "phash": "c2722f2d3d647067",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0588",
+  "class": "pituitary",
+  "cluster_id": "cluster_0525",
+  "source_file": "pid_98871_1811.png",
+  "phash": "950e7f6a3e712065",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0589",
+  "class": "pituitary",
+  "cluster_id": "cluster_0526",
+  "source_file": "pid_101029_1462.png",
+  "phash": "c09f4b782ecf32c2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0590",
+  "class": "pituitary",
+  "cluster_id": "cluster_0527",
+  "source_file": "pid_97890_1598.png",
+  "phash": "c00a2b7d3fb17c70",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0591",
+  "class": "pituitary",
+  "cluster_id": "cluster_0528",
+  "source_file": "pid_104684_1739.png",
+  "phash": "d08c57571e165ada",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0592",
+  "class": "pituitary",
+  "cluster_id": "cluster_0529",
+  "source_file": "pid_97416_1574.png",
+  "phash": "818f3ed93c693b24",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0593",
+  "class": "pituitary",
+  "cluster_id": "cluster_0530",
+  "source_file": "pid_101017_1458.png",
+  "phash": "c40b4f986ebd2c71",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0594",
+  "class": "pituitary",
+  "cluster_id": "cluster_0531",
+  "source_file": "pid_109471_961.png",
+  "phash": "c4263e76786969b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0595",
+  "class": "pituitary",
+  "cluster_id": "cluster_0532",
+  "source_file": "pid_108931_1072.png",
+  "phash": "954a1b2f78a93de0",
+  "hr_h": 256,
+  "hr_w": 256
+ },
+ {
+  "id": "mri_0596",
+  "class": "pituitary",
+  "cluster_id": "cluster_0533",
+  "source_file": "pid_106062_1175.png",
+  "phash": "808357981f7e7a3a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0597",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_107743_1196.png",
+  "phash": "808e57dd1e5f1a8a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0598",
+  "class": "pituitary",
+  "cluster_id": "cluster_0534",
+  "source_file": "pid_108858_1202.png",
+  "phash": "808b5fd51a1ed8da",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0599",
+  "class": "pituitary",
+  "cluster_id": "cluster_0535",
+  "source_file": "pid_114040_1015.png",
+  "phash": "c0361f7979603d63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0600",
+  "class": "pituitary",
+  "cluster_id": "cluster_0536",
+  "source_file": "pid_98992_1825.png",
+  "phash": "951a3f787e714825",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0601",
+  "class": "pituitary",
+  "cluster_id": "cluster_0537",
+  "source_file": "pid_99223_1636.png",
+  "phash": "c11e2b7e79666134",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0602",
+  "class": "pituitary",
+  "cluster_id": "cluster_0538",
+  "source_file": "pid_113274_1266.png",
+  "phash": "950a7e396ce125c7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0603",
+  "class": "pituitary",
+  "cluster_id": "cluster_0539",
+  "source_file": "pid_98871_1614.png",
+  "phash": "d40b4a3d2b793de0",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0604",
+  "class": "pituitary",
+  "cluster_id": "cluster_0540",
+  "source_file": "pid_98995_1446.png",
+  "phash": "c16b0b3d3c3c7cb0",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0605",
+  "class": "pituitary",
+  "cluster_id": "cluster_0541",
+  "source_file": "pid_102648_1669.png",
+  "phash": "81934f1d1dc63f19",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0606",
+  "class": "pituitary",
+  "cluster_id": "cluster_0542",
+  "source_file": "pid_104558_1357.png",
+  "phash": "85863e967859396b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0607",
+  "class": "pituitary",
+  "cluster_id": "cluster_0502",
+  "source_file": "pid_98874_1620.png",
+  "phash": "851f7a7869713465",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0608",
+  "class": "pituitary",
+  "cluster_id": "cluster_0543",
+  "source_file": "pid_98652_1606.png",
+  "phash": "c4c94f892d4f1c6d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0609",
+  "class": "pituitary",
+  "cluster_id": "cluster_0544",
+  "source_file": "pid_107743_1064.png",
+  "phash": "c0ca4b8f4f8f1b4c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0610",
+  "class": "pituitary",
+  "cluster_id": "cluster_0545",
+  "source_file": "pid_98871_1426.png",
+  "phash": "c4c62f8f6d48252f",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0611",
+  "class": "pituitary",
+  "cluster_id": "cluster_0444",
+  "source_file": "pid_103671_1518.png",
+  "phash": "d02a2f392f746d34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0612",
+  "class": "pituitary",
+  "cluster_id": "cluster_0497",
+  "source_file": "pid_97461_1775.png",
+  "phash": "951a5f7a3ae92861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0613",
+  "class": "pituitary",
+  "cluster_id": "cluster_0546",
+  "source_file": "pid_103582_1699.png",
+  "phash": "940b5a2b3fec68b1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0614",
+  "class": "pituitary",
+  "cluster_id": "cluster_0547",
+  "source_file": "pid_101017_1461.png",
+  "phash": "c41b0ec95eee1c69",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0615",
+  "class": "pituitary",
+  "cluster_id": "cluster_0444",
+  "source_file": "pid_103671_1520.png",
+  "phash": "d02b2b3b2f7c2c34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0616",
+  "class": "pituitary",
+  "cluster_id": "cluster_0548",
+  "source_file": "pid_105187_1748.png",
+  "phash": "940b575c1aff0a5a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0617",
+  "class": "pituitary",
+  "cluster_id": "cluster_0507",
+  "source_file": "pid_114361_1160.png",
+  "phash": "d04b0b2f2d7334ec",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0618",
+  "class": "pituitary",
+  "cluster_id": "cluster_0507",
+  "source_file": "pid_114361_1159.png",
+  "phash": "d04a0b3f6d7234ec",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0619",
+  "class": "pituitary",
+  "cluster_id": "cluster_0514",
+  "source_file": "pid_104558_1731.png",
+  "phash": "950a157e0efc7a1a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0620",
+  "class": "pituitary",
+  "cluster_id": "cluster_0549",
+  "source_file": "pid_106062_924.png",
+  "phash": "848746f64bda2d72",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0621",
+  "class": "pituitary",
+  "cluster_id": "cluster_0550",
+  "source_file": "pid_109471_1077.png",
+  "phash": "c45e3a2639f662f0",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0622",
+  "class": "pituitary",
+  "cluster_id": "cluster_0551",
+  "source_file": "pid_105936_920.png",
+  "phash": "940b5e5b7aca38c9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0623",
+  "class": "pituitary",
+  "cluster_id": "cluster_0538",
+  "source_file": "pid_113274_1269.png",
+  "phash": "950a7e396ce121e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0624",
+  "class": "pituitary",
+  "cluster_id": "cluster_0552",
+  "source_file": "pid_111125_989.png",
+  "phash": "85a65e9668697939",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0625",
+  "class": "pituitary",
+  "cluster_id": "cluster_0553",
+  "source_file": "pid_107429_1187.png",
+  "phash": "950b5f783a71692c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0626",
+  "class": "pituitary",
+  "cluster_id": "cluster_0554",
+  "source_file": "pid_99223_1454.png",
+  "phash": "94333af2688d6dc6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0627",
+  "class": "pituitary",
+  "cluster_id": "cluster_0555",
+  "source_file": "pid_98992_1439.png",
+  "phash": "c04e2f977c9d3432",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0628",
+  "class": "pituitary",
+  "cluster_id": "cluster_0556",
+  "source_file": "pid_98871_1429.png",
+  "phash": "c4e62ec678993999",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0629",
+  "class": "pituitary",
+  "cluster_id": "cluster_0489",
+  "source_file": "pid_101145_1654.png",
+  "phash": "950a5f7a3af46921",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0630",
+  "class": "pituitary",
+  "cluster_id": "cluster_0557",
+  "source_file": "pid_97461_1398.png",
+  "phash": "d0643f1a78e5259b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0631",
+  "class": "pituitary",
+  "cluster_id": "cluster_0558",
+  "source_file": "pid_98874_1815.png",
+  "phash": "950a7e792e7920e5",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0632",
+  "class": "pituitary",
+  "cluster_id": "cluster_0559",
+  "source_file": "pid_97890_1596.png",
+  "phash": "d00e2f793cb56474",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0633",
+  "class": "pituitary",
+  "cluster_id": "cluster_0560",
+  "source_file": "pid_107505_1190.png",
+  "phash": "809b579d5e5c3a8a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0634",
+  "class": "pituitary",
+  "cluster_id": "cluster_0561",
+  "source_file": "pid_101724_1662.png",
+  "phash": "811f5e394af1686d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0635",
+  "class": "pituitary",
+  "cluster_id": "cluster_0562",
+  "source_file": "pid_103478_1505.png",
+  "phash": "91cf3bc01c936a3d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0636",
+  "class": "pituitary",
+  "cluster_id": "cluster_0508",
+  "source_file": "pid_109898_966.png",
+  "phash": "d0f20f3e2c343c37",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0637",
+  "class": "pituitary",
+  "cluster_id": "cluster_0563",
+  "source_file": "pid_98871_1427.png",
+  "phash": "c4c62f9b79193919",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0638",
+  "class": "pituitary",
+  "cluster_id": "cluster_0564",
+  "source_file": "pid_103837_1717.png",
+  "phash": "9487573c1af70a9a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0639",
+  "class": "pituitary",
+  "cluster_id": "cluster_0565",
+  "source_file": "pid_98652_1805.png",
+  "phash": "819f5eb853dc5851",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0640",
+  "class": "pituitary",
+  "cluster_id": "cluster_0566",
+  "source_file": "pid_112746_1005.png",
+  "phash": "c1d33fb13c0c64ce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0641",
+  "class": "pituitary",
+  "cluster_id": "cluster_0567",
+  "source_file": "pid_107743_949.png",
+  "phash": "85391f787a2178a7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0642",
+  "class": "pituitary",
+  "cluster_id": "cluster_0568",
+  "source_file": "pid_104558_1733.png",
+  "phash": "95001f7a0aff6ae8",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0643",
+  "class": "pituitary",
+  "cluster_id": "cluster_0569",
+  "source_file": "pid_106062_923.png",
+  "phash": "84974af60f582d7a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0644",
+  "class": "pituitary",
+  "cluster_id": "cluster_0570",
+  "source_file": "pid_103582_1697.png",
+  "phash": "940b5a2d2ff92c3c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0645",
+  "class": "pituitary",
+  "cluster_id": "cluster_0502",
+  "source_file": "pid_98874_1618.png",
+  "phash": "851f7a7869716661",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0646",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_103257_1678.png",
+  "phash": "808e57fd1a961ad6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0647",
+  "class": "pituitary",
+  "cluster_id": "cluster_0571",
+  "source_file": "pid_103478_1498.png",
+  "phash": "91ca3f926e394a93",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0648",
+  "class": "pituitary",
+  "cluster_id": "cluster_0497",
+  "source_file": "pid_98871_1807.png",
+  "phash": "841b5f7a3ee120e5",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0649",
+  "class": "pituitary",
+  "cluster_id": "cluster_0449",
+  "source_file": "pid_101017_1027.png",
+  "phash": "c14a0f2a3e7c3f31",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0650",
+  "class": "pituitary",
+  "cluster_id": "cluster_0572",
+  "source_file": "pid_110537_1100.png",
+  "phash": "81cb5e9b6e990b98",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0651",
+  "class": "pituitary",
+  "cluster_id": "cluster_0573",
+  "source_file": "pid_105475_1379.png",
+  "phash": "87267a1939e16997",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0652",
+  "class": "pituitary",
+  "cluster_id": "cluster_0574",
+  "source_file": "pid_107495_927.png",
+  "phash": "95351e7a78696961",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0653",
+  "class": "pituitary",
+  "cluster_id": "cluster_0575",
+  "source_file": "pid_110537_1103.png",
+  "phash": "81ca1ed93b9f0e19",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0654",
+  "class": "pituitary",
+  "cluster_id": "cluster_0497",
+  "source_file": "pid_97461_1773.png",
+  "phash": "941b5f7a3ae13861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0655",
+  "class": "pituitary",
+  "cluster_id": "cluster_0500",
+  "source_file": "pid_97481_1406.png",
+  "phash": "c0762f2d3c723563",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0656",
+  "class": "pituitary",
+  "cluster_id": "cluster_0576",
+  "source_file": "pid_101017_1641.png",
+  "phash": "d08557085e6f3ae9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0657",
+  "class": "pituitary",
+  "cluster_id": "cluster_0577",
+  "source_file": "pid_112746_1143.png",
+  "phash": "c0950b946f5a376b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0658",
+  "class": "pituitary",
+  "cluster_id": "cluster_0477",
+  "source_file": "pid_105475_1756.png",
+  "phash": "950a7a7a6e782867",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0659",
+  "class": "pituitary",
+  "cluster_id": "cluster_0562",
+  "source_file": "pid_103478_1504.png",
+  "phash": "91ca3ec21c936e3d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0660",
+  "class": "pituitary",
+  "cluster_id": "cluster_0578",
+  "source_file": "pid_101029_1030.png",
+  "phash": "d0622b2d3cb63573",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0661",
+  "class": "pituitary",
+  "cluster_id": "cluster_0579",
+  "source_file": "pid_103478_1686.png",
+  "phash": "95c215c50a375ede",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0662",
+  "class": "pituitary",
+  "cluster_id": "cluster_0580",
+  "source_file": "pid_104558_1726.png",
+  "phash": "950a155a0eff7b48",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0663",
+  "class": "pituitary",
+  "cluster_id": "cluster_0581",
+  "source_file": "pid_103670_1700.png",
+  "phash": "900a575d1a1f5afa",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0664",
+  "class": "pituitary",
+  "cluster_id": "cluster_0579",
+  "source_file": "pid_103478_1687.png",
+  "phash": "95c215c50e336fce",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0665",
+  "class": "pituitary",
+  "cluster_id": "cluster_0582",
+  "source_file": "pid_107429_1053.png",
+  "phash": "d45b0a082fa73dec",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0666",
+  "class": "pituitary",
+  "cluster_id": "cluster_0583",
+  "source_file": "pid_109471_958.png",
+  "phash": "c4263b5979316567",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0667",
+  "class": "pituitary",
+  "cluster_id": "cluster_0584",
+  "source_file": "pid_102669_1487.png",
+  "phash": "851e7a7168a965e5",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0668",
+  "class": "pituitary",
+  "cluster_id": "cluster_0585",
+  "source_file": "pid_112847_1264.png",
+  "phash": "d40b56782b3f78a4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0669",
+  "class": "pituitary",
+  "cluster_id": "cluster_0586",
+  "source_file": "pid_105638_1384.png",
+  "phash": "d07b0b6d2c3c3d34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0670",
+  "class": "pituitary",
+  "cluster_id": "cluster_0587",
+  "source_file": "pid_98874_1434.png",
+  "phash": "c5667ef0389131d3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0671",
+  "class": "pituitary",
+  "cluster_id": "cluster_0557",
+  "source_file": "pid_97461_1397.png",
+  "phash": "d0643f1b68e6351b",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0672",
+  "class": "pituitary",
+  "cluster_id": "cluster_0588",
+  "source_file": "pid_97416_1389.png",
+  "phash": "c5973b9a784864cd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0673",
+  "class": "pituitary",
+  "cluster_id": "cluster_0589",
+  "source_file": "pid_112649_1000.png",
+  "phash": "81373e4b68b56197",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0674",
+  "class": "pituitary",
+  "cluster_id": "cluster_0590",
+  "source_file": "pid_102648_1668.png",
+  "phash": "81974f151ec67b1c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0675",
+  "class": "pituitary",
+  "cluster_id": "cluster_0591",
+  "source_file": "pid_107495_930.png",
+  "phash": "853f1e787a6163a1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0676",
+  "class": "pituitary",
+  "cluster_id": "cluster_0592",
+  "source_file": "pid_111125_986.png",
+  "phash": "94b65a1f39696166",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0677",
+  "class": "pituitary",
+  "cluster_id": "cluster_0593",
+  "source_file": "pid_110993_1108.png",
+  "phash": "c1d25b813b136f99",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0678",
+  "class": "pituitary",
+  "cluster_id": "cluster_0456",
+  "source_file": "pid_106062_1038.png",
+  "phash": "815f5e3978296635",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0679",
+  "class": "pituitary",
+  "cluster_id": "cluster_0594",
+  "source_file": "pid_103582_1318.png",
+  "phash": "c2e72e1e394924e7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0680",
+  "class": "pituitary",
+  "cluster_id": "cluster_0595",
+  "source_file": "pid_98472_1603.png",
+  "phash": "855a1f69788d722d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0681",
+  "class": "pituitary",
+  "cluster_id": "cluster_0596",
+  "source_file": "pid_101305_1655.png",
+  "phash": "d48d4adc0edaf81a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0682",
+  "class": "pituitary",
+  "cluster_id": "cluster_0469",
+  "source_file": "pid_107743_1195.png",
+  "phash": "808e57dd1f551aca",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0683",
+  "class": "pituitary",
+  "cluster_id": "cluster_0597",
+  "source_file": "pid_101305_1472.png",
+  "phash": "c0970fcf3a081fcd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0684",
+  "class": "pituitary",
+  "cluster_id": "cluster_0598",
+  "source_file": "pid_107505_939.png",
+  "phash": "c0f11b3f6c64703e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0685",
+  "class": "pituitary",
+  "cluster_id": "cluster_0529",
+  "source_file": "pid_97416_1575.png",
+  "phash": "858f3ad938e93b30",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0686",
+  "class": "pituitary",
+  "cluster_id": "cluster_0475",
+  "source_file": "pid_103257_1306.png",
+  "phash": "91361e2c78646de7",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0687",
+  "class": "pituitary",
+  "cluster_id": "cluster_0599",
+  "source_file": "pid_111125_1119.png",
+  "phash": "85965edc6b4c1b8c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0688",
+  "class": "pituitary",
+  "cluster_id": "cluster_0507",
+  "source_file": "pid_98992_1626.png",
+  "phash": "c04b4a3f2d333cec",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0689",
+  "class": "pituitary",
+  "cluster_id": "cluster_0600",
+  "source_file": "pid_98874_1432.png",
+  "phash": "c7263ef8792525c2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0690",
+  "class": "pituitary",
+  "cluster_id": "cluster_0601",
+  "source_file": "pid_105638_1570.png",
+  "phash": "d0c30acf2b7c2f1c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0691",
+  "class": "pituitary",
+  "cluster_id": "cluster_0602",
+  "source_file": "pid_107429_938.png",
+  "phash": "c0623bb72dcc64b6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0692",
+  "class": "pituitary",
+  "cluster_id": "cluster_0449",
+  "source_file": "pid_101017_1029.png",
+  "phash": "c14a0f2a3e3c3db3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0693",
+  "class": "pituitary",
+  "cluster_id": "cluster_0524",
+  "source_file": "pid_112847_1007.png",
+  "phash": "d2722b0d3c647477",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0694",
+  "class": "pituitary",
+  "cluster_id": "cluster_0603",
+  "source_file": "pid_104019_1351.png",
+  "phash": "c1352ef23c4b3ce1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0695",
+  "class": "pituitary",
+  "cluster_id": "cluster_0463",
+  "source_file": "pid_98992_1822.png",
+  "phash": "953b1f6a7a616861",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0696",
+  "class": "pituitary",
+  "cluster_id": "cluster_0604",
+  "source_file": "pid_97599_1787.png",
+  "phash": "859a1f753a8c658d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0697",
+  "class": "pituitary",
+  "cluster_id": "cluster_0605",
+  "source_file": "pid_98472_1419.png",
+  "phash": "c0260b777d383cf2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0698",
+  "class": "pituitary",
+  "cluster_id": "cluster_0606",
+  "source_file": "pid_105475_1754.png",
+  "phash": "950b7e3a6b7029e1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0699",
+  "class": "pituitary",
+  "cluster_id": "cluster_0607",
+  "source_file": "pid_98871_1610.png",
+  "phash": "d00f4a3d6d373564",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0700",
+  "class": "pituitary",
+  "cluster_id": "cluster_0608",
+  "source_file": "pid_98652_1802.png",
+  "phash": "819f5cb95e1c51d4",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0701",
+  "class": "pituitary",
+  "cluster_id": "cluster_0609",
+  "source_file": "pid_103837_1715.png",
+  "phash": "950d537e1a424bfa",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0702",
+  "class": "pituitary",
+  "cluster_id": "cluster_0610",
+  "source_file": "pid_108931_1207.png",
+  "phash": "81175e111e5f5a7a",
+  "hr_h": 256,
+  "hr_w": 256
+ },
+ {
+  "id": "mri_0703",
+  "class": "pituitary",
+  "cluster_id": "cluster_0611",
+  "source_file": "pid_107495_1178.png",
+  "phash": "80895fdc1ed5589e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0704",
+  "class": "pituitary",
+  "cluster_id": "cluster_0612",
+  "source_file": "pid_113741_1151.png",
+  "phash": "c08d0bc96d0eedcd",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0705",
+  "class": "pituitary",
+  "cluster_id": "cluster_0613",
+  "source_file": "pid_109471_959.png",
+  "phash": "c4663f78393178e2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0706",
+  "class": "pituitary",
+  "cluster_id": "cluster_0614",
+  "source_file": "pid_104558_1359.png",
+  "phash": "85973ed4789839ca",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0707",
+  "class": "pituitary",
+  "cluster_id": "cluster_0615",
+  "source_file": "pid_101029_1466.png",
+  "phash": "c4935a3b6b90336e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0708",
+  "class": "pituitary",
+  "cluster_id": "cluster_0616",
+  "source_file": "pid_113741_1272.png",
+  "phash": "808d57d53b57e506",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0709",
+  "class": "pituitary",
+  "cluster_id": "cluster_0617",
+  "source_file": "pid_110518_1099.png",
+  "phash": "d08d4bd26e9a1b63",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0710",
+  "class": "pituitary",
+  "cluster_id": "cluster_0618",
+  "source_file": "pid_97416_1387.png",
+  "phash": "c0e43f9b7858616d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0711",
+  "class": "pituitary",
+  "cluster_id": "cluster_0619",
+  "source_file": "pid_106062_1173.png",
+  "phash": "b08257991e7e3a5a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0712",
+  "class": "pituitary",
+  "cluster_id": "cluster_0620",
+  "source_file": "pid_101724_1482.png",
+  "phash": "854a1f3c79357c25",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0713",
+  "class": "pituitary",
+  "cluster_id": "cluster_0621",
+  "source_file": "pid_97890_1410.png",
+  "phash": "d0622b3d78f2659a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0714",
+  "class": "pituitary",
+  "cluster_id": "cluster_0468",
+  "source_file": "pid_111785_1244.png",
+  "phash": "808b57f55a1e38ea",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0715",
+  "class": "pituitary",
+  "cluster_id": "cluster_0622",
+  "source_file": "pid_109898_969.png",
+  "phash": "d0720f3c3c347973",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0716",
+  "class": "pituitary",
+  "cluster_id": "cluster_0623",
+  "source_file": "pid_109471_960.png",
+  "phash": "c4262e72393969f3",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0717",
+  "class": "pituitary",
+  "cluster_id": "cluster_0624",
+  "source_file": "pid_108858_1068.png",
+  "phash": "85995eda681ecc59",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0718",
+  "class": "pituitary",
+  "cluster_id": "cluster_0568",
+  "source_file": "pid_104558_1725.png",
+  "phash": "950a177a28ff6a68",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0719",
+  "class": "pituitary",
+  "cluster_id": "cluster_0625",
+  "source_file": "pid_101724_1664.png",
+  "phash": "811f7f386ae13865",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0720",
+  "class": "pituitary",
+  "cluster_id": "cluster_0626",
+  "source_file": "pid_104684_1737.png",
+  "phash": "908457df4e3e1ad2",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0721",
+  "class": "pituitary",
+  "cluster_id": "cluster_0627",
+  "source_file": "pid_102648_1486.png",
+  "phash": "d0cf46534ea30b79",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0722",
+  "class": "pituitary",
+  "cluster_id": "cluster_0628",
+  "source_file": "pid_105538_1566.png",
+  "phash": "d4692fa56834b572",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0723",
+  "class": "pituitary",
+  "cluster_id": "cluster_0629",
+  "source_file": "pid_98472_1796.png",
+  "phash": "809f57391e96731a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0724",
+  "class": "pituitary",
+  "cluster_id": "cluster_0630",
+  "source_file": "pid_103046_1674.png",
+  "phash": "808f57de155f1a98",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0725",
+  "class": "pituitary",
+  "cluster_id": "cluster_0631",
+  "source_file": "pid_112847_1261.png",
+  "phash": "d40b523e2bf57826",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0726",
+  "class": "pituitary",
+  "cluster_id": "cluster_0632",
+  "source_file": "pid_97416_1766.png",
+  "phash": "95ca171d1abe781a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0727",
+  "class": "pituitary",
+  "cluster_id": "cluster_0633",
+  "source_file": "pid_104912_1743.png",
+  "phash": "810b577d6a782be1",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0728",
+  "class": "pituitary",
+  "cluster_id": "cluster_0634",
+  "source_file": "pid_108931_1075.png",
+  "phash": "c04f1e396fb02de2",
+  "hr_h": 256,
+  "hr_w": 256
+ },
+ {
+  "id": "mri_0729",
+  "class": "pituitary",
+  "cluster_id": "cluster_0635",
+  "source_file": "pid_101724_1293.png",
+  "phash": "c1373ee8792531c6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0730",
+  "class": "pituitary",
+  "cluster_id": "cluster_0636",
+  "source_file": "pid_97416_1394.png",
+  "phash": "81837bda389b646d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0731",
+  "class": "pituitary",
+  "cluster_id": "cluster_0637",
+  "source_file": "pid_98992_1436.png",
+  "phash": "d4666b3d3cc56132",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0732",
+  "class": "pituitary",
+  "cluster_id": "cluster_0638",
+  "source_file": "pid_107429_1186.png",
+  "phash": "950a7f782a7168e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0733",
+  "class": "pituitary",
+  "cluster_id": "cluster_0595",
+  "source_file": "pid_98472_1601.png",
+  "phash": "855a1f6d7809762d",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0734",
+  "class": "pituitary",
+  "cluster_id": "cluster_0639",
+  "source_file": "pid_114361_1019.png",
+  "phash": "c03e2f733cc43473",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0735",
+  "class": "pituitary",
+  "cluster_id": "cluster_0640",
+  "source_file": "pid_112074_1246.png",
+  "phash": "c49d5af6281a2de9",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0736",
+  "class": "pituitary",
+  "cluster_id": "cluster_0641",
+  "source_file": "pid_101305_1476.png",
+  "phash": "c0972f4a3f8c7469",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0737",
+  "class": "pituitary",
+  "cluster_id": "cluster_0642",
+  "source_file": "pid_109769_1087.png",
+  "phash": "d08f1ad76e521b4c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0738",
+  "class": "pituitary",
+  "cluster_id": "cluster_0643",
+  "source_file": "pid_106062_713.png",
+  "phash": "80b74fb20b7c6d62",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0739",
+  "class": "pituitary",
+  "cluster_id": "cluster_0644",
+  "source_file": "pid_102648_1299.png",
+  "phash": "d0d12f8f6c0e743c",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0740",
+  "class": "pituitary",
+  "cluster_id": "cluster_0645",
+  "source_file": "pid_102648_1667.png",
+  "phash": "81965f151ec77856",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0741",
+  "class": "pituitary",
+  "cluster_id": "cluster_0489",
+  "source_file": "pid_97890_1793.png",
+  "phash": "950a7f782af86931",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0742",
+  "class": "pituitary",
+  "cluster_id": "cluster_0522",
+  "source_file": "pid_103837_1531.png",
+  "phash": "d00f3a2d3cf16d34",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0743",
+  "class": "pituitary",
+  "cluster_id": "cluster_0646",
+  "source_file": "pid_112074_1132.png",
+  "phash": "87597a493d786634",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0744",
+  "class": "pituitary",
+  "cluster_id": "cluster_0647",
+  "source_file": "pid_103478_1310.png",
+  "phash": "c4e03b1f793c2563",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0745",
+  "class": "pituitary",
+  "cluster_id": "cluster_0648",
+  "source_file": "pid_101305_1477.png",
+  "phash": "c0973e4b3f0c7368",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0746",
+  "class": "pituitary",
+  "cluster_id": "cluster_0649",
+  "source_file": "pid_114094_1022.png",
+  "phash": "d5343e6369b124e6",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0747",
+  "class": "pituitary",
+  "cluster_id": "cluster_0581",
+  "source_file": "pid_103670_1701.png",
+  "phash": "900a577d1a1f5b9a",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0748",
+  "class": "pituitary",
+  "cluster_id": "cluster_0650",
+  "source_file": "pid_107505_940.png",
+  "phash": "c0f11f6b68643c6e",
+  "hr_h": 512,
+  "hr_w": 512
+ },
+ {
+  "id": "mri_0749",
+  "class": "pituitary",
+  "cluster_id": "cluster_0651",
+  "source_file": "pid_103582_1506.png",
+  "phash": "d02f7a792c336c61",
+  "hr_h": 512,
+  "hr_w": 512
+ }
+]

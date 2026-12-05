@@ -1,30 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this code, the manifest, or the benchmark results, please cite the paper below."
-title: "Brain-MRI-SR-Benchmark: Benchmarking Off-the-Shelf Deep Learning Super-Resolution Models on Public Brain Tumor MRI"
+title: "Brain-MRI-SR-Benchmark: Multi-degradation, leakage-controlled evaluation pipeline for off-the-shelf brain MRI super-resolution"
+message: "If you use this software or benchmark results, please cite it using the metadata below."
 type: software
+version: 3.0.0
+date-released: 2026-12-05
+doi: 10.5281/zenodo.23447803
+url: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
+repository-code: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
+license: MIT
 authors:
   - family-names: Owais
     given-names: Mohammad
-    email: owaiskhan2501000@gmail.com
-    orcid: "https://orcid.org/0009-0005-2319-3284"
     affiliation: "Department of Computer Science, Abbottabad University of Science and Technology, Abbottabad, Pakistan"
+    email: owaiskhan2501000@gmail.com
   - family-names: Owais
     given-names: Muhammad
-    email: owaiskhana635@gmail.com
     affiliation: "Faculty of Systems Design, Tokyo Metropolitan University, Tokyo, Japan"
-repository-code: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
-license: MIT
-version: 1.0.1
-date-released: 2026-10-19
-doi: 10.5281/zenodo.23467749
-preferred-citation:
-  type: unpublished
-  title: "Benchmarking Off-the-Shelf Deep Learning Super-Resolution Models on Public Brain Tumor MRI: A CNN-versus-Transformer Comparison Without Fine-Tuning"
-  authors:
-    - family-names: Owais
-      given-names: Mohammad
-    - family-names: Owais
-      given-names: Muhammad
-  year: 2026
-  notes: "Manuscript under review, Visual Computing for Industry, Biomedicine, and Art"
-  url: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
+    email: owaiskhana635@gmail.com
+keywords:
+  - brain-mri
+  - super-resolution
+  - degradation-mismatch
+  - factorial-ablation
+  - data-leakage
+  - perception-distortion-tradeoff

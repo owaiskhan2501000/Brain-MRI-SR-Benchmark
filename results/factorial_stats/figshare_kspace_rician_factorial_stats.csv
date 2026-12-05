@@ -1,0 +1,13 @@
+controlled_factor,model_A,model_B,metric,mean_A,mean_B,diff_A_minus_B,CI95_lo,CI95_hi,p_wilcoxon
+"Architecture (Transformer vs CNN, Bicubic+L1)",SwinIR,EDSR,PSNR_mask,22.6488,22.8513,-0.2026,-0.2084,-0.1966,3.67455146089189e-124
+"Architecture (Transformer vs CNN, Bicubic+L1)",SwinIR,EDSR,SSIM_mask,0.5737,0.5958,-0.0221,-0.0226,-0.0216,1.9918976079452173e-124
+"Architecture (Transformer vs CNN, Bicubic+L1)",SwinIR,EDSR,LPIPS,0.3149,0.32,-0.0051,-0.006,-0.0042,7.962413993833254e-27
+"Objective (L1/PSNR vs GAN, RRDBNet+Blind)",RealESRNet,RealESRGAN,PSNR_mask,23.5712,22.2836,1.2876,1.2552,1.3187,1.9918976079452173e-124
+"Objective (L1/PSNR vs GAN, RRDBNet+Blind)",RealESRNet,RealESRGAN,SSIM_mask,0.7461,0.6865,0.0595,0.0583,0.0608,1.9918976079452173e-124
+"Objective (L1/PSNR vs GAN, RRDBNet+Blind)",RealESRNet,RealESRGAN,LPIPS,0.198,0.226,-0.028,-0.0296,-0.0262,1.6513874146215048e-100
+"Pretraining Degradation (Bicubic vs Blind, RRDBNet+GAN)",ESRGAN,RealESRGAN,PSNR_mask,17.6538,22.2836,-4.6298,-4.6996,-4.5591,1.9918976079452173e-124
+"Pretraining Degradation (Bicubic vs Blind, RRDBNet+GAN)",ESRGAN,RealESRGAN,SSIM_mask,0.2168,0.6865,-0.4698,-0.4725,-0.4668,1.9918976079452173e-124
+"Pretraining Degradation (Bicubic vs Blind, RRDBNet+GAN)",ESRGAN,RealESRGAN,LPIPS,0.6222,0.226,0.3962,0.3929,0.3994,1.9918976079452173e-124
+Combined Effect (Bicubic+L1 vs Blind+GAN),SwinIR,RealESRGAN,PSNR_mask,22.6488,22.2836,0.3652,0.317,0.4154,9.982740270027417e-41
+Combined Effect (Bicubic+L1 vs Blind+GAN),SwinIR,RealESRGAN,SSIM_mask,0.5737,0.6865,-0.1128,-0.1156,-0.1099,3.704066126052453e-124
+Combined Effect (Bicubic+L1 vs Blind+GAN),SwinIR,RealESRGAN,LPIPS,0.3149,0.226,0.0889,0.0835,0.0941,9.818321081579877e-102

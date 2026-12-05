@@ -1,0 +1,18 @@
+{
+  "source_root": "/content/Brain_MRI_External_Val",
+  "total_unique_after_exact_dedup": 3051,
+  "removed_exact_sha256": 0,
+  "removed_exact_phash": 13,
+  "corrupt_skipped": 0,
+  "sampled_total": 750,
+  "near_dup_hamming_threshold": 6,
+  "near_dup_pairs_found": 108,
+  "unique_clusters_for_group_split": 652,
+  "degradations_generated": [
+    "bicubic",
+    "kspace_rician",
+    "blur_rician"
+  ],
+  "rician_sigma": 5.0,
+  "blur_sigma": 1.6
+}

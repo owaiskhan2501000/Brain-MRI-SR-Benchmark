@@ -1,0 +1,167 @@
+{
+  "dataset": "kaggle_primary",
+  "degradation": "blur_rician",
+  "protocol": "5-fold StratifiedGroupKFold grouped by pHash near-duplicate cluster_id (zero leakage asserted); ResNet-18 trained 5 epochs on HR.",
+  "results": {
+    "HR": {
+      "acc_per_fold": [
+        94.86,
+        94.75,
+        95.01,
+        92.89,
+        95.36
+      ],
+      "acc_mean": 94.58,
+      "acc_sd": 0.97,
+      "macro_f1_per_fold": [
+        94.91,
+        94.7,
+        95.04,
+        93.16,
+        95.41
+      ],
+      "macro_f1_mean": 94.65,
+      "macro_f1_sd": 0.87
+    },
+    "Bicubic": {
+      "acc_per_fold": [
+        75.14,
+        85.2,
+        77.95,
+        56.32,
+        87.16
+      ],
+      "acc_mean": 76.35,
+      "acc_sd": 12.25,
+      "macro_f1_per_fold": [
+        75.4,
+        84.4,
+        77.72,
+        56.11,
+        87.39
+      ],
+      "macro_f1_mean": 76.2,
+      "macro_f1_sd": 12.24
+    },
+    "EDSR": {
+      "acc_per_fold": [
+        82.16,
+        88.54,
+        85.56,
+        69.74,
+        88.52
+      ],
+      "acc_mean": 82.91,
+      "acc_sd": 7.82,
+      "macro_f1_per_fold": [
+        82.17,
+        88.55,
+        85.63,
+        70.36,
+        88.14
+      ],
+      "macro_f1_mean": 82.97,
+      "macro_f1_sd": 7.49
+    },
+    "Waifu2x": {
+      "acc_per_fold": [
+        87.57,
+        88.07,
+        85.83,
+        70.79,
+        92.35
+      ],
+      "acc_mean": 84.92,
+      "acc_sd": 8.26,
+      "macro_f1_per_fold": [
+        87.53,
+        87.96,
+        85.93,
+        70.52,
+        92.44
+      ],
+      "macro_f1_mean": 84.88,
+      "macro_f1_sd": 8.38
+    },
+    "SwinIR": {
+      "acc_per_fold": [
+        82.16,
+        88.78,
+        83.99,
+        68.16,
+        87.16
+      ],
+      "acc_mean": 82.05,
+      "acc_sd": 8.19,
+      "macro_f1_per_fold": [
+        81.83,
+        88.55,
+        84.0,
+        67.99,
+        85.9
+      ],
+      "macro_f1_mean": 81.65,
+      "macro_f1_sd": 8.03
+    },
+    "ESRGAN": {
+      "acc_per_fold": [
+        28.11,
+        53.7,
+        51.97,
+        51.84,
+        69.4
+      ],
+      "acc_mean": 51.0,
+      "acc_sd": 14.76,
+      "macro_f1_per_fold": [
+        19.45,
+        45.77,
+        46.45,
+        48.46,
+        61.0
+      ],
+      "macro_f1_mean": 44.23,
+      "macro_f1_sd": 15.17
+    },
+    "RealESRNet": {
+      "acc_per_fold": [
+        77.3,
+        72.79,
+        74.02,
+        65.53,
+        74.59
+      ],
+      "acc_mean": 72.84,
+      "acc_sd": 4.41,
+      "macro_f1_per_fold": [
+        78.23,
+        72.61,
+        74.86,
+        63.94,
+        73.16
+      ],
+      "macro_f1_mean": 72.56,
+      "macro_f1_sd": 5.29
+    },
+    "RealESRGAN": {
+      "acc_per_fold": [
+        85.14,
+        85.92,
+        84.78,
+        80.0,
+        89.34
+      ],
+      "acc_mean": 85.04,
+      "acc_sd": 3.35,
+      "macro_f1_per_fold": [
+        85.63,
+        86.3,
+        85.21,
+        80.29,
+        89.69
+      ],
+      "macro_f1_mean": 85.42,
+      "macro_f1_sd": 3.37
+    }
+  }
+}

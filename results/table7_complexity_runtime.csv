@@ -1,0 +1,6 @@
+model,arch,params_M,latency_ms_mean,latency_ms_sd
+ESRGAN,RRDBNet-23 (CNN),16.698,138.73,0.64
+RealESRNet,RRDBNet-23 (CNN),16.698,138.73,0.64
+RealESRGAN,RRDBNet-23 (CNN),16.698,138.73,0.64
+EDSR,EDSR-base (CNN),1.518,16.86,0.35
+SwinIR,SwinIR-M (Transformer),11.9,357.51,64.84

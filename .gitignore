@@ -1,7 +1,34 @@
+# Python & Jupyter
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editor
 .DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Large raw datasets, checkpoints, and temporary artifacts
 *.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.mat
+*.h5
+*.hdf5
+*.nii
+*.nii.gz
 *.zip
-core
+*.tar.gz
+raw_data/
+datasets/
+hr_images/
+lr_images/
+sr_outputs/
+weights/
+core/
+kaggle.json
