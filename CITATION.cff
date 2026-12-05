@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Brain-MRI-SR-Benchmark: Multi-degradation, leakage-controlled evaluation pipeline for off-the-shelf brain MRI super-resolution"
 message: "If you use this software or benchmark results, please cite it using the metadata below."
 type: software
-version: 3.0.0
+version: 3.0.1
 date-released: 2026-12-05
 doi: 10.5281/zenodo.23447803
 url: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
