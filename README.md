@@ -2,11 +2,11 @@
 
 ### A Dual-Cohort, Leakage-Controlled Evaluation
 
-![Python](https://img.shields.io/badge/Python-3.13.16-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.14.1%2Bcu130-ee4c2c)
-![Platform](https://img.shields.io/badge/Platform-Google%20Colab%20(Tesla%20T4)-f9ab00)
-![License](https://img.shields.io/badge/License-MIT-green)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23447803.svg)](https://doi.org/10.5281/zenodo.23447803)
+
+
+
+
+[](https://doi.org/10.5281/zenodo.23447803)
 
 This repository archives the reproducible notebook pipeline (`SR_Master_Pipeline_v3.ipynb`), deduplicated cohort manifests, deduplication reports, per-slice evaluation logs, 42-run summary table (`master_cross_degradation_summary.csv`), and manuscript figures for:
 
@@ -61,7 +61,7 @@ Brain-MRI-SR-Benchmark/
 ├── figures/                               # Manuscript figures (300 DPI)
 ├── scripts/
 │   └── verify_v3_summary.py               # Quick integrity verifier for the 42-run master CSV
-├── CITATION.cff                           # Machine-readable citation metadata (v3.0.0)
+├── CITATION.cff                           # Machine-readable citation metadata (v3.0.1)
 ├── requirements.txt                       # Python dependencies
 └── LICENSE                                # MIT License
 ```
@@ -103,4 +103,4 @@ To reproduce all 42 runs from scratch, open `SR_Master_Pipeline_v3.ipynb` in Goo
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](https://www.google.com/search?q=LICENSE).
