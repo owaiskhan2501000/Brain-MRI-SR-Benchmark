@@ -11,3 +11,7 @@ lpips
 imagehash==4.3.2
 h5py
 tqdm
+timm
+super-image
+scikit-image
+opencv-python
