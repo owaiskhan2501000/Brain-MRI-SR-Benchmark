@@ -1,0 +1,5 @@
+slice_id,class,inset_y0,inset_x0,Bicubic,EDSR,Waifu2x,SwinIR,ESRGAN,RealESRNet,RealESRGAN
+mri_0010,glioma,210,210,4.74,6.63,5.7,7.58,16.29,3.66,4.11
+mri_0510,meningioma,234,209,11.71,14.35,13.45,14.94,33.6,11.97,13.2
+mri_1009,notumor,119,75,9.16,11.09,10.26,11.6,26.08,9.51,12.48
+mri_1435,pituitary,206,211,7.42,9.54,8.84,10.41,22.98,7.46,8.85
