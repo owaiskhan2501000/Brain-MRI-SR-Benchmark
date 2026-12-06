@@ -2,15 +2,13 @@
 
 ### A Dual-Cohort, Leakage-Controlled Evaluation
 
-
-
-
-
-[](https://doi.org/10.5281/zenodo.23447803)
+[[https://zenodo.org/badge/DOI/10.5281/zenodo.23447803.svg]](https://doi.org/10.5281/zenodo.23447803)
+[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
+[[https://img.shields.io/badge/Python-3.13%2B-blue.svg]](https://www.python.org/)
 
 This repository archives the reproducible notebook pipeline (`SR_Master_Pipeline_v3.ipynb`), deduplicated cohort manifests, deduplication reports, per-slice evaluation logs, 42-run summary table (`master_cross_degradation_summary.csv`), and manuscript figures for:
 
-> **Mohammad Owais\*** and **Muhammad Owais**, *"Degradation-Induced Ranking Reversal in Off-the-Shelf Brain MRI Super-Resolution: A Dual-Cohort, Leakage-Controlled Evaluation,"* manuscript submitted for peer review, 2026.
+> **Mohammad Owais\*** and **Muhammad Owais**, *"Degradation-Induced Ranking Reversal in Off-the-Shelf Brain MRI Super-Resolution: A Dual-Cohort, Leakage-Controlled Evaluation,"* manuscript in preparation for submission to *Radiological Physics and Technology* (Springer Nature), 2026.
 >
 > \*Department of Computer Science, Abbottabad University of Science and Technology, Abbottabad, Pakistan (`owaiskhan2501000@gmail.com`)  
 > Faculty of Systems Design, Tokyo Metropolitan University, Tokyo, Japan (`owaiskhana635@gmail.com`)
@@ -24,8 +22,8 @@ Pretrained single-image super-resolution (SISR) networks developed on natural ph
 This benchmark evaluates **seven frozen 4× SISR methods** across **two public 2D brain tumor MRI cohorts** and **three degradation regimes** (`2 × 3 × 7 = 42` experimental runs):
 
 - **Dual Cohorts & Leakage Guard**
-  - **Kaggle Composite Archive (`n = 1,916` clean slices, 4 classes):** Pre-sampling SHA-256 + 64-bit DCT pHash deduplication removed 84 exact duplicates (28 SHA-256, 56 exact pHash; 0 corrupt). Pairwise Hamming distance (≤ 6) Union-Find clustering merged 405 near-duplicate pairs into **1,584 disjoint clusters** (`cluster_id`).
-  - **Figshare Cheng Clinical Source Cohort (`n = 750` balanced T1-CE slices, 3 classes):** Native 512×512 MATLAB HDF5 slices (13 exact pHash duplicates removed from 3,064 raw slices) spanning **212 documented clinical patients** (`PID`, 652 pHash clusters).
+  - **Kaggle Composite Archive (`kaggle_primary` in CSVs; `n = 1,916` clean slices, 4 classes):** Pre-sampling SHA-256 + 64-bit DCT pHash deduplication removed 84 exact duplicates (28 SHA-256, 56 exact pHash; 0 corrupt). Pairwise Hamming distance (≤ 6) Union-Find clustering merged 405 near-duplicate pairs into **1,584 disjoint clusters** (`cluster_id`).
+  - **Figshare Cheng Clinical Source Cohort (`external_val` in CSVs; `n = 750` balanced T1-CE slices, 3 classes):** Native 512×512 MATLAB HDF5 slices (13 exact pHash duplicates removed from 3,064 raw slices) spanning **212 documented clinical patients** (`PID`, 652 pHash clusters). *(Note: Because the Kaggle archive includes JPEG-converted slices originating from Cheng et al., the two cohorts share partial source overlap and are not treated as statistically independent.)*
 - **Three 4× LR Degradation Regimes (synthesized once per cohort as lossless PNGs)**
   1. `bicubic` — Antialiased 4× bicubic downsampling (Pillow `Image.BICUBIC`).
   2. `kspace_rician` — Centered 2D FFT 1/4 × 1/4 k-space truncation (Gibbs ringing) + complex Gaussian noise (`σ = 5.0`) followed by magnitude reconstruction (Rician noise).
@@ -103,4 +101,4 @@ To reproduce all 42 runs from scratch, open `SR_Master_Pipeline_v3.ipynb` in Goo
 
 ## License
 
-Released under the [MIT License](https://www.google.com/search?q=LICENSE).
+Released under the [MIT License](LICENSE).
