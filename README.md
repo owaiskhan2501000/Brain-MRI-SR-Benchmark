@@ -2,9 +2,9 @@
 
 ### A Dual-Cohort, Leakage-Controlled Evaluation
 
-[[https://zenodo.org/badge/DOI/10.5281/zenodo.23447803.svg]](https://doi.org/10.5281/zenodo.23447803)
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
-[[https://img.shields.io/badge/Python-3.13%2B-blue.svg]](https://www.python.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23447803.svg)](https://doi.org/10.5281/zenodo.23447803)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-blue.svg)](https://www.python.org/)
 
 This repository archives the reproducible notebook pipeline (`SR_Master_Pipeline_v3.ipynb`), deduplicated cohort manifests, deduplication reports, per-slice evaluation logs, 42-run summary table (`master_cross_degradation_summary.csv`), and manuscript figures for:
 
@@ -28,7 +28,7 @@ This benchmark evaluates **seven frozen 4× SISR methods** across **two public 2
   1. `bicubic` — Antialiased 4× bicubic downsampling (Pillow `Image.BICUBIC`).
   2. `kspace_rician` — Centered 2D FFT 1/4 × 1/4 k-space truncation (Gibbs ringing) + complex Gaussian noise (`σ = 5.0`) followed by magnitude reconstruction (Rician noise).
   3. `blur_rician` — Isotropic Gaussian PSF smoothing (`σ = 1.6`), 4× spatial decimation, and Rician noise (`σ = 5.0`).
-- **Seven Frozen 4× SISR Methods:** Bicubic interpolation, EDSR (`1.518M`), Waifu2x (`0.550M`), SwinIR-M (`11.900M`), ESRGAN (`16.698M`), Real-ESRNet (`16.698M`), and Real-ESRGAN (`16.698M`).
+- **Seven Frozen 4× SISR Methods:** Bicubic interpolation, EDSR (`1.518M`), Waifu2x (`0.552M`), SwinIR-M (`11.900M`), ESRGAN (`16.698M`), Real-ESRNet (`16.698M`), and Real-ESRGAN (`16.698M`).
 - **Evaluation Protocol:** Foreground head-mask `PSNR_mask` and `SSIM_mask` (4-pixel border crop), full-frame `LPIPS` (AlexNet), paired checkpoint contrasts (`ΔPSNR` + 95% bootstrap CIs & Wilcoxon signed-rank tests), dynamic 96×96 ROI residual MAE maps, zero-leakage 5-fold `StratifiedGroupKFold` ResNet-18 classification (Accuracy & Macro-F1), and CUDA-synchronized NVIDIA Tesla T4 latencies.
 
 ---
@@ -102,3 +102,7 @@ To reproduce all 42 runs from scratch, open `SR_Master_Pipeline_v3.ipynb` in Goo
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Note on Table 7 (complexity and latency)
+
+`results/table7_complexity_runtime.csv` archives the GPU-profiled models (EDSR, ESRGAN, Real-ESRNet, Real-ESRGAN, SwinIR-M) timed with `torch.cuda.synchronize()` (10 warm-up + 50 passes, Tesla T4). Bicubic (no learned parameters) and Waifu2x (external `nunif` CLI, two sequential 2x passes) are not part of that GPU harness. Waifu2x UpConv-7 has 0.552 M parameters (counted from the released `upconv_7/photo` weights), and its end-to-end CLI wall-clock cost in the Kaggle run was about 52 ms/image over 1,916 slices, including file I/O.
