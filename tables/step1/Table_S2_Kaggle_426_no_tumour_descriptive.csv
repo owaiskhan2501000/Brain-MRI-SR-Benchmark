@@ -1,0 +1,22 @@
+degradation,model,PSNR_mask,SSIM_mask,LPIPS,n_slices,n_true_patients,interpretation
+bicubic,Bicubic,21.914376000353478,0.669940563957447,0.38658182085120063,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,EDSR,25.053286790083124,0.7740557330166266,0.22567296348197355,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,ESRGAN,22.270126552124086,0.6699956816192597,0.1557192649307525,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,RealESRGAN,20.17856883786545,0.626338183141402,0.2411548203041016,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,RealESRNet,22.331611174528266,0.6944240072849001,0.2927228231420259,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,SwinIR,25.359480163958107,0.7783794397430642,0.2216003576311077,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+bicubic,Waifu2x,24.330599724609833,0.7557897441206404,0.23278866954882377,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,Bicubic,20.61281041941436,0.5769121769883754,0.45621729040509656,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,EDSR,21.672642081481825,0.59958834356112,0.3642678076812359,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,ESRGAN,18.44866342580519,0.36890982334281724,0.5303670831829169,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,RealESRGAN,20.03933480332193,0.5879729434752521,0.2541305130356354,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,RealESRNet,21.86142110775298,0.6554176743299125,0.30931444434632716,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,SwinIR,21.675626481208734,0.5997257893812604,0.36613120680823574,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+blur_rician,Waifu2x,21.608579354158493,0.6053582111679453,0.3410031034003401,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,Bicubic,18.62731673631945,0.5173661330667005,0.41665742147556495,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,EDSR,16.743939807467658,0.43007141828100914,0.3279494432286477,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,ESRGAN,13.253397478657018,0.17868234551662396,0.5256627335654738,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,RealESRGAN,16.666609208593655,0.48447087143322565,0.2548115571234987,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,RealESRNet,17.79746462237167,0.5492741852665838,0.2987523732855566,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,SwinIR,16.552719099000996,0.42112839285759895,0.3222199208649671,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned
+kspace_rician_AS_CODED,Waifu2x,17.301577641696387,0.4665960558660903,0.2997048329999189,426,UNKNOWN,descriptive; Kaggle not independent; AS_CODED k-space is unaligned

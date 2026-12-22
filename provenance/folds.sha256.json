@@ -1,0 +1,5 @@
+{
+  "sha256": "482f4aa35892c1bffc5d1e62f1068b1a9636fca81e7bfb8170ffde2880dc7f4a",
+  "seed": 42,
+  "splitter": "5-fold StratifiedGroupKFold, shuffle=True, random_state=42, actual PID groups"
+}

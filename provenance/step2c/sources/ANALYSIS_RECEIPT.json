@@ -1,0 +1,15 @@
+{
+  "tables/Table6_per_slice_long.csv": "3297077a0456b14fc937b5177a9d859ce17575b3c8749c71f9f3481c55f0ef5a",
+  "tables/Table6_patient_seed_long.csv": "bf835b01de686fad3c99c4f523853c1277abec8e03692619b6e2d12cfb58a15d",
+  "tables/Table6_patient_means_long.csv": "086f2422ffebfda8825ee27bffa66c058b45b05a39c01fb17a3b24618f12306a",
+  "tables/Table6_segmentation_summary.csv": "ba85027c44030aad278fc86f3e87c2de347f6da1e8de58211307bf6ae2f5433c",
+  "tables/Table6_paired_comparisons.csv": "cb79c784167789fd1a76b190b96d370a8487ace2f1d41f2d75855a32ea007d93",
+  "tables/Table6_empty_prediction_counts.csv": "7bcdba6ccbf4e5b9e17a05fab4ca0a899d14c6953a95b55074eb3465ddb1f977",
+  "tables/classifier_per_slice_probabilities_long.csv": "2e1f595b2e77424d1a2a6dc80220659319f05587a3c7b0a9b7d2ca3ec82e3c28",
+  "tables/classifier_accuracy_summary.csv": "099913f731f4009a6bf04e83688966a5fc9bd096146aa491bc2f4fbe40c8103f",
+  "tables/classifier_accuracy_per_seed.csv": "a97c0c3b6b411edaffab5e3fed1c4fce353a68f20067db46b9d594e72fca4e07",
+  "tables/classifier_patient_votes.csv": "6d25c4039b65492f3ed14ad533afd7cb3d12a3f30dc87d9ea57eadb9b49f99c0",
+  "tables/classifier_McNemar_Holm.csv": "4cc040602355b7ef13a47e41ff396761c45bdee4c9c4e352fc33ba8c8aeb85f7",
+  "figures/Fig5_draft.png": "906477c5e8e972916b94dee8cb984cef7db5dc7989b890d3ff458d0bc98d16d0",
+  "figures/Fig6_draft.png": "59817a8bf00ea48c2533f39a718f3dfdb49605fd7dd6a5df83a1d8367e972481"
+}

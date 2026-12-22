@@ -1,0 +1,13 @@
+{
+  "cutpoints_mm2": [
+    489.48386666666664,
+    1155.1210999999998
+  ],
+  "counts": [
+    250,
+    250,
+    250
+  ],
+  "ties": "equal to cut goes lower",
+  "masks_sha256": "cd41f0b0b7b8859c010d9122a2046eb2a7563ce61f2cbd6a420d35de8f8dc5e3"
+}

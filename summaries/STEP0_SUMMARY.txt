@@ -1,0 +1,126 @@
+===== STEP 0 · CELL 1 · setup =====
+time            : 2026-12-11 05:56:14 UTC
+GPU             : Tesla T4  (CUDA 13.0)
+python / torch  : 3.13.18 / 2.14.1+cu130
+numpy / opencv / pillow / scikit-image : 2.4.6 / 4.14.0 / 13.0.0 / 0.25.2
+Drive folder    : /content/drive/MyDrive/BrainMRI_SR_Resubmission/step0_kspace_fix
+Drive free space: 114.8 GB
+old run in Drive: 750 HR slices in /content/drive/MyDrive/SR_Benchmark_v3/external_val/HR (will be used)
+CELL 1 RESULT   : PASS
+
+===== STEP 0 · CELL 2 · patch self-test (synthetic phantom, no noise) =====
+known shift (2, -3) px measured as          : (+2.00, -3.00)
+ORIGINAL function, shift of LR vs HR (dy,dx): (+1.50, +1.50) px   expected (+1.50, +1.50)
+PATCHED  function, shift of LR vs HR (dy,dx): (-0.01, -0.00) px   expected ( 0.00,  0.00)
+bicubic interpolation PSNR, original -> patched: 29.17 -> 38.13 dB
+noise stream unchanged by the patch          : True
+CELL 2 RESULT   : PASS
+
+===== STEP 0 · CELL 3 · inputs and regression test (original code vs archived numbers) =====
+manifest        : 750 slices, 212 patients, classes ['glioma', 'meningioma', 'pituitary']
+HR slices from  : Drive: /content/drive/MyDrive/SR_Benchmark_v3/external_val/HR
+HR fingerprint  : cd697d35dbc5eb11  (expected cd697d35dbc5eb11)
+bicubic-interpolation PSNR, recomputed minus archived, largest difference over 750 slices:
+   bicubic                  0.000000 dB
+   kspace_rician_AS_CODED   0.000000 dB
+   blur_rician              0.000000 dB
+regenerated old k-space LR vs the files in your Drive: 750 of 750 identical, pixel for pixel
+slices that will be processed: 750 of 750
+time            : 551 s
+CELL 3 RESULT   : PASS (HR slices, noise seed and scoring code reproduce the archive)
+
+===== STEP 0 · CELL 4 · aligned LR set and registration test (Table S3) =====
+aligned LR slices written: 750
+shift of bicubic-upsampled LR relative to HR, mean over 212 patients [95% CI], HR pixels:
+   arm                      vertical (dy)              horizontal (dx)            p95 |.|   < 0.05 px
+   bicubic                  +0.0038 [+0.0025, +0.0052]   -0.0001 [-0.0010, +0.0008]   0.030     PASS
+   blur_rician              +0.0079 [+0.0058, +0.0101]   -0.0005 [-0.0018, +0.0008]   0.050     PASS
+   kspace_rician_AS_CODED   +1.4991 [+1.4978, +1.5005]   +1.5003 [+1.4992, +1.5014]   1.520     (old arm, superseded)
+   kspace_rician_ALIGNED    +0.0010 [-0.0003, +0.0022]   -0.0010 [-0.0020, +0.0000]   0.030     PASS
+bicubic interpolation in the k-space arm, mean head-mask PSNR over 750 slices: 24.80 dB as coded -> 29.81 dB aligned
+in-mask SNR at sigma = 5: median 13.7 (IQR 12.1 to 15.2)
+time            : 274 s
+CELL 4 RESULT   : PASS (all three arms are aligned to better than 0.05 px)
+
+===== STEP 0 · CELL 5 · seven methods re-run on the aligned k-space LR set =====
+model regression test on 12 slices of the ORIGINAL k-space LR (recomputed minus archived PSNR, largest difference):
+   Bicubic     0.00000 dB
+   EDSR        0.00000 dB
+   Waifu2x     0.00088 dB
+   SwinIR      0.00000 dB
+   ESRGAN      0.00000 dB
+   RealESRNet  0.00000 dB
+   RealESRGAN  0.00000 dB
+outputs on the aligned LR set (slices per method):
+   Bicubic     750 PNG   zip in Drive: yes   sha256 n/a
+   EDSR        750 PNG   zip in Drive: yes   sha256 9302a679cf3e
+   Waifu2x     750 PNG   zip in Drive: yes   sha256 c650dc16e851
+   SwinIR      750 PNG   zip in Drive: yes   sha256 129dc773ba2d
+   ESRGAN      750 PNG   zip in Drive: yes   sha256 ff704c30ff56
+   RealESRNet  750 PNG   zip in Drive: yes   sha256 a820b9bde89a
+   RealESRGAN  750 PNG   zip in Drive: yes   sha256 4fa0d38905f7
+time            : 1363 s
+CELL 5 RESULT   : PASS
+
+===== STEP 0 · CELL 6 · slice-level scores of the aligned k-space arm (mean over 750 slices) =====
+rows written    : 5250 (= 750 slices x 7 methods)
+   method      PSNR_mask old -> new   SSIM_mask old -> new   LPIPS old -> new      
+   Bicubic      24.80 ->  29.81 dB     0.7162 -> 0.8171       0.2752 -> 0.2674
+   EDSR         22.85 ->  27.47 dB     0.5958 -> 0.7200       0.3200 -> 0.3129
+   Waifu2x      23.37 ->  28.45 dB     0.6391 -> 0.7607       0.2891 -> 0.2811
+   SwinIR       22.65 ->  26.95 dB     0.5737 -> 0.6934       0.3149 -> 0.3078
+   ESRGAN       17.65 ->  18.68 dB     0.2168 -> 0.2770       0.6222 -> 0.6218
+   RealESRNet   23.57 ->  27.91 dB     0.7461 -> 0.8363       0.1980 -> 0.1919
+   RealESRGAN   22.28 ->  25.01 dB     0.6865 -> 0.7615       0.2260 -> 0.2222
+internal check (Bicubic row equals Cell 4 value): largest difference 0.00e+00 dB
+time            : 218 s
+CELL 6 RESULT   : PASS
+
+===== STEP 0 · CELL 7 · patient-level results, aligned k-space arm (212 patients, 750 slices, 10,000 bootstrap resamples) =====
+   method      PSNR_mask dB [95% CI]     SSIM_mask [95% CI]          LPIPS [95% CI]             
+   Bicubic     29.87 [29.75, 29.99]      0.8178 [0.8150, 0.8204]     0.2681 [0.2643, 0.2720]    
+   EDSR        27.52 [27.42, 27.62]      0.7207 [0.7179, 0.7235]     0.3147 [0.3095, 0.3196]    
+   Waifu2x     28.49 [28.40, 28.59]      0.7613 [0.7589, 0.7635]     0.2831 [0.2777, 0.2883]    
+   SwinIR      27.00 [26.91, 27.09]      0.6944 [0.6913, 0.6975]     0.3094 [0.3051, 0.3136]    
+   ESRGAN      18.74 [18.65, 18.83]      0.2772 [0.2749, 0.2794]     0.6212 [0.6161, 0.6265]    
+   RealESRNet  27.90 [27.76, 28.04]      0.8365 [0.8338, 0.8389]     0.1916 [0.1871, 0.1962]    
+   RealESRGAN  25.02 [24.88, 25.16]      0.7625 [0.7590, 0.7660]     0.2207 [0.2159, 0.2255]    
+PSNR_mask minus bicubic interpolation, paired per patient:
+   EDSR        -2.355 dB [-2.390, -2.319]   better in   0.0% of patients   Holm p = 9.30e-36
+   Waifu2x     -1.379 dB [-1.421, -1.338]   better in   0.0% of patients   Holm p = 9.30e-36
+   SwinIR      -2.873 dB [-2.916, -2.829]   better in   0.0% of patients   Holm p = 9.30e-36
+   ESRGAN      -11.134 dB [-11.213, -11.054]   better in   0.0% of patients   Holm p = 9.30e-36
+   RealESRNet  -1.969 dB [-2.111, -1.827]   better in   2.4% of patients   Holm p = 9.30e-36
+   RealESRGAN  -4.851 dB [-4.980, -4.721]   better in   0.0% of patients   Holm p = 9.30e-36
+structured contrasts (PSNR_mask, A minus B):
+   SwinIR      - EDSR        -0.518 dB [-0.538, -0.497]
+   RealESRNet  - RealESRGAN  +2.882 dB [+2.820, +2.946]
+   ESRGAN      - RealESRGAN  -6.283 dB [-6.411, -6.157]
+   SwinIR      - RealESRGAN  +1.978 dB [+1.856, +2.099]
+order best to worst by PSNR: Bicubic > Waifu2x > RealESRNet > EDSR > SwinIR > RealESRGAN > ESRGAN
+Friedman chi2 = 1198.6, p = 9.5e-256; Nemenyi critical difference = 0.619 ranks
+Kendall tau, bicubic arm vs aligned k-space arm: +0.05 [+0.05, +0.05]
+time            : 11 s
+CELL 7 RESULT   : PASS
+
+===== STEP 0 · CELL 8 · DECISION GATE (Step 0.5) =====
+PSNR_mask minus bicubic interpolation, mean over 212 patients [95% CI], dB:
+   method      bicubic arm (clean)            k-space arm (ALIGNED)          blur arm                      
+   EDSR        +2.994 [+2.926, +3.065]        -2.355 [-2.390, -2.319]        +0.076 [+0.023, +0.128]         <- gate family
+   SwinIR      +3.158 [+3.079, +3.238]        -2.873 [-2.916, -2.829]        -0.223 [-0.282, -0.165]         <- gate family
+   ESRGAN      -0.772 [-0.896, -0.652]        -11.134 [-11.213, -11.054]     -6.805 [-6.929, -6.683]       
+   Waifu2x     +2.309 [+2.253, +2.366]        -1.379 [-1.421, -1.338]        +0.324 [+0.282, +0.365]       
+   RealESRNet  -1.706 [-1.894, -1.519]        -1.969 [-2.111, -1.827]        -0.400 [-0.556, -0.245]       
+   RealESRGAN  -5.464 [-5.647, -5.280]        -4.851 [-4.980, -4.721]        -2.934 [-3.093, -2.772]       
+gate family models that reverse in the aligned k-space arm: EDSR, SwinIR
+method pairs (of 21) that reverse between the bicubic arm and: aligned k-space 10, blur 6
+in-mask SNR     : median 13.7 (IQR 12.1 to 15.2)
+VERDICT         : RANKING REVERSAL
+meaning         : 'Ranking reversal' can stay in the title: a bicubic-trained model still loses to plain interpolation after the alignment fix.
+valid for paper : yes, all 750 slices
+
+===== STEP 0 · files in Drive =====
+folder          : /content/drive/MyDrive/BrainMRI_SR_Resubmission/step0_kspace_fix
+files saved     : 32 of 32 expected
+checkpoints     : 6 files in /content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints
+STEP 0 COMPLETE : YES

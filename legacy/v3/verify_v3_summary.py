@@ -1,10 +1,8 @@
-"""Verify integrity of the 42-run master_cross_degradation_summary.csv."""
+"""Verify integrity of the 42-run master_cross_degradation_summary.csv (v3.0.2, superseded by v4.0.0; see ERRATA.md)."""
 from pathlib import Path
 import pandas as pd
 
-csv_path = Path("master_cross_degradation_summary.csv")
-if not csv_path.exists():
-    csv_path = Path("results") / "master_cross_degradation_summary.csv"
+csv_path = Path(__file__).resolve().parent / "master_cross_degradation_summary.csv"
 
 assert csv_path.exists(), "master_cross_degradation_summary.csv not found!"
 df = pd.read_csv(csv_path)

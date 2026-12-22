@@ -1,0 +1,56 @@
+{
+  "payload": {
+    "pipeline": "3e94a16861c56bf427d9b9910908de86e72d911c02c26414f6ca837031ccd834",
+    "policy": "07854da255d19134e8e063be6cf6d88f25fb3cff60a01fa4d582042c36ff20ae",
+    "selection": "4e1ff2c82af6e970ed3b6176c13dd5a28e9b2a221eb106074c1f5eeb4a1afde9",
+    "source_2a": "c97f793e70b58e2a1879d35bca4010999d47e67a1081954b02b4420bfee60efe",
+    "lr_source_2a": "8ed46cb7522b074690f46d6776e13146e6fbad3af95be5f4e39451dbf5c5ee33",
+    "lr": "ec78cefbbc601feb88c3aa3f681f9bbff497c7b9f4c809cca69ed7f21a03a119",
+    "loaders": [
+      {
+        "repository": "https://github.com/xinntao/ESRGAN.git",
+        "commit": "73e9b634cf987f5996ac2dd33f4050922398a921",
+        "files_sha256": "78b90b6d56a35d511fa0270703f517ddfa800adb8c8c56617f6d28f8b41d7858"
+      },
+      {
+        "repository": "https://github.com/JingyunLiang/SwinIR.git",
+        "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd",
+        "files_sha256": "7c62ca265a1e90c16238034eaa6c6ed6a9c785c12c3bacf6b59c66f2d83b0c0e"
+      },
+      {
+        "repository": "https://github.com/nagadomi/nunif.git",
+        "commit": "45abf5eaa5f5a31ebfc93b6e0e1d6c57ed4b64ed",
+        "files_sha256": "336dd8bb2d7edf4281af98f222e25fb8c6ccd1b7e92bb54ef07d41d5284cb93e"
+      },
+      {
+        "module": "EdsrModel",
+        "sha256": "09838f9157bdc8801644bc0639a28f5fc7145e52c06363d528077038f9b58bd0"
+      },
+      {
+        "module": "EdsrConfig",
+        "sha256": "117ea541328024be60254bfbf5246709714a1b813b046d4a5134cbd0551bf417"
+      },
+      {
+        "module": "ImageLoader",
+        "sha256": "63f538ecd83132b04f453df554cb6bc28148f50c9d23d42ec03949c28d2a6f9c"
+      }
+    ],
+    "lpips_weights": [
+      {
+        "file": "alex.pth",
+        "sha256": "18720f55913d0af89042f13faa7e536a6ce1444a0914e6db9461355ece1e8cd5"
+      },
+      {
+        "file": "alex.pth",
+        "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      {
+        "file": "alexnet-owt-7be5be79.pth",
+        "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+      }
+    ],
+    "scoring": "unchanged Step0 uint8 grayscale border4 headmask; additional exact MSE",
+    "seed": "Figshare legacy42; bicubic independentSHA; IXI independentSHA"
+  },
+  "sha256": "1d18292acc9093164a2df39cd1329cbffa8360a34e8ca9b446ab2df4bbba3e5b"
+}

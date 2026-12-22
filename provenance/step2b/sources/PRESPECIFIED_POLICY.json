@@ -1,0 +1,53 @@
+{
+  "payload": {
+    "models": [
+      "Bicubic",
+      "EDSR",
+      "Waifu2x",
+      "SwinIR",
+      "ESRGAN",
+      "RealESRNet",
+      "RealESRGAN",
+      "RRDB_PSNR",
+      "BSRNet",
+      "BSRGAN",
+      "SwinIR_M_real_PSNR",
+      "SwinIR_M_real_GAN",
+      "SwinIR_S"
+    ],
+    "degradations": [
+      "bicubic",
+      "kspace_rician_ALIGNED",
+      "blur_rician"
+    ],
+    "sigmas": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      12
+    ],
+    "calibration_cohort": "figshare",
+    "calibration_count": 60,
+    "heldout_counts": {
+      "figshare": 152,
+      "ixi": 150
+    },
+    "selection": "lexicographic first saved slice; SHA256 STEP2B_SPLIT_2026 patient order",
+    "fit": "B=mean MSE0; G=sum(sigma^2*(mean MSE-B))/sum(sigma^4), probes1and5",
+    "error": "head-mask uint8 MSE, border4, raw0to255 squared",
+    "pair_rule": "all unordered pairs, model order fixed above",
+    "nrmse_threshold": 0.25,
+    "tau_threshold": 0.5,
+    "failure_criteria": {
+      "nrmse": 0.25,
+      "kendall_tau": 0.5,
+      "negative_gain": true
+    },
+    "simulated_noise_replicates": 1,
+    "recalibrate_ixi": false
+  },
+  "sha256": "07854da255d19134e8e063be6cf6d88f25fb3cff60a01fa4d582042c36ff20ae"
+}

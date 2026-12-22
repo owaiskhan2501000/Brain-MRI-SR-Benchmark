@@ -1,0 +1,17 @@
+threshold,kaggle_class,kaggle_manifest_slices,normal_candidate_derived_slices,mirrored_candidate_derived_slices,either_candidate_derived_slices,mirror_only_candidate_derived_slices,unique_linked_figshare_slices,unique_linked_figshare_patients,class_discordant_candidate_links
+0,glioma,500,66,397,463,397,450,87,0
+0,meningioma,499,213,210,423,210,356,71,0
+0,notumor,426,0,0,0,0,0,0,0
+0,pituitary,491,234,202,436,202,390,62,1
+2,glioma,500,86,413,499,413,525,87,0
+2,meningioma,499,236,217,453,217,396,76,3
+2,notumor,426,0,0,0,0,0,0,0
+2,pituitary,491,270,206,476,206,457,62,2
+4,glioma,500,89,415,500,411,639,94,9
+4,meningioma,499,238,218,453,215,448,82,25
+4,notumor,426,4,3,6,2,8,5,11
+4,pituitary,491,271,206,477,206,551,62,2
+6,glioma,500,108,420,500,392,892,129,74
+6,meningioma,499,251,236,455,204,601,115,153
+6,notumor,426,18,12,25,7,40,28,72
+6,pituitary,491,274,216,477,203,674,72,24

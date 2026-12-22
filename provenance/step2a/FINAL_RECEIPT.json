@@ -1,0 +1,21 @@
+{
+  "run_id": "20261212T065537Z",
+  "complete": true,
+  "cells": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "pipeline_sha256": "4cd92a1ac99401752d8ac1560d6d1241c929d16576cb709fe65907398889188c",
+  "summary_sha256": "39dff49d3f789973c05e14a8b65298dc6ff10d0d2805d520a5a0c794b475b809",
+  "output_manifest_sha256": "0ae570aca171bfa9b711dfda2d5b0702fa5838019ea696331bc7c0ca84d3b06c",
+  "new_rows": 13500,
+  "complete_grid_rows": 29250,
+  "table3_rows": 126,
+  "chunks": 540
+}

@@ -1,0 +1,10 @@
+Specification: 14 contrasts fixed in the notebook before any new-model score was computed; all three arms.
+212 patients, equal weighting; slices averaged within patient before paired differences.
+10,000 paired bootstrap draws, seed 2026, shared index matrix in sorted patient order.
+Pointwise percentile CIs, not simultaneous CIs. No causal identification claimed.
+Two-sided paired Wilcoxon on patient differences; all-zero differences give p=1.
+Holm families: 14 contrasts within arm/metric; also 42 contrast-arm tests per metric.
+PSNR_mask primary; SSIM_mask and LPIPS secondary (no joint cross-metric correction).
+LPIPS lower is better. A minus B sign is literal for every metric.
+Training corpus/recipes are residual confounds; B1/B2 match nominal degradation family only.
+SwinIR-M classical vs S is the capacity contrast, not real-SR M vs S.

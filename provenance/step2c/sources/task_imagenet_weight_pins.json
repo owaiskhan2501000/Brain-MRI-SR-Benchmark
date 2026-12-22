@@ -1,0 +1,36 @@
+{
+  "seg": {
+    "repo": "smp-hub/resnet34.imagenet",
+    "revision": "7a57b34f723329ff020b3f8bc41771163c519d0c",
+    "file": "imagenet_resnet34.safetensors",
+    "sha256": "6549ccd46a2d20a0a74fca866cfc5c6f9b3672d468b0a92aa94a58545a61103e",
+    "preprocessing": {
+      "input_space": "RGB",
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "input_range": [
+        0,
+        1
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "num_classes": 1000
+    }
+  },
+  "cls": {
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "file": "resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  }
+}

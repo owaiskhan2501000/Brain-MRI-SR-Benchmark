@@ -1,0 +1,29 @@
+[
+  {
+    "repository": "https://github.com/xinntao/ESRGAN.git",
+    "commit": "73e9b634cf987f5996ac2dd33f4050922398a921",
+    "files_sha256": "78b90b6d56a35d511fa0270703f517ddfa800adb8c8c56617f6d28f8b41d7858"
+  },
+  {
+    "repository": "https://github.com/JingyunLiang/SwinIR.git",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd",
+    "files_sha256": "7c62ca265a1e90c16238034eaa6c6ed6a9c785c12c3bacf6b59c66f2d83b0c0e"
+  },
+  {
+    "repository": "https://github.com/nagadomi/nunif.git",
+    "commit": "45abf5eaa5f5a31ebfc93b6e0e1d6c57ed4b64ed",
+    "files_sha256": "336dd8bb2d7edf4281af98f222e25fb8c6ccd1b7e92bb54ef07d41d5284cb93e"
+  },
+  {
+    "module": "EdsrModel",
+    "sha256": "09838f9157bdc8801644bc0639a28f5fc7145e52c06363d528077038f9b58bd0"
+  },
+  {
+    "module": "EdsrConfig",
+    "sha256": "117ea541328024be60254bfbf5246709714a1b813b046d4a5134cbd0551bf417"
+  },
+  {
+    "module": "ImageLoader",
+    "sha256": "63f538ecd83132b04f453df554cb6bc28148f50c9d23d42ec03949c28d2a6f9c"
+  }
+]

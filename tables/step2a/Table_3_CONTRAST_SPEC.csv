@@ -1,0 +1,15 @@
+contrast_id,factor,model_A,model_B,nominal_matching,residual_confounding
+P1,pretraining,RealESRNet,RRDB_PSNR,RRDB; L1,Real-ESRGAN vs bicubic; training corpus/recipe differ
+P2,pretraining,BSRNet,RRDB_PSNR,RRDB; L1,BSRGAN vs bicubic; training corpus/recipe differ
+P3,pretraining,RealESRGAN,ESRGAN,RRDB; GAN,Real-ESRGAN vs bicubic; GAN and training corpus/recipe differ
+P4,pretraining,BSRGAN,ESRGAN,RRDB; GAN,BSRGAN vs bicubic; GAN and training corpus/recipe differ
+P5,pretraining,SwinIR_M_real_PSNR,SwinIR,SwinIR-M; pixel loss,"BSRGAN DFO vs bicubic; corpus, patch 64/48 and nearest+conv/pixelshuffle differ"
+L1,loss,ESRGAN,RRDB_PSNR,RRDB; bicubic,GAN vs L1; published GAN fine-tuning/corpus/recipe differ
+L2,loss,RealESRGAN,RealESRNet,RRDB; Real-ESRGAN degradation,GAN fine-tuning vs L1; complete optimization recipe differs
+L3,loss,BSRGAN,BSRNet,RRDB; BSRGAN degradation,GAN fine-tuning vs L1; complete optimization recipe differs
+L4,loss,SwinIR_M_real_GAN,SwinIR_M_real_PSNR,SwinIR-M; realSR BSRGAN DFO,GAN fine-tuning vs pixel loss; complete optimization recipe differs
+B1,backbone,SwinIR_M_real_PSNR,BSRNet,nominal BSRGAN family; pixel loss,SwinIR DFO and BSRNet training/degradation recipes and corpora are not identical
+B2,backbone,SwinIR_M_real_GAN,BSRGAN,nominal BSRGAN family; GAN,SwinIR DFO and BSRGAN training/degradation/GAN recipes and corpora are not identical
+B3,backbone,SwinIR,RRDB_PSNR,bicubic; L1,"SwinIR DIV2K vs RRDB DF2K; capacity, training patch and recipe differ"
+B4,backbone,SwinIR,EDSR,bicubic; L1,"Submitted pair retained; capacity, training corpus/patch and optimization recipe may differ"
+C1,capacity,SwinIR,SwinIR_S,SwinIR; bicubic; DIV2K; L1,Classical M minus lightweight S; depth/width and patch 48/64/optimization differ

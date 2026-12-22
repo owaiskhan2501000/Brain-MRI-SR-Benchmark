@@ -1,0 +1,62 @@
+{
+  "run_id": "20261214T144346Z",
+  "complete": true,
+  "cells": {
+    "1": {
+      "status": "PASS",
+      "title": "environment and immutable benchmark source",
+      "seconds": 21.6
+    },
+    "2": {
+      "status": "PASS",
+      "title": "checkpoint/HR provenance and prespecified patient selection",
+      "seconds": 1075.9
+    },
+    "3": {
+      "status": "PASS",
+      "title": "Step 0 numerical gates, IXI HR discovery and deterministic LR cache",
+      "seconds": 221.9
+    },
+    "4": {
+      "status": "PASS",
+      "title": "strict frozen loaders, 12-slice regression and measured sweep budget",
+      "seconds": 231.7
+    },
+    "5": {
+      "status": "PASS",
+      "title": "60 Figshare calibration patients \u00d7 21 conditions \u00d7 13 methods",
+      "seconds": 136.7
+    },
+    "6": {
+      "status": "PASS",
+      "title": "fit B/G and seal crossover predictions before held-out scoring",
+      "seconds": 0.3
+    },
+    "7": {
+      "status": "PASS",
+      "title": "152 unseen Figshare patients + 150 IXI subjects, resumable held-out sweep",
+      "seconds": 4146.7
+    },
+    "8": {
+      "status": "PASS",
+      "title": "prediction errors, Kendall tau, all-pair crossover tests, failures, Table 4 and figures",
+      "seconds": 17.1
+    },
+    "9": {
+      "status": "PASS",
+      "title": "final integrity and STEP2B_SUMMARY.txt",
+      "seconds": 4.5
+    }
+  },
+  "started_utc": "20261214T144346Z",
+  "calibration_chunks": {
+    "computed": 0,
+    "reused": 78,
+    "total": 78
+  },
+  "heldout_chunks": {
+    "computed": 62,
+    "reused": 341,
+    "total": 403
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "run_id": "20261212T065537Z",
+  "complete": true,
+  "cells": {
+    "1": {
+      "status": "PASS",
+      "title": "environment and immutable benchmark source",
+      "seconds": 16.4
+    },
+    "2": {
+      "status": "PASS",
+      "title": "Step 0 artifact discovery",
+      "seconds": 586.5
+    },
+    "3": {
+      "status": "PASS",
+      "title": "degradation and scoring equivalence to Step 0",
+      "seconds": 178.1
+    },
+    "4": {
+      "status": "PASS",
+      "title": "download/hash six checkpoints and pin runner sources",
+      "seconds": 18.8
+    },
+    "5": {
+      "status": "PASS",
+      "title": "aligned LR images and loader checks on Step 0's 12 regression slices",
+      "seconds": 218.8
+    },
+    "6": {
+      "status": "PASS",
+      "title": "six models \u00d7 750 slices \u00d7 three arms, resumable frozen inference",
+      "seconds": 4587.2
+    },
+    "7": {
+      "status": "PASS",
+      "title": "patient-level checkpoint grid and matched Table 3",
+      "seconds": 2.5
+    },
+    "8": {
+      "status": "PASS",
+      "title": "final grid integrity and STEP2A_SUMMARY.txt",
+      "seconds": 9.2
+    }
+  },
+  "started_utc": "20261212T065537Z",
+  "archive_regression_max_abs_dB": {
+    "bicubic": 7.105427357601002e-15,
+    "blur_rician": 3.552713678800501e-15,
+    "kspace_rician_AS_CODED": 3.552713678800501e-15
+  },
+  "step0_alignment": {
+    "tier": "EXACT",
+    "PSNR_mask": {
+      "max_abs_difference": 7.105427357601002e-15,
+      "mean_abs_difference": 8.242295734817163e-16,
+      "exact": true
+    },
+    "SSIM_mask": {
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "exact": true
+    },
+    "LPIPS": {
+      "max_abs_difference": 8.326672684688674e-17,
+      "mean_abs_difference": 2.7977620220553945e-17,
+      "exact": true
+    }
+  },
+  "adapter_parity_max_abs": {
+    "ESRGAN": {
+      "PSNR_mask": 3.552713678800501e-15,
+      "SSIM_mask": 5.551115123125783e-17,
+      "LPIPS": 8.326672684688674e-17
+    },
+    "SwinIR": {
+      "PSNR_mask": 7.105427357601002e-15,
+      "SSIM_mask": 1.1102230246251565e-16,
+      "LPIPS": 8.326672684688674e-17
+    }
+  },
+  "loader_sanity_gain_dB": {
+    "RRDB_PSNR": 3.054069454336739,
+    "SwinIR_S": 2.8820199871058314
+  },
+  "chunks": {
+    "computed": 540,
+    "reused": 0,
+    "total": 540
+  },
+  "table2_vs_step0_max_abs": 3.552713678800501e-15
+}

@@ -1,0 +1,119 @@
+{
+  "run_id": "20261212T050921Z",
+  "complete": true,
+  "cells": {
+    "1": {
+      "status": "PASS",
+      "title": "environment and immutable benchmark source",
+      "seconds": 15.4
+    },
+    "2": {
+      "status": "PASS",
+      "title": "Step 0 artifact discovery",
+      "seconds": 1097.0
+    },
+    "3": {
+      "status": "PASS",
+      "title": "degradation and scoring equivalence to Step 0",
+      "seconds": 170.5
+    },
+    "4": {
+      "status": "PASS",
+      "title": "full Figshare source and Kaggle source pinning",
+      "seconds": 839.1
+    },
+    "5": {
+      "status": "PASS",
+      "title": "full overlap audit / Table S1",
+      "seconds": 2.3
+    },
+    "6": {
+      "status": "PASS",
+      "title": "Table 2 / Table S2 and patient-level sensitivity",
+      "seconds": 3.7
+    },
+    "7": {
+      "status": "PASS",
+      "title": "Step 0 method code and its 12-slice regression test",
+      "seconds": 89.5
+    },
+    "8": {
+      "status": "PASS",
+      "title": "IXI acquisition, prospective selection and native-plane extraction",
+      "seconds": 298.7
+    },
+    "9": {
+      "status": "PASS",
+      "title": "IXI aligned degradations, registration and frozen-method evaluation",
+      "seconds": 694.2
+    },
+    "10": {
+      "status": "PASS",
+      "title": "final output integrity, Data Availability and summary",
+      "seconds": 25.0
+    }
+  },
+  "started_utc": "20261212T050921Z",
+  "archive_regression_max_abs_dB": {
+    "bicubic": 7.105427357601002e-15,
+    "blur_rician": 3.552713678800501e-15,
+    "kspace_rician_AS_CODED": 3.552713678800501e-15
+  },
+  "step0_alignment": {
+    "tier": "EXACT",
+    "PSNR_mask": {
+      "max_abs_difference": 7.105427357601002e-15,
+      "mean_abs_difference": 8.242295734817163e-16,
+      "exact": true
+    },
+    "SSIM_mask": {
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "exact": true
+    },
+    "LPIPS": {
+      "max_abs_difference": 8.326672684688674e-17,
+      "mean_abs_difference": 2.7977620220553945e-17,
+      "exact": true
+    }
+  },
+  "figshare_conversion": {
+    "mode": "transpose:minmax_trunc",
+    "bit_exact": true,
+    "exact_of_750": 750,
+    "max_phash_distance_to_saved_hr": 0,
+    "max_mean_abs_error_gray_levels": 0.0
+  },
+  "overlap": {
+    "full_figshare_n": 3064,
+    "kaggle_n": 1916,
+    "candidate_derived_n": 1457,
+    "internal_mirror_pairs_at_6": 512
+  },
+  "table2_vs_step0_max_abs": 3.552713678800501e-15,
+  "model_regression_max_abs_dB": {
+    "Bicubic": 3.552713678800501e-15,
+    "EDSR": 3.552713678800501e-15,
+    "Waifu2x": 0.0007777837499745033,
+    "SwinIR": 3.552713678800501e-15,
+    "ESRGAN": 3.552713678800501e-15,
+    "RealESRNet": 3.552713678800501e-15,
+    "RealESRGAN": 3.552713678800501e-15
+  },
+  "model_regression_vs_step0_run_max_abs_dB": 0.0006510274982183262,
+  "ixi": {
+    "subjects": 150,
+    "slices": 300,
+    "sites": {
+      "Guys": 50,
+      "HH": 50,
+      "IOP": 50
+    },
+    "slice_score_rows": 6300,
+    "registration_population_ci_pass": true,
+    "archive_sha256": "56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9",
+    "selection_sha256": "3c64b3b6dfe2d18a06a5235bd83fb5cd6e2552df606053d9070b2455d2db3b87"
+  },
+  "verified_output_files": 7562,
+  "finished_utc": "2026-12-12T06:03:18.482137+00:00"
+}

@@ -1,0 +1,7 @@
+cohort,degradation,reference_signal_rms,n_patients
+figshare,bicubic,77.32867711628268,152
+figshare,blur_rician,76.56006195170824,152
+figshare,kspace_rician_ALIGNED,77.68031804488173,152
+ixi,bicubic,121.94776635909533,150
+ixi,blur_rician,120.37892243520393,150
+ixi,kspace_rician_ALIGNED,122.84118784924445,150

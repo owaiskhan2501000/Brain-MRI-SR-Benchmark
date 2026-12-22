@@ -1,0 +1,14 @@
+{
+  "mode": "transpose:minmax_trunc",
+  "all_equivalent_12slice_modes": [
+    "transpose:minmax_trunc",
+    "transpose:max_trunc"
+  ],
+  "saved_hr_exact_matches": 750,
+  "bit_exact": true,
+  "max_phash_distance_to_saved_hr": 0,
+  "max_mean_abs_error_gray_levels": 0.0,
+  "selection_rule": "First predeclared transform matching 12 calibration HRs exactly, validated on all 750; if none is exact, the closest to the saved HR pixels, each of 750 within 1.5 gray levels mean abs error and pHash distance 2.",
+  "version": 8,
+  "doi": "10.6084/m9.figshare.1512427.v8"
+}

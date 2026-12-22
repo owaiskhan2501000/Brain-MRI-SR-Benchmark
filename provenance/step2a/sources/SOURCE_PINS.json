@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://codeload.github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark/tar.gz/93decf68fbcb9b82f31003be9ba1f7d3d1ee98bc",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/benchmark_source.tar.gz",
+    "bytes": 6144836,
+    "sha256": "66d002388d14c48ab4acc68eb4299bf4e1f2cbd73881704bedf683cee571d301",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/cszn/KAIR/releases/download/v1.0/RRDB.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/RRDB_PSNR_x4.pth",
+    "bytes": 66929193,
+    "sha256": "f372b59f22929e1bc83fa58d78215c96f976de3b2eaeee736da1b348913da6cc",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/cszn/KAIR/releases/download/v1.0/BSRNet.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/BSRNet.pth",
+    "bytes": 67046751,
+    "sha256": "fa633d80ff4db5a546740ae8e3baebe925fc84d3c03e3e9002493acc5e88c3ec",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/cszn/KAIR/releases/download/v1.0/BSRGAN.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/BSRGAN.pth",
+    "bytes": 67046751,
+    "sha256": "5d505a0766160921e0388d76e1ddf08cb114303990f9080432bf2b1c988b1c54",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_PSNR.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_PSNR.pth",
+    "bytes": 67129849,
+    "sha256": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth",
+    "bytes": 67129861,
+    "sha256": "b9afb61e65e04eb7f8aba5095d070bbe9af28df76acd0c9405aeb33b814bcfc6",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "url": "https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/002_lightweightSR_DIV2K_s64w8_SwinIR-S_x4.pth",
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/checkpoints/002_lightweightSR_DIV2K_s64w8_SwinIR-S_x4.pth",
+    "bytes": 17225941,
+    "sha256": "09fad24e32ae62722e1a055efde9921328f4137981bab0a42a4a3a806306c58e",
+    "retrieved_utc": "20261212T065537Z"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/ESRGAN/RRDBNet_arch.py",
+    "sha256": "0ef92981019fe1527e2570faebaee29c28bdee14094603bd963cd6651a456153",
+    "repository": "https://github.com/xinntao/ESRGAN.git",
+    "commit": "73e9b634cf987f5996ac2dd33f4050922398a921"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/ESRGAN/README.md",
+    "sha256": "716a248def46fceff5221f4d255d90cb7ebcceb42ac4c7d46af0c58353931a9f",
+    "repository": "https://github.com/xinntao/ESRGAN.git",
+    "commit": "73e9b634cf987f5996ac2dd33f4050922398a921"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/SwinIR/main_test_swinir.py",
+    "sha256": "812671208d948a7a36241aeb2cd7371dfb19cac9cd976c7bc296fd786ebfca2e",
+    "repository": "https://github.com/JingyunLiang/SwinIR.git",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/SwinIR/models/network_swinir.py",
+    "sha256": "9e143898679ebeebc5d2fc94ad1b89c38aa4a4d43da4e0fcba0f93e476994913",
+    "repository": "https://github.com/JingyunLiang/SwinIR.git",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/SwinIR/utils/util_calculate_psnr_ssim.py",
+    "sha256": "b4242d9e8428667418d964a481422eea45736da25d754569dc7316ae82420140",
+    "repository": "https://github.com/JingyunLiang/SwinIR.git",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd"
+  },
+  {
+    "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step2a_checkpoint_grid/sources/SwinIR/README.md",
+    "sha256": "bb18003aa632ed06fa453556979ad46ca6eb57fc636af674d1a8b03fe2959816",
+    "repository": "https://github.com/JingyunLiang/SwinIR.git",
+    "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd"
+  }
+]
