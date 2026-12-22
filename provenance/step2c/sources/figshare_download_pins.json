@@ -1,0 +1,40 @@
+{
+  "article": "https://api.figshare.com/v2/articles/1512427",
+  "version": 8,
+  "files": [
+    {
+      "id": 3381290,
+      "name": "brainTumorDataPublic_1-766.zip",
+      "size": 214401279,
+      "download_url": "https://ndownloader.figshare.com/files/3381290",
+      "computed_md5": "74b949ad33f042e6e103523091cd1428"
+    },
+    {
+      "id": 3381293,
+      "name": "brainTumorDataPublic_1533-2298.zip",
+      "size": 215563856,
+      "download_url": "https://ndownloader.figshare.com/files/3381293",
+      "computed_md5": "8227bf6080cb71f15a88be8d25c79ae7"
+    },
+    {
+      "id": 3381296,
+      "name": "brainTumorDataPublic_767-1532.zip",
+      "size": 217848429,
+      "download_url": "https://ndownloader.figshare.com/files/3381296",
+      "computed_md5": "7e8a875500d2c8a346f270538e29890e"
+    },
+    {
+      "id": 3381302,
+      "name": "brainTumorDataPublic_2299-3064.zip",
+      "size": 231679762,
+      "download_url": "https://ndownloader.figshare.com/files/3381302",
+      "computed_md5": "b378a80d6174e5317d59eb28430c6652"
+    }
+  ],
+  "readme": "https://ndownloader.figshare.com/files/51340418",
+  "readme_md5": "4188f7c30957e9673c3611613071bd6e",
+  "acquisition_spacing_mm": [
+    0.49,
+    0.49
+  ]
+}

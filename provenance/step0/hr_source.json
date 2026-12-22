@@ -1,0 +1,7 @@
+{
+  "source": "Drive: /content/drive/MyDrive/SR_Benchmark_v3/external_val/HR",
+  "n_slices": 750,
+  "n_patients": 212,
+  "sha256_of_all_hr_pixels_in_manifest_order": "cd697d35dbc5eb11b0d614345156eec814e6a80bd95ccba8a7a74d7a470aa115",
+  "time": "2026-12-11 05:57:02 UTC"
+}

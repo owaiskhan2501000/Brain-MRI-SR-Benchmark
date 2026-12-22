@@ -1,0 +1,553 @@
+regime,condition,stratum,metric,empty_predictions,slice_seed_rows,valid_slice_seed_rows,mean,ci95_low,ci95_high,n_patients,n_expected,mean_available,status
+Bicubic__blur_rician,Bicubic__blur_rician,large,Dice,15,750,750,0.642243165937188,0.5886738587906242,0.6952529959977521,87,87,0.642243165937188,complete
+Bicubic__blur_rician,Bicubic__blur_rician,large,HD95_nonempty_mm,15,750,735,,,,86,87,31.75695884049811,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__blur_rician,Bicubic__blur_rician,large,HD95_penalty_mm,15,750,750,37.12030144849737,31.048374683317565,43.57668774889917,87,87,37.12030144849737,complete
+Bicubic__blur_rician,Bicubic__blur_rician,medium,Dice,7,750,750,0.6968746721421326,0.6489613896947212,0.7419994448245912,119,119,0.6968746721421326,complete
+Bicubic__blur_rician,Bicubic__blur_rician,medium,HD95_nonempty_mm,7,750,743,,,,117,119,23.18106114117135,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__blur_rician,Bicubic__blur_rician,medium,HD95_penalty_mm,7,750,750,26.624974176455652,21.98896837908481,31.749255304463947,119,119,26.624974176455652,complete
+Bicubic__blur_rician,Bicubic__blur_rician,overall,Dice,72,2250,2250,0.6408333737430769,0.6079199897166757,0.6732974426336018,212,212,0.6408333737430769,complete
+Bicubic__blur_rician,Bicubic__blur_rician,overall,HD95_nonempty_mm,72,2250,2178,,,,207,212,29.30225024346644,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__blur_rician,Bicubic__blur_rician,overall,HD95_penalty_mm,72,2250,2250,39.95582433343848,34.78167455035068,45.624174395497995,212,212,39.95582433343848,complete
+Bicubic__blur_rician,Bicubic__blur_rician,small,Dice,50,750,750,0.5574930924895897,0.5080710373496389,0.6059178974163262,117,117,0.5574930924895897,complete
+Bicubic__blur_rician,Bicubic__blur_rician,small,HD95_nonempty_mm,50,750,700,,,,105,117,30.322236738055455,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__blur_rician,Bicubic__blur_rician,small,HD95_penalty_mm,50,750,750,53.85585194714045,43.456901955448,64.7093591217657,117,117,53.85585194714045,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,large,Dice,21,750,750,0.6608077013869419,0.6043545964829924,0.7149596328102639,87,87,0.6608077013869419,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,large,HD95_nonempty_mm,21,750,729,,,,85,87,25.282525263674266,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,large,HD95_penalty_mm,21,750,750,34.2649354991703,27.4578786496878,41.92622525127077,87,87,34.2649354991703,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,medium,Dice,30,750,750,0.6973492560231257,0.6464057236537472,0.7462490726058338,119,119,0.6973492560231257,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,30,750,720,,,,110,119,19.781158293196363,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,medium,HD95_penalty_mm,30,750,750,35.80815594400944,26.98753907418824,45.74818369162201,119,119,35.80815594400944,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,overall,Dice,121,2250,2250,0.6507828410403218,0.6162602325788852,0.6846481881641062,212,212,0.6507828410403218,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,121,2250,2129,,,,206,212,24.303118272640404,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,overall,HD95_penalty_mm,121,2250,2250,42.098939176796435,36.19577121353688,48.38980521752357,212,212,42.098939176796435,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,small,Dice,70,750,750,0.5743182188030519,0.5213674077500642,0.6257251454070393,117,117,0.5743182188030519,complete
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,small,HD95_nonempty_mm,70,750,680,,,,105,117,25.198756358113663,not_estimable_on_all_expected_patients; see available mean/counts
+Bicubic__kspace_rician_ALIGNED,Bicubic__kspace_rician_ALIGNED,small,HD95_penalty_mm,70,750,750,55.852878187382686,43.859354594248614,68.86535098939656,117,117,55.852878187382686,complete
+HR,BSRGAN__bicubic,large,Dice,36,750,750,0.6142433681187345,0.5549605917314949,0.6719566959753402,87,87,0.6142433681187345,complete
+HR,BSRGAN__bicubic,large,HD95_nonempty_mm,36,750,714,,,,83,87,35.720284976629486,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__bicubic,large,HD95_penalty_mm,36,750,750,50.006775389787215,41.5532007033074,58.92054465783699,87,87,50.006775389787215,complete
+HR,BSRGAN__bicubic,medium,Dice,15,750,750,0.6805409824482789,0.6288537318419873,0.7290826109779093,119,119,0.6805409824482789,complete
+HR,BSRGAN__bicubic,medium,HD95_nonempty_mm,15,750,735,,,,113,119,31.708616494283547,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__bicubic,medium,HD95_penalty_mm,15,750,750,41.69915354693061,34.012854565353926,50.14596270910702,119,119,41.69915354693061,complete
+HR,BSRGAN__bicubic,overall,Dice,101,2250,2250,0.6289926487055525,0.5943585757629214,0.6629366321065536,212,212,0.6289926487055525,complete
+HR,BSRGAN__bicubic,overall,HD95_nonempty_mm,101,2250,2149,,,,205,212,36.71603125498743,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__bicubic,overall,HD95_penalty_mm,101,2250,2250,51.7031306086809,45.64344401530549,58.191397145760135,212,212,51.7031306086809,complete
+HR,BSRGAN__bicubic,small,Dice,50,750,750,0.5591778266191708,0.5082533131763886,0.6090508194959234,117,117,0.5591778266191708,complete
+HR,BSRGAN__bicubic,small,HD95_nonempty_mm,50,750,700,,,,107,117,39.63083256184838,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__bicubic,small,HD95_penalty_mm,50,750,750,62.9857824910264,52.15161527580569,74.90518506911975,117,117,62.9857824910264,complete
+HR,BSRGAN__blur_rician,large,Dice,31,750,750,0.579479558952916,0.5161415304459397,0.6422943631929444,87,87,0.579479558952916,complete
+HR,BSRGAN__blur_rician,large,HD95_nonempty_mm,31,750,719,,,,85,87,39.96791662162489,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__blur_rician,large,HD95_penalty_mm,31,750,750,52.33837185952097,43.857942912980896,61.75614123368129,87,87,52.33837185952097,complete
+HR,BSRGAN__blur_rician,medium,Dice,16,750,750,0.6562528524933305,0.6042755124438467,0.7046944301100613,119,119,0.6562528524933305,complete
+HR,BSRGAN__blur_rician,medium,HD95_nonempty_mm,16,750,734,,,,115,119,34.72152176750085,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__blur_rician,medium,HD95_penalty_mm,16,750,750,42.94759225590998,36.15625557947778,50.17660079157789,119,119,42.94759225590998,complete
+HR,BSRGAN__blur_rician,overall,Dice,92,2250,2250,0.6115386956844794,0.5757842338966039,0.6463445804489479,212,212,0.6115386956844794,complete
+HR,BSRGAN__blur_rician,overall,HD95_nonempty_mm,92,2250,2158,,,,207,212,37.48742821270558,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__blur_rician,overall,HD95_penalty_mm,92,2250,2250,49.51643279188725,44.15987505710458,55.2258721647478,212,212,49.51643279188725,complete
+HR,BSRGAN__blur_rician,small,Dice,45,750,750,0.5476980058123078,0.49567338057774113,0.5985326875842021,117,117,0.5476980058123078,complete
+HR,BSRGAN__blur_rician,small,HD95_nonempty_mm,45,750,705,,,,108,117,37.87736550013359,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__blur_rician,small,HD95_penalty_mm,45,750,750,57.28502079186124,47.635581221413375,67.41088369470296,117,117,57.28502079186124,complete
+HR,BSRGAN__kspace_rician_ALIGNED,large,Dice,42,750,750,0.6042147122760464,0.5437987408516726,0.6637860245367742,87,87,0.6042147122760464,complete
+HR,BSRGAN__kspace_rician_ALIGNED,large,HD95_nonempty_mm,42,750,708,,,,85,87,37.86520995110908,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__kspace_rician_ALIGNED,large,HD95_penalty_mm,42,750,750,54.80453757770199,45.33185845813082,65.30129521027646,87,87,54.80453757770199,complete
+HR,BSRGAN__kspace_rician_ALIGNED,medium,Dice,20,750,750,0.6710009802495848,0.6182169240799559,0.7206310537904058,119,119,0.6710009802495848,complete
+HR,BSRGAN__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,20,750,730,,,,112,119,31.509474597408126,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__kspace_rician_ALIGNED,medium,HD95_penalty_mm,20,750,750,44.57513959508225,35.88840490194792,54.25266867103447,119,119,44.57513959508225,complete
+HR,BSRGAN__kspace_rician_ALIGNED,overall,Dice,113,2250,2250,0.6310944059538701,0.5953680586372839,0.6662115432644208,212,212,0.6310944059538701,complete
+HR,BSRGAN__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,113,2250,2137,,,,206,212,33.92230520530364,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__kspace_rician_ALIGNED,overall,HD95_penalty_mm,113,2250,2250,50.941058349506434,44.47777429223788,57.97793134115956,212,212,50.941058349506434,complete
+HR,BSRGAN__kspace_rician_ALIGNED,small,Dice,51,750,750,0.5671803176884302,0.5132363792158594,0.6188229946470725,117,117,0.5671803176884302,complete
+HR,BSRGAN__kspace_rician_ALIGNED,small,HD95_nonempty_mm,51,750,699,,,,106,117,34.03333136744425,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRGAN__kspace_rician_ALIGNED,small,HD95_penalty_mm,51,750,750,59.08946815379024,47.95516180874207,70.98115190607014,117,117,59.08946815379024,complete
+HR,BSRNet__bicubic,large,Dice,21,750,750,0.6265503850344781,0.5686407467359452,0.682600562314637,87,87,0.6265503850344781,complete
+HR,BSRNet__bicubic,large,HD95_nonempty_mm,21,750,729,,,,86,87,41.19023600446586,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__bicubic,large,HD95_penalty_mm,21,750,750,49.404280848501315,42.111865665533074,57.143755635019765,87,87,49.404280848501315,complete
+HR,BSRNet__bicubic,medium,Dice,16,750,750,0.6854134636226162,0.6372706197578374,0.730621931530341,119,119,0.6854134636226162,complete
+HR,BSRNet__bicubic,medium,HD95_nonempty_mm,16,750,734,,,,115,119,36.18373485180668,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__bicubic,medium,HD95_penalty_mm,16,750,750,43.76451640043789,37.04364325113599,50.838239857579104,119,119,43.76451640043789,complete
+HR,BSRNet__bicubic,overall,Dice,63,2250,2250,0.6371137821717147,0.6038470963722812,0.6693074650481843,212,212,0.6371137821717147,complete
+HR,BSRNet__bicubic,overall,HD95_nonempty_mm,63,2250,2187,,,,209,212,41.72410705049619,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__bicubic,overall,HD95_penalty_mm,63,2250,2250,49.40820543775176,45.02812575047153,53.98101368808303,212,212,49.40820543775176,complete
+HR,BSRNet__bicubic,small,Dice,26,750,750,0.5616272614861691,0.5101756609690293,0.6116336189898753,117,117,0.5616272614861691,complete
+HR,BSRNet__bicubic,small,HD95_nonempty_mm,26,750,724,,,,110,117,46.003134810586126,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__bicubic,small,HD95_penalty_mm,26,750,750,56.99749479374161,49.0840405988714,65.26154686453923,117,117,56.99749479374161,complete
+HR,BSRNet__blur_rician,large,Dice,28,750,750,0.5839917910885589,0.5215232298094215,0.6450709864014533,87,87,0.5839917910885589,complete
+HR,BSRNet__blur_rician,large,HD95_nonempty_mm,28,750,722,,,,83,87,42.36445569161423,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__blur_rician,large,HD95_penalty_mm,28,750,750,54.952796996434856,46.33199446618419,63.9440759748255,87,87,54.952796996434856,complete
+HR,BSRNet__blur_rician,medium,Dice,21,750,750,0.6535823648303833,0.6029865239932876,0.7008448489045702,119,119,0.6535823648303833,complete
+HR,BSRNet__blur_rician,medium,HD95_nonempty_mm,21,750,729,,,,117,119,37.871990149670225,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__blur_rician,medium,HD95_penalty_mm,21,750,750,45.89422559000687,39.17336816574687,53.045933835365055,119,119,45.89422559000687,complete
+HR,BSRNet__blur_rician,overall,Dice,100,2250,2250,0.6045829168864655,0.5696006356618655,0.6390526167582526,212,212,0.6045829168864655,complete
+HR,BSRNet__blur_rician,overall,HD95_nonempty_mm,100,2250,2150,,,,207,212,42.109568265007226,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__blur_rician,overall,HD95_penalty_mm,100,2250,2250,55.40464105231259,50.17568340848486,60.98752755711736,212,212,55.40464105231259,complete
+HR,BSRNet__blur_rician,small,Dice,51,750,750,0.5317996916079673,0.48110730721477696,0.5812043204746937,117,117,0.5317996916079673,complete
+HR,BSRNet__blur_rician,small,HD95_nonempty_mm,51,750,699,,,,105,117,45.02448991729544,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__blur_rician,small,HD95_penalty_mm,51,750,750,68.14501116363355,57.48098300251962,79.13805180310861,117,117,68.14501116363355,complete
+HR,BSRNet__kspace_rician_ALIGNED,large,Dice,20,750,750,0.6081630631540215,0.5472674350680875,0.6673159388355765,87,87,0.6081630631540215,complete
+HR,BSRNet__kspace_rician_ALIGNED,large,HD95_nonempty_mm,20,750,730,,,,86,87,41.880056550349664,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__kspace_rician_ALIGNED,large,HD95_penalty_mm,20,750,750,49.671435494020415,42.60916021391309,57.29179605218197,87,87,49.671435494020415,complete
+HR,BSRNet__kspace_rician_ALIGNED,medium,Dice,16,750,750,0.6790831473879364,0.6291093795415856,0.7255924157228408,119,119,0.6790831473879364,complete
+HR,BSRNet__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,16,750,734,,,,114,119,34.00266142221893,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__kspace_rician_ALIGNED,medium,HD95_penalty_mm,16,750,750,41.884068999673126,35.2157390373728,48.99976523577179,119,119,41.884068999673126,complete
+HR,BSRNet__kspace_rician_ALIGNED,overall,Dice,74,2250,2250,0.6308778701328621,0.5961776150389277,0.6652055197611937,212,212,0.6308778701328621,complete
+HR,BSRNet__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,74,2250,2176,,,,209,212,38.35390708168765,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__kspace_rician_ALIGNED,overall,HD95_penalty_mm,74,2250,2250,47.56279045842857,42.86805165239085,52.526631627815966,212,212,47.56279045842857,complete
+HR,BSRNet__kspace_rician_ALIGNED,small,Dice,38,750,750,0.5587806321418873,0.5073758293574256,0.6089172475208069,117,117,0.5587806321418873,complete
+HR,BSRNet__kspace_rician_ALIGNED,small,HD95_nonempty_mm,38,750,712,,,,108,117,40.05102423277538,not_estimable_on_all_expected_patients; see available mean/counts
+HR,BSRNet__kspace_rician_ALIGNED,small,HD95_penalty_mm,38,750,750,55.97676652643483,47.02674219341545,65.34902347639968,117,117,55.97676652643483,complete
+HR,Bicubic__bicubic,large,Dice,33,750,750,0.6335985710064272,0.5745574122676743,0.6913112175643278,87,87,0.6335985710064272,complete
+HR,Bicubic__bicubic,large,HD95_nonempty_mm,33,750,717,,,,84,87,33.22014514518042,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__bicubic,large,HD95_penalty_mm,33,750,750,47.22856784721219,38.15610982037957,57.262802294305466,87,87,47.22856784721219,complete
+HR,Bicubic__bicubic,medium,Dice,21,750,750,0.6752343703615562,0.6265685552222956,0.7215451488730497,119,119,0.6752343703615562,complete
+HR,Bicubic__bicubic,medium,HD95_nonempty_mm,21,750,729,,,,112,119,28.462906220614162,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__bicubic,medium,HD95_penalty_mm,21,750,750,39.083286898440534,32.160341379862935,46.59742082167246,119,119,39.083286898440534,complete
+HR,Bicubic__bicubic,overall,Dice,111,2250,2250,0.6317474093312185,0.5973651601767412,0.6655213331796731,212,212,0.6317474093312185,complete
+HR,Bicubic__bicubic,overall,HD95_nonempty_mm,111,2250,2139,,,,206,212,31.797061293183283,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__bicubic,overall,HD95_penalty_mm,111,2250,2250,46.65870285711868,41.35243452300466,52.18659479802027,212,212,46.65870285711868,complete
+HR,Bicubic__bicubic,small,Dice,57,750,750,0.5484881365519595,0.49736903244922714,0.5984177982941337,117,117,0.5484881365519595,complete
+HR,Bicubic__bicubic,small,HD95_nonempty_mm,57,750,693,,,,103,117,32.24068057241598,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__bicubic,small,HD95_penalty_mm,57,750,750,57.269259977915695,48.07267797836315,66.89684809130779,117,117,57.269259977915695,complete
+HR,Bicubic__blur_rician,large,Dice,123,750,750,0.4802795041345187,0.41068418050031064,0.5505849858589764,87,87,0.4802795041345187,complete
+HR,Bicubic__blur_rician,large,HD95_nonempty_mm,123,750,627,,,,70,87,31.638807402088528,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__blur_rician,large,HD95_penalty_mm,123,750,750,83.66578812771009,67.16269064365159,101.16438158007186,87,87,83.66578812771009,complete
+HR,Bicubic__blur_rician,medium,Dice,88,750,750,0.5936238864362059,0.5348393149435691,0.6499985576508485,119,119,0.5936238864362059,complete
+HR,Bicubic__blur_rician,medium,HD95_nonempty_mm,88,750,662,,,,92,119,21.454054348297408,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__blur_rician,medium,HD95_penalty_mm,88,750,750,71.4829831190753,56.47703444894891,87.72196616905194,119,119,71.4829831190753,complete
+HR,Bicubic__blur_rician,overall,Dice,321,2250,2250,0.5437854106567643,0.5023671917712169,0.5846813651828195,212,212,0.5437854106567643,complete
+HR,Bicubic__blur_rician,overall,HD95_nonempty_mm,321,2250,1929,,,,189,212,28.147267833067904,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__blur_rician,overall,HD95_penalty_mm,321,2250,2250,73.92288130488103,64.26676521219304,84.13436010007531,212,212,73.92288130488103,complete
+HR,Bicubic__blur_rician,small,Dice,110,750,750,0.5024627668300697,0.44683026912293416,0.5572592739922854,117,117,0.5024627668300697,complete
+HR,Bicubic__blur_rician,small,HD95_nonempty_mm,110,750,640,,,,93,117,27.25796386995844,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__blur_rician,small,HD95_penalty_mm,110,750,750,79.12719874612004,65.00424451741831,94.4413147766325,117,117,79.12719874612004,complete
+HR,Bicubic__kspace_rician_ALIGNED,large,Dice,105,750,750,0.5273964752034384,0.45840131537775197,0.5959543078317446,87,87,0.5273964752034384,complete
+HR,Bicubic__kspace_rician_ALIGNED,large,HD95_nonempty_mm,105,750,645,,,,74,87,28.54303377770006,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__kspace_rician_ALIGNED,large,HD95_penalty_mm,105,750,750,72.49689391205746,56.01317344013711,90.22137576701151,87,87,72.49689391205746,complete
+HR,Bicubic__kspace_rician_ALIGNED,medium,Dice,54,750,750,0.6437791023758224,0.5868590021482827,0.6983152562366874,119,119,0.6437791023758224,complete
+HR,Bicubic__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,54,750,696,,,,102,119,21.480619278190954,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__kspace_rician_ALIGNED,medium,HD95_penalty_mm,54,750,750,53.372392323771805,41.195405811996196,66.68962203966785,119,119,53.372392323771805,complete
+HR,Bicubic__kspace_rician_ALIGNED,overall,Dice,254,2250,2250,0.5927197726696881,0.5520908142564286,0.6330876081498724,212,212,0.5927197726696881,complete
+HR,Bicubic__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,254,2250,1996,,,,191,212,24.800286572144834,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__kspace_rician_ALIGNED,overall,HD95_penalty_mm,254,2250,2250,59.62388168699157,50.65486389376917,69.11350139313535,212,212,59.62388168699157,complete
+HR,Bicubic__kspace_rician_ALIGNED,small,Dice,95,750,750,0.5469130179835167,0.49057648059777165,0.6019614576690937,117,117,0.5469130179835167,complete
+HR,Bicubic__kspace_rician_ALIGNED,small,HD95_nonempty_mm,95,750,655,,,,92,117,21.181427355487912,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Bicubic__kspace_rician_ALIGNED,small,HD95_penalty_mm,95,750,750,66.59140221348002,52.876527166439935,81.12699175379505,117,117,66.59140221348002,complete
+HR,EDSR__bicubic,large,Dice,22,750,750,0.6581235842316077,0.600812268322586,0.7131755667037254,87,87,0.6581235842316077,complete
+HR,EDSR__bicubic,large,HD95_nonempty_mm,22,750,728,,,,86,87,34.88396188599285,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__bicubic,large,HD95_penalty_mm,22,750,750,44.2921902146174,36.50454259283347,53.155374079911404,87,87,44.2921902146174,complete
+HR,EDSR__bicubic,medium,Dice,21,750,750,0.6952234688648351,0.6475169148445884,0.7402615717459358,119,119,0.6952234688648351,complete
+HR,EDSR__bicubic,medium,HD95_nonempty_mm,21,750,729,,,,113,119,29.724596475371428,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__bicubic,medium,HD95_penalty_mm,21,750,750,40.74006207812265,33.0492461454735,49.099621186299224,119,119,40.74006207812265,complete
+HR,EDSR__bicubic,overall,Dice,79,2250,2250,0.6620385626942997,0.6289966691535219,0.6942466895307826,212,212,0.6620385626942997,complete
+HR,EDSR__bicubic,overall,HD95_nonempty_mm,79,2250,2171,,,,208,212,33.089545956681754,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__bicubic,overall,HD95_penalty_mm,79,2250,2250,43.62748363245322,38.764032847829164,48.655370715144244,212,212,43.62748363245322,complete
+HR,EDSR__bicubic,small,Dice,36,750,750,0.5905751153548692,0.5393864449693129,0.6402902518943943,117,117,0.5905751153548692,complete
+HR,EDSR__bicubic,small,HD95_nonempty_mm,36,750,714,,,,105,117,33.97378525540692,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__bicubic,small,HD95_penalty_mm,36,750,750,51.39086192711173,42.73424725869313,60.571431851588706,117,117,51.39086192711173,complete
+HR,EDSR__blur_rician,large,Dice,118,750,750,0.47446825495467093,0.4045663719852198,0.5439811903860072,87,87,0.47446825495467093,complete
+HR,EDSR__blur_rician,large,HD95_nonempty_mm,118,750,632,,,,72,87,33.57559355094912,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__blur_rician,large,HD95_penalty_mm,118,750,750,83.04801153094634,66.42454289662543,100.72984117509836,87,87,83.04801153094634,complete
+HR,EDSR__blur_rician,medium,Dice,65,750,750,0.5979007335739673,0.5389673976099787,0.6533358043504321,119,119,0.5979007335739673,complete
+HR,EDSR__blur_rician,medium,HD95_nonempty_mm,65,750,685,,,,101,119,24.739042545583732,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__blur_rician,medium,HD95_penalty_mm,65,750,750,62.12673107187829,49.086613758858824,76.07736522008481,119,119,62.12673107187829,complete
+HR,EDSR__blur_rician,overall,Dice,276,2250,2250,0.5461026220088532,0.5050900188558571,0.586613784353773,212,212,0.5461026220088532,complete
+HR,EDSR__blur_rician,overall,HD95_nonempty_mm,276,2250,1974,,,,194,212,30.967320388326726,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__blur_rician,overall,HD95_penalty_mm,276,2250,2250,69.09412472786865,59.876771730101794,78.49676992803901,212,212,69.09412472786865,complete
+HR,EDSR__blur_rician,small,Dice,93,750,750,0.5056982159160056,0.4489237284529201,0.5614803141900103,117,117,0.5056982159160056,complete
+HR,EDSR__blur_rician,small,HD95_nonempty_mm,93,750,657,,,,95,117,29.55585301678703,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__blur_rician,small,HD95_penalty_mm,93,750,750,78.11545574759634,63.17044420187623,94.22504298406926,117,117,78.11545574759634,complete
+HR,EDSR__kspace_rician_ALIGNED,large,Dice,106,750,750,0.5014199039368689,0.43132606177449434,0.5717443715470941,87,87,0.5014199039368689,complete
+HR,EDSR__kspace_rician_ALIGNED,large,HD95_nonempty_mm,106,750,644,,,,78,87,33.866699911460096,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__kspace_rician_ALIGNED,large,HD95_penalty_mm,106,750,750,75.05374882752115,58.899394829936995,92.54035063964493,87,87,75.05374882752115,complete
+HR,EDSR__kspace_rician_ALIGNED,medium,Dice,64,750,750,0.6316382959606914,0.5743585625828361,0.6864437718094379,119,119,0.6316382959606914,complete
+HR,EDSR__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,64,750,686,,,,100,119,20.918440511223324,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__kspace_rician_ALIGNED,medium,HD95_penalty_mm,64,750,750,58.39135708281052,46.231689225260446,71.25701334456622,119,119,58.39135708281052,complete
+HR,EDSR__kspace_rician_ALIGNED,overall,Dice,268,2250,2250,0.5748880751233147,0.532893223166839,0.6162317644691425,212,212,0.5748880751233147,complete
+HR,EDSR__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,268,2250,1982,,,,195,212,27.378283338370835,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__kspace_rician_ALIGNED,overall,HD95_penalty_mm,268,2250,2250,67.18470958919282,57.365984621886135,77.6845361329985,212,212,67.18470958919282,complete
+HR,EDSR__kspace_rician_ALIGNED,small,Dice,98,750,750,0.5364393810573596,0.4770010105948059,0.5935677833065005,117,117,0.5364393810573596,complete
+HR,EDSR__kspace_rician_ALIGNED,small,HD95_nonempty_mm,98,750,652,,,,92,117,22.288987625626483,not_estimable_on_all_expected_patients; see available mean/counts
+HR,EDSR__kspace_rician_ALIGNED,small,HD95_penalty_mm,98,750,750,77.7308721070184,60.69513776753653,95.57245452658111,117,117,77.7308721070184,complete
+HR,ESRGAN__bicubic,large,Dice,36,750,750,0.6740419206427347,0.6186139770514151,0.7260884133010738,87,87,0.6740419206427347,complete
+HR,ESRGAN__bicubic,large,HD95_nonempty_mm,36,750,714,,,,84,87,27.917273632112575,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__bicubic,large,HD95_penalty_mm,36,750,750,42.50158598656462,33.57374741230506,52.55051731433312,87,87,42.50158598656462,complete
+HR,ESRGAN__bicubic,medium,Dice,29,750,750,0.6894104617596418,0.6364148487984174,0.7398333332200698,119,119,0.6894104617596418,complete
+HR,ESRGAN__bicubic,medium,HD95_nonempty_mm,29,750,721,,,,111,119,21.849889202788273,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__bicubic,medium,HD95_penalty_mm,29,750,750,38.45933856649367,29.707504427583746,48.18723356577706,119,119,38.45933856649367,complete
+HR,ESRGAN__bicubic,overall,Dice,126,2250,2250,0.6674632275949143,0.6340562895198792,0.7003577683229887,212,212,0.6674632275949143,complete
+HR,ESRGAN__bicubic,overall,HD95_nonempty_mm,126,2250,2124,,,,206,212,24.704352639088807,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__bicubic,overall,HD95_penalty_mm,126,2250,2250,43.13189223322213,37.13370692879447,49.6775729718991,212,212,43.13189223322213,complete
+HR,ESRGAN__bicubic,small,Dice,61,750,750,0.6031220344171804,0.5537776058560132,0.6503802435697468,117,117,0.6031220344171804,complete
+HR,ESRGAN__bicubic,small,HD95_nonempty_mm,61,750,689,,,,103,117,24.20201308286301,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__bicubic,small,HD95_penalty_mm,61,750,750,54.1935921781028,42.90411995838204,66.46519745091459,117,117,54.1935921781028,complete
+HR,ESRGAN__blur_rician,large,Dice,660,750,750,0.04075596311443543,0.018535270977776352,0.06869386621875587,87,87,0.04075596311443543,complete
+HR,ESRGAN__blur_rician,large,HD95_nonempty_mm,660,750,90,,,,2,87,15.948684670435616,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__blur_rician,large,HD95_penalty_mm,660,750,750,319.7543515408882,306.58736280381294,331.6019324119028,87,87,319.7543515408882,complete
+HR,ESRGAN__blur_rician,medium,Dice,645,750,750,0.07843658234962246,0.05407138275647321,0.10579666380697396,119,119,0.07843658234962246,complete
+HR,ESRGAN__blur_rician,medium,HD95_nonempty_mm,645,750,105,,,,5,119,16.068360371703513,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__blur_rician,medium,HD95_penalty_mm,645,750,750,305.4557621957488,291.6179424828909,318.0721247413614,119,119,305.4557621957488,complete
+HR,ESRGAN__blur_rician,overall,Dice,1962,2250,2250,0.06469034188390951,0.047420726029397696,0.08355659184970213,212,212,0.06469034188390951,complete
+HR,ESRGAN__blur_rician,overall,HD95_nonempty_mm,1962,2250,288,,,,10,212,15.072936736191696,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__blur_rician,overall,HD95_penalty_mm,1962,2250,2250,314.5309374166484,305.6812646047764,323.1699362495392,212,212,314.5309374166484,complete
+HR,ESRGAN__blur_rician,small,Dice,657,750,750,0.0723495184481076,0.047593518776448865,0.10075226888202951,117,117,0.0723495184481076,complete
+HR,ESRGAN__blur_rician,small,HD95_nonempty_mm,657,750,93,,,,2,117,2.5646825151578176,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__blur_rician,small,HD95_penalty_mm,657,750,750,314.4585858556048,301.66893745568416,326.0196483564719,117,117,314.4585858556048,complete
+HR,ESRGAN__kspace_rician_ALIGNED,large,Dice,691,750,750,0.030146016401020805,0.011031720402779797,0.05529607842876282,87,87,0.030146016401020805,complete
+HR,ESRGAN__kspace_rician_ALIGNED,large,HD95_nonempty_mm,691,750,59,,,,2,87,16.44777247574616,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__kspace_rician_ALIGNED,large,HD95_penalty_mm,691,750,750,335.0633922531645,323.0859926075037,344.9318275250893,87,87,335.0633922531645,complete
+HR,ESRGAN__kspace_rician_ALIGNED,medium,Dice,700,750,750,0.028751249982746186,0.014763433911695911,0.04572805418605559,119,119,0.028751249982746186,complete
+HR,ESRGAN__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,700,750,50,,,,0,119,,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__kspace_rician_ALIGNED,medium,HD95_penalty_mm,700,750,750,332.17426383021035,323.00385779201923,340.133841768433,119,119,332.17426383021035,complete
+HR,ESRGAN__kspace_rician_ALIGNED,overall,Dice,2109,2250,2250,0.02566741077944781,0.0158394363823299,0.037339080301802614,212,212,0.02566741077944781,complete
+HR,ESRGAN__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,2109,2250,141,,,,2,212,16.513856574023674,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__kspace_rician_ALIGNED,overall,HD95_penalty_mm,2109,2250,2250,336.12738804770515,330.0652137231611,341.6093983061012,212,212,336.12738804770515,complete
+HR,ESRGAN__kspace_rician_ALIGNED,small,Dice,718,750,750,0.024792279084542356,0.013199733065124179,0.037871211759798254,117,117,0.024792279084542356,complete
+HR,ESRGAN__kspace_rician_ALIGNED,small,HD95_nonempty_mm,718,750,32,,,,0,117,,not_estimable_on_all_expected_patients; see available mean/counts
+HR,ESRGAN__kspace_rician_ALIGNED,small,HD95_penalty_mm,718,750,750,339.71615012694025,333.3592877903135,345.4242596606621,117,117,339.71615012694025,complete
+HR,HR,large,Dice,25,750,750,0.6961755516077623,0.6423361834628057,0.7472600315961292,87,87,0.6961755516077623,complete
+HR,HR,large,HD95_nonempty_mm,25,750,725,,,,83,87,25.193630009704986,not_estimable_on_all_expected_patients; see available mean/counts
+HR,HR,large,HD95_penalty_mm,25,750,750,37.41747156508345,29.2332909065352,47.18694043774891,87,87,37.41747156508345,complete
+HR,HR,medium,Dice,24,750,750,0.7217788318463674,0.6729547195486534,0.7670935869095608,119,119,0.7217788318463674,complete
+HR,HR,medium,HD95_nonempty_mm,24,750,726,,,,111,119,19.568827403824336,not_estimable_on_all_expected_patients; see available mean/counts
+HR,HR,medium,HD95_penalty_mm,24,750,750,34.043321854033074,26.01564541903783,42.483507588740224,119,119,34.043321854033074,complete
+HR,HR,overall,Dice,93,2250,2250,0.6951063596936462,0.6627232933153477,0.7261797158871798,212,212,0.6951063596936462,complete
+HR,HR,overall,HD95_nonempty_mm,93,2250,2157,,,,206,212,22.734780149793412,not_estimable_on_all_expected_patients; see available mean/counts
+HR,HR,overall,HD95_penalty_mm,93,2250,2250,36.96056996829126,31.614704046163,42.6755594542319,212,212,36.96056996829126,complete
+HR,HR,small,Dice,44,750,750,0.6262196603799742,0.5763567607001475,0.6740329185427316,117,117,0.6262196603799742,complete
+HR,HR,small,HD95_nonempty_mm,44,750,706,,,,106,117,22.280165910666724,not_estimable_on_all_expected_patients; see available mean/counts
+HR,HR,small,HD95_penalty_mm,44,750,750,43.91624665414926,34.80532881211535,53.8153135823332,117,117,43.91624665414926,complete
+HR,RRDB_PSNR__bicubic,large,Dice,21,750,750,0.65832773977273,0.6012604123215736,0.7131617477767003,87,87,0.65832773977273,complete
+HR,RRDB_PSNR__bicubic,large,HD95_nonempty_mm,21,750,729,,,,86,87,34.86390915004399,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__bicubic,large,HD95_penalty_mm,21,750,750,44.09913702741182,35.852132569456465,54.55534042536592,87,87,44.09913702741182,complete
+HR,RRDB_PSNR__bicubic,medium,Dice,20,750,750,0.6996597122753838,0.6515334982294659,0.7447710730955734,119,119,0.6996597122753838,complete
+HR,RRDB_PSNR__bicubic,medium,HD95_nonempty_mm,20,750,730,,,,114,119,28.55472385052158,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__bicubic,medium,HD95_penalty_mm,20,750,750,38.56905647049879,31.251225147644988,46.52910437941017,119,119,38.56905647049879,complete
+HR,RRDB_PSNR__bicubic,overall,Dice,77,2250,2250,0.6652673887823589,0.6322130915238814,0.6973528805539498,212,212,0.6652673887823589,complete
+HR,RRDB_PSNR__bicubic,overall,HD95_nonempty_mm,77,2250,2173,,,,208,212,32.44518236904743,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__bicubic,overall,HD95_penalty_mm,77,2250,2250,42.7646658036752,37.6756916994772,48.25772701252399,212,212,42.7646658036752,complete
+HR,RRDB_PSNR__bicubic,small,Dice,36,750,750,0.5948605638553747,0.5438562295148711,0.6443162193175406,117,117,0.5948605638553747,complete
+HR,RRDB_PSNR__bicubic,small,HD95_nonempty_mm,36,750,714,,,,104,117,33.76670521092377,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__bicubic,small,HD95_penalty_mm,36,750,750,51.52064408223851,42.84146418302132,60.521412118669566,117,117,51.52064408223851,complete
+HR,RRDB_PSNR__blur_rician,large,Dice,128,750,750,0.46125258770213834,0.3893635020566879,0.533535502316278,87,87,0.46125258770213834,complete
+HR,RRDB_PSNR__blur_rician,large,HD95_nonempty_mm,128,750,622,,,,74,87,36.532534461136095,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__blur_rician,large,HD95_penalty_mm,128,750,750,86.96795759430972,69.27136739398587,105.77411969614607,87,87,86.96795759430972,complete
+HR,RRDB_PSNR__blur_rician,medium,Dice,60,750,750,0.6070557715540277,0.5473967555830247,0.6638652535391912,119,119,0.6070557715540277,complete
+HR,RRDB_PSNR__blur_rician,medium,HD95_nonempty_mm,60,750,690,,,,101,119,23.048745337135934,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__blur_rician,medium,HD95_penalty_mm,60,750,750,58.38152149715777,46.509987020499004,71.3576957162109,119,119,58.38152149715777,complete
+HR,RRDB_PSNR__blur_rician,overall,Dice,281,2250,2250,0.5460378125545847,0.5032559299988311,0.5877942073607778,212,212,0.5460378125545847,complete
+HR,RRDB_PSNR__blur_rician,overall,HD95_nonempty_mm,281,2250,1969,,,,196,212,31.29077152029774,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__blur_rician,overall,HD95_penalty_mm,281,2250,2250,71.50269016706463,61.57873968783502,81.61579425473604,212,212,71.50269016706463,complete
+HR,RRDB_PSNR__blur_rician,small,Dice,93,750,750,0.5109774596074589,0.4524929574919831,0.5676354251593025,117,117,0.5109774596074589,complete
+HR,RRDB_PSNR__blur_rician,small,HD95_nonempty_mm,93,750,657,,,,96,117,29.987271605726992,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__blur_rician,small,HD95_penalty_mm,93,750,750,77.3843473012307,62.61044100371178,93.19864200714294,117,117,77.3843473012307,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,large,Dice,114,750,750,0.4894722316746883,0.4162289696311972,0.5642712945865022,87,87,0.4894722316746883,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,large,HD95_nonempty_mm,114,750,636,,,,75,87,32.02368967327636,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__kspace_rician_ALIGNED,large,HD95_penalty_mm,114,750,750,80.12626312562097,62.56805705623123,98.73736426592465,87,87,80.12626312562097,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,medium,Dice,61,750,750,0.6375434970883498,0.5785703947394965,0.6936072580035606,119,119,0.6375434970883498,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,61,750,689,,,,103,119,20.371782708051573,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__kspace_rician_ALIGNED,medium,HD95_penalty_mm,61,750,750,57.41866817913616,43.65844252978472,72.37332761866554,119,119,57.41866817913616,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,overall,Dice,255,2250,2250,0.5850219479804073,0.5432540666360066,0.6262010502570526,212,212,0.5850219479804073,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,255,2250,1995,,,,195,212,27.16029585108954,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__kspace_rician_ALIGNED,overall,HD95_penalty_mm,255,2250,2250,63.673424626703515,54.042529364536435,73.78796710931856,212,212,63.673424626703515,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,small,Dice,80,750,750,0.5597166143755419,0.5023462744664239,0.6152725298751153,117,117,0.5597166143755419,complete
+HR,RRDB_PSNR__kspace_rician_ALIGNED,small,HD95_nonempty_mm,80,750,670,,,,99,117,25.596659223287904,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RRDB_PSNR__kspace_rician_ALIGNED,small,HD95_penalty_mm,80,750,750,68.13069546276336,52.12187490156768,84.80983796999531,117,117,68.13069546276336,complete
+HR,RealESRGAN__bicubic,large,Dice,32,750,750,0.6010244496815716,0.5397753950895949,0.6605638169802566,87,87,0.6010244496815716,complete
+HR,RealESRGAN__bicubic,large,HD95_nonempty_mm,32,750,718,,,,86,87,39.905967078409745,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__bicubic,large,HD95_penalty_mm,32,750,750,51.453359731918475,42.300693060267825,62.70615991518324,87,87,51.453359731918475,complete
+HR,RealESRGAN__bicubic,medium,Dice,25,750,750,0.6536980369829754,0.5983905351456554,0.7051640426388448,119,119,0.6536980369829754,complete
+HR,RealESRGAN__bicubic,medium,HD95_nonempty_mm,25,750,725,,,,109,119,35.720240521010716,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__bicubic,medium,HD95_penalty_mm,25,750,750,50.7684247133798,42.29634298882788,59.833452834853986,119,119,50.7684247133798,complete
+HR,RealESRGAN__bicubic,overall,Dice,126,2250,2250,0.6049711736888941,0.5678941055094768,0.6406418591144551,212,212,0.6049711736888941,complete
+HR,RealESRGAN__bicubic,overall,HD95_nonempty_mm,126,2250,2124,,,,202,212,38.98732324337146,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__bicubic,overall,HD95_penalty_mm,126,2250,2250,59.37400934759061,52.0641782387365,67.2711366951531,212,212,59.37400934759061,complete
+HR,RealESRGAN__bicubic,small,Dice,69,750,750,0.5297646982978921,0.4736640671792823,0.5843219464834744,117,117,0.5297646982978921,complete
+HR,RealESRGAN__bicubic,small,HD95_nonempty_mm,69,750,681,,,,99,117,37.25628114828367,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__bicubic,small,HD95_penalty_mm,69,750,750,72.87626943651037,59.68829941668908,87.44917715572561,117,117,72.87626943651037,complete
+HR,RealESRGAN__blur_rician,large,Dice,33,750,750,0.5618542895499464,0.4962622247217718,0.6266734429537959,87,87,0.5618542895499464,complete
+HR,RealESRGAN__blur_rician,large,HD95_nonempty_mm,33,750,717,,,,85,87,45.29256142731054,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__blur_rician,large,HD95_penalty_mm,33,750,750,57.310473082002446,48.67521509383349,66.45595363545014,87,87,57.310473082002446,complete
+HR,RealESRGAN__blur_rician,medium,Dice,27,750,750,0.634411643468139,0.5794603294563767,0.685596398493149,119,119,0.634411643468139,complete
+HR,RealESRGAN__blur_rician,medium,HD95_nonempty_mm,27,750,723,,,,113,119,38.38679014546584,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__blur_rician,medium,HD95_penalty_mm,27,750,750,50.608165912789325,42.991520979817395,58.68860431328965,119,119,50.608165912789325,complete
+HR,RealESRGAN__blur_rician,overall,Dice,119,2250,2250,0.5901506338982498,0.5525701409652992,0.6266383542347324,212,212,0.5901506338982498,complete
+HR,RealESRGAN__blur_rician,overall,HD95_nonempty_mm,119,2250,2131,,,,204,212,42.383342063918604,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__blur_rician,overall,HD95_penalty_mm,119,2250,2250,58.53059574888464,52.60375155441377,64.96621555363143,212,212,58.53059574888464,complete
+HR,RealESRGAN__blur_rician,small,Dice,59,750,750,0.5214441823580296,0.46732720825993995,0.5739926489791382,117,117,0.5214441823580296,complete
+HR,RealESRGAN__blur_rician,small,HD95_nonempty_mm,59,750,691,,,,103,117,42.67155081962964,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__blur_rician,small,HD95_penalty_mm,59,750,750,68.22224988021321,57.2996835881852,79.79929929367637,117,117,68.22224988021321,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,large,Dice,42,750,750,0.575956308177105,0.5123826004454837,0.6385710462087196,87,87,0.575956308177105,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,large,HD95_nonempty_mm,42,750,708,,,,85,87,42.00915234157922,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__kspace_rician_ALIGNED,large,HD95_penalty_mm,42,750,750,56.399112852819954,47.36149653239322,65.8462666077677,87,87,56.399112852819954,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,medium,Dice,30,750,750,0.6487677097307721,0.5923221339940316,0.7014763470288438,119,119,0.6487677097307721,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,30,750,720,,,,112,119,34.13360741885139,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__kspace_rician_ALIGNED,medium,HD95_penalty_mm,30,750,750,51.030670819281404,41.54173570404923,61.467179609779684,119,119,51.030670819281404,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,overall,Dice,139,2250,2250,0.5992287908595145,0.5609928326432262,0.6365932324583193,212,212,0.5992287908595145,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,139,2250,2111,,,,204,212,39.14053446292577,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__kspace_rician_ALIGNED,overall,HD95_penalty_mm,139,2250,2250,59.03475999503824,52.16954807311991,66.34784642281018,212,212,59.03475999503824,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,small,Dice,67,750,750,0.5304556079752069,0.47418103086226204,0.5845458151967559,117,117,0.5304556079752069,complete
+HR,RealESRGAN__kspace_rician_ALIGNED,small,HD95_nonempty_mm,67,750,683,,,,101,117,37.762486106299804,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRGAN__kspace_rician_ALIGNED,small,HD95_penalty_mm,67,750,750,71.06649732325093,58.22606428769647,84.57020681328514,117,117,71.06649732325093,complete
+HR,RealESRNet__bicubic,large,Dice,23,750,750,0.6260854540520557,0.5680048396402225,0.6825184119855274,87,87,0.6260854540520557,complete
+HR,RealESRNet__bicubic,large,HD95_nonempty_mm,23,750,727,,,,85,87,40.266549560869855,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__bicubic,large,HD95_penalty_mm,23,750,750,50.85853163104413,42.700425488289945,59.977656196738465,87,87,50.85853163104413,complete
+HR,RealESRNet__bicubic,medium,Dice,13,750,750,0.6962659986051168,0.6488920557836316,0.7410474872818461,119,119,0.6962659986051168,complete
+HR,RealESRNet__bicubic,medium,HD95_nonempty_mm,13,750,737,,,,115,119,35.86279808993563,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__bicubic,medium,HD95_penalty_mm,13,750,750,42.58810118929802,35.840738695428215,49.777277084346586,119,119,42.58810118929802,complete
+HR,RealESRNet__bicubic,overall,Dice,75,2250,2250,0.6357459550377725,0.6021197633459423,0.6689399871101788,212,212,0.6357459550377725,complete
+HR,RealESRNet__bicubic,overall,HD95_nonempty_mm,75,2250,2175,,,,207,212,39.57634600962389,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__bicubic,overall,HD95_penalty_mm,75,2250,2250,50.108402124564066,45.03970610089466,55.557562864147954,212,212,50.108402124564066,complete
+HR,RealESRNet__bicubic,small,Dice,39,750,750,0.5524033789366358,0.4994193541778779,0.604418337265378,117,117,0.5524033789366358,complete
+HR,RealESRNet__bicubic,small,HD95_nonempty_mm,39,750,711,,,,106,117,41.45350707596365,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__bicubic,small,HD95_penalty_mm,39,750,750,59.69949548803434,49.859643247950096,70.17022720802765,117,117,59.69949548803434,complete
+HR,RealESRNet__blur_rician,large,Dice,29,750,750,0.5935730951471305,0.5306933245128163,0.654974956173569,87,87,0.5935730951471305,complete
+HR,RealESRNet__blur_rician,large,HD95_nonempty_mm,29,750,721,,,,84,87,42.7673287327172,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__blur_rician,large,HD95_penalty_mm,29,750,750,54.25096217287363,46.18286656032896,62.74339594819567,87,87,54.25096217287363,complete
+HR,RealESRNet__blur_rician,medium,Dice,17,750,750,0.661731509821438,0.6113072191049328,0.7092104483165055,119,119,0.661731509821438,complete
+HR,RealESRNet__blur_rician,medium,HD95_nonempty_mm,17,750,733,,,,115,119,38.272804807916025,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__blur_rician,medium,HD95_penalty_mm,17,750,750,46.86530320715258,39.986092444159716,54.22237584335147,119,119,46.86530320715258,complete
+HR,RealESRNet__blur_rician,overall,Dice,90,2250,2250,0.6107274356633384,0.5756174764327815,0.6452542302359803,212,212,0.6107274356633384,complete
+HR,RealESRNet__blur_rician,overall,HD95_nonempty_mm,90,2250,2160,,,,208,212,41.66472922794117,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__blur_rician,overall,HD95_penalty_mm,90,2250,2250,52.912034584457736,48.12572462212478,58.02722889080335,212,212,52.912034584457736,complete
+HR,RealESRNet__blur_rician,small,Dice,44,750,750,0.5325374876612143,0.4800327243499598,0.5832970124989814,117,117,0.5325374876612143,complete
+HR,RealESRNet__blur_rician,small,HD95_nonempty_mm,44,750,706,,,,108,117,43.509747157034035,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__blur_rician,small,HD95_penalty_mm,44,750,750,61.612683832684844,52.27018356818079,71.53830089812735,117,117,61.612683832684844,complete
+HR,RealESRNet__kspace_rician_ALIGNED,large,Dice,27,750,750,0.6081996229549079,0.5476500724908994,0.6677204662911788,87,87,0.6081996229549079,complete
+HR,RealESRNet__kspace_rician_ALIGNED,large,HD95_nonempty_mm,27,750,723,,,,85,87,41.21512737171227,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__kspace_rician_ALIGNED,large,HD95_penalty_mm,27,750,750,53.15434350411795,45.00844125458287,62.13834038834583,87,87,53.15434350411795,complete
+HR,RealESRNet__kspace_rician_ALIGNED,medium,Dice,17,750,750,0.6872102778573247,0.6367934593490907,0.7336023832934151,119,119,0.6872102778573247,complete
+HR,RealESRNet__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,17,750,733,,,,114,119,34.41535736489472,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__kspace_rician_ALIGNED,medium,HD95_penalty_mm,17,750,750,42.801470951506694,36.03147064798141,50.100940522712456,119,119,42.801470951506694,complete
+HR,RealESRNet__kspace_rician_ALIGNED,overall,Dice,91,2250,2250,0.6325175415887896,0.5974942502191287,0.6666485005847985,212,212,0.6325175415887896,complete
+HR,RealESRNet__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,91,2250,2159,,,,206,212,38.503622655458194,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__kspace_rician_ALIGNED,overall,HD95_penalty_mm,91,2250,2250,50.86269204785781,45.51245101998752,56.70783057936397,212,212,50.86269204785781,complete
+HR,RealESRNet__kspace_rician_ALIGNED,small,Dice,47,750,750,0.5580270124734433,0.504747811264189,0.6089622319026141,117,117,0.5580270124734433,complete
+HR,RealESRNet__kspace_rician_ALIGNED,small,HD95_nonempty_mm,47,750,703,,,,105,117,40.85901682023902,not_estimable_on_all_expected_patients; see available mean/counts
+HR,RealESRNet__kspace_rician_ALIGNED,small,HD95_penalty_mm,47,750,750,59.636233397293005,49.95610163306803,69.61468110348606,117,117,59.636233397293005,complete
+HR,SwinIR_M_real_GAN__bicubic,large,Dice,84,750,750,0.5665128628422531,0.5050117324357554,0.6275472235902829,87,87,0.5665128628422531,complete
+HR,SwinIR_M_real_GAN__bicubic,large,HD95_nonempty_mm,84,750,666,,,,83,87,32.78716669123046,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__bicubic,large,HD95_penalty_mm,84,750,750,63.84429692518274,51.87197532086626,77.00329555570825,87,87,63.84429692518274,complete
+HR,SwinIR_M_real_GAN__bicubic,medium,Dice,64,750,750,0.61168968904115,0.553689470950176,0.6669565294193562,119,119,0.61168968904115,complete
+HR,SwinIR_M_real_GAN__bicubic,medium,HD95_nonempty_mm,64,750,686,,,,100,119,25.307659633427253,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__bicubic,medium,HD95_penalty_mm,64,750,750,63.84069114295803,51.19504668555258,77.17161672496685,119,119,63.84069114295803,complete
+HR,SwinIR_M_real_GAN__bicubic,overall,Dice,260,2250,2250,0.5728062628731951,0.5345892911526843,0.6092875973915421,212,212,0.5728062628731951,complete
+HR,SwinIR_M_real_GAN__bicubic,overall,HD95_nonempty_mm,260,2250,1990,,,,194,212,30.132194856383958,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__bicubic,overall,HD95_penalty_mm,260,2250,2250,70.54936944597884,62.21064541928346,78.96256436180353,212,212,70.54936944597884,complete
+HR,SwinIR_M_real_GAN__bicubic,small,Dice,112,750,750,0.5074240857454909,0.45281947819576884,0.5610482659884548,117,117,0.5074240857454909,complete
+HR,SwinIR_M_real_GAN__bicubic,small,HD95_nonempty_mm,112,750,638,,,,92,117,29.313223647610798,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__bicubic,small,HD95_penalty_mm,112,750,750,84.67194997954206,70.97331601981016,99.37034407093367,117,117,84.67194997954206,complete
+HR,SwinIR_M_real_GAN__blur_rician,large,Dice,129,750,750,0.47347850844829803,0.4062018123550679,0.5398813989266253,87,87,0.47347850844829803,complete
+HR,SwinIR_M_real_GAN__blur_rician,large,HD95_nonempty_mm,129,750,621,,,,75,87,36.13341309257211,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__blur_rician,large,HD95_penalty_mm,129,750,750,92.32122309615748,75.85479307427481,110.30744284842777,87,87,92.32122309615748,complete
+HR,SwinIR_M_real_GAN__blur_rician,medium,Dice,97,750,750,0.5719098861497117,0.5151017738573554,0.6267308499195842,119,119,0.5719098861497117,complete
+HR,SwinIR_M_real_GAN__blur_rician,medium,HD95_nonempty_mm,97,750,653,,,,97,119,27.88197370533565,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__blur_rician,medium,HD95_penalty_mm,97,750,750,80.5725572337213,66.15847294472692,95.82202088313535,119,119,80.5725572337213,complete
+HR,SwinIR_M_real_GAN__blur_rician,overall,Dice,369,2250,2250,0.5199444330925652,0.48103309550525014,0.5591124625299391,212,212,0.5199444330925652,complete
+HR,SwinIR_M_real_GAN__blur_rician,overall,HD95_nonempty_mm,369,2250,1881,,,,188,212,32.303977723158155,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__blur_rician,overall,HD95_penalty_mm,369,2250,2250,86.89276821951304,77.00492525443536,97.04658520474295,212,212,86.89276821951304,complete
+HR,SwinIR_M_real_GAN__blur_rician,small,Dice,143,750,750,0.4724410195821752,0.41675316930974277,0.5260559067810359,117,117,0.4724410195821752,complete
+HR,SwinIR_M_real_GAN__blur_rician,small,HD95_nonempty_mm,143,750,607,,,,86,117,30.690489954893373,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__blur_rician,small,HD95_penalty_mm,143,750,750,96.80905707440849,81.05886606125424,113.45240987587081,117,117,96.80905707440849,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,large,Dice,132,750,750,0.49086805643710696,0.4258178725750464,0.5561777352682675,87,87,0.49086805643710696,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,large,HD95_nonempty_mm,132,750,618,,,,75,87,34.98996269999269,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,large,HD95_penalty_mm,132,750,750,87.58986394639254,71.16720447726321,104.87225243455899,87,87,87.58986394639254,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,medium,Dice,100,750,750,0.5773368207205654,0.5195770495904074,0.6329893122269348,119,119,0.5773368207205654,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,100,750,650,,,,98,119,23.670236900198958,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,medium,HD95_penalty_mm,100,750,750,77.91437421365414,62.92876436512779,93.87848063802029,119,119,77.91437421365414,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,overall,Dice,392,2250,2250,0.5295551822819703,0.4898511938805402,0.5692368368508283,212,212,0.5295551822819703,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,392,2250,1858,,,,184,212,29.459244640875067,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,overall,HD95_penalty_mm,392,2250,2250,89.10123470823872,78.56232588279917,100.12989929185,212,212,89.10123470823872,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,small,Dice,160,750,750,0.47526165386213587,0.4172876757260475,0.5329706323946208,117,117,0.47526165386213587,complete
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,small,HD95_nonempty_mm,160,750,590,,,,81,117,25.98415753087595,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_GAN__kspace_rician_ALIGNED,small,HD95_penalty_mm,160,750,750,104.14974568752646,87.17457299456147,122.02228621638689,117,117,104.14974568752646,complete
+HR,SwinIR_M_real_PSNR__bicubic,large,Dice,22,750,750,0.6349026707390729,0.5774262088321203,0.6906522952837445,87,87,0.6349026707390729,complete
+HR,SwinIR_M_real_PSNR__bicubic,large,HD95_nonempty_mm,22,750,728,,,,84,87,39.31695302991485,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__bicubic,large,HD95_penalty_mm,22,750,750,50.32806509182208,42.19807457941254,59.3039827128251,87,87,50.32806509182208,complete
+HR,SwinIR_M_real_PSNR__bicubic,medium,Dice,19,750,750,0.6898519155896201,0.6422038392010998,0.7345391624618419,119,119,0.6898519155896201,complete
+HR,SwinIR_M_real_PSNR__bicubic,medium,HD95_nonempty_mm,19,750,731,,,,114,119,35.02201226548095,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__bicubic,medium,HD95_penalty_mm,19,750,750,44.41649086186512,37.20473382790762,52.08734119160762,119,119,44.41649086186512,complete
+HR,SwinIR_M_real_PSNR__bicubic,overall,Dice,78,2250,2250,0.6389498846261829,0.6049637689145431,0.6722110508833704,212,212,0.6389498846261829,complete
+HR,SwinIR_M_real_PSNR__bicubic,overall,HD95_nonempty_mm,78,2250,2172,,,,208,212,38.982078274877715,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__bicubic,overall,HD95_penalty_mm,78,2250,2250,49.39745424329097,44.43503185835035,54.65263284896971,212,212,49.39745424329097,complete
+HR,SwinIR_M_real_PSNR__bicubic,small,Dice,37,750,750,0.5583102548394626,0.5037369894407819,0.6106949777312635,117,117,0.5583102548394626,complete
+HR,SwinIR_M_real_PSNR__bicubic,small,HD95_nonempty_mm,37,750,713,,,,108,117,40.85754237857044,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__bicubic,small,HD95_penalty_mm,37,750,750,57.587817652617495,48.35822114018972,67.23967445170653,117,117,57.587817652617495,complete
+HR,SwinIR_M_real_PSNR__blur_rician,large,Dice,32,750,750,0.5935584457258372,0.5318471262194576,0.654100519484029,87,87,0.5935584457258372,complete
+HR,SwinIR_M_real_PSNR__blur_rician,large,HD95_nonempty_mm,32,750,718,,,,85,87,41.54774216155357,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__blur_rician,large,HD95_penalty_mm,32,750,750,53.351526660954775,45.10964363860916,62.70454911727312,87,87,53.351526660954775,complete
+HR,SwinIR_M_real_PSNR__blur_rician,medium,Dice,21,750,750,0.6551673511362218,0.6044057658403271,0.7017075032788477,119,119,0.6551673511362218,complete
+HR,SwinIR_M_real_PSNR__blur_rician,medium,HD95_nonempty_mm,21,750,729,,,,115,119,37.27399614152659,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__blur_rician,medium,HD95_penalty_mm,21,750,750,46.61288471696156,39.82475376228208,53.920528050801224,119,119,46.61288471696156,complete
+HR,SwinIR_M_real_PSNR__blur_rician,overall,Dice,100,2250,2250,0.605880889787499,0.5702495737821376,0.6405563696463548,212,212,0.605880889787499,complete
+HR,SwinIR_M_real_PSNR__blur_rician,overall,HD95_nonempty_mm,100,2250,2150,,,,208,212,40.57647576292285,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__blur_rician,overall,HD95_penalty_mm,100,2250,2250,53.312499219508425,48.08350748954945,58.84779975823047,212,212,53.312499219508425,complete
+HR,SwinIR_M_real_PSNR__blur_rician,small,Dice,47,750,750,0.5339217125743728,0.4824528312818934,0.5843995696850648,117,117,0.5339217125743728,complete
+HR,SwinIR_M_real_PSNR__blur_rician,small,HD95_nonempty_mm,47,750,703,,,,106,117,42.07623217735447,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__blur_rician,small,HD95_penalty_mm,47,750,750,61.74301103623139,52.1065031283078,71.94025756468234,117,117,61.74301103623139,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,large,Dice,34,750,750,0.6144340165780784,0.5539418011354922,0.6737486917986609,87,87,0.6144340165780784,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,large,HD95_nonempty_mm,34,750,716,,,,85,87,39.065766079330984,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,large,HD95_penalty_mm,34,750,750,52.488669344515735,43.688417757004125,62.232899576845874,87,87,52.488669344515735,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,medium,Dice,19,750,750,0.6795213483741231,0.6300806968464309,0.725426601538826,119,119,0.6795213483741231,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,19,750,731,,,,111,119,32.2845390879783,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,medium,HD95_penalty_mm,19,750,750,43.764203193616,36.418816382576416,51.786296005974584,119,119,43.764203193616,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,overall,Dice,100,2250,2250,0.62990492910591,0.5948451769315997,0.6643510653858398,212,212,0.62990492910591,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,100,2250,2150,,,,206,212,36.42684159248733,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,overall,HD95_penalty_mm,100,2250,2250,50.11330925529481,44.5476288580076,56.050774206254296,212,212,50.11330925529481,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,small,Dice,47,750,750,0.5570319429073393,0.5026555505769508,0.6085749980497309,117,117,0.5570319429073393,complete
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,small,HD95_nonempty_mm,47,750,703,,,,105,117,37.236422997385105,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_M_real_PSNR__kspace_rician_ALIGNED,small,HD95_penalty_mm,47,750,750,57.646050872897355,47.88003759530421,67.75090278194794,117,117,57.646050872897355,complete
+HR,SwinIR_S__bicubic,large,Dice,22,750,750,0.6591761088112491,0.602081824093776,0.7138107005656715,87,87,0.6591761088112491,complete
+HR,SwinIR_S__bicubic,large,HD95_nonempty_mm,22,750,728,,,,86,87,34.56276029560178,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__bicubic,large,HD95_penalty_mm,22,750,750,44.402117063233035,36.11726008301325,54.961959323450074,87,87,44.402117063233035,complete
+HR,SwinIR_S__bicubic,medium,Dice,20,750,750,0.7002891311039654,0.6530338550885363,0.7447326781367556,119,119,0.7002891311039654,complete
+HR,SwinIR_S__bicubic,medium,HD95_nonempty_mm,20,750,730,,,,113,119,28.395513579011066,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__bicubic,medium,HD95_penalty_mm,20,750,750,38.5614865834941,31.27511632055173,46.38426312208872,119,119,38.5614865834941,complete
+HR,SwinIR_S__bicubic,overall,Dice,77,2250,2250,0.6645102790869509,0.6315119364538975,0.6963917102707553,212,212,0.6645102790869509,complete
+HR,SwinIR_S__bicubic,overall,HD95_nonempty_mm,77,2250,2173,,,,208,212,32.01409980315339,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__bicubic,overall,HD95_penalty_mm,77,2250,2250,42.87134260476511,37.70552296518045,48.33530108011916,212,212,42.87134260476511,complete
+HR,SwinIR_S__bicubic,small,Dice,35,750,750,0.5922440560284217,0.5408621522366647,0.641706451997758,117,117,0.5922440560284217,complete
+HR,SwinIR_S__bicubic,small,HD95_nonempty_mm,35,750,715,,,,105,117,33.23015943144566,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__bicubic,small,HD95_penalty_mm,35,750,750,50.71966854297688,41.99661514313167,59.84162340360682,117,117,50.71966854297688,complete
+HR,SwinIR_S__blur_rician,large,Dice,119,750,750,0.4688010675683088,0.3969656390234154,0.540597594245062,87,87,0.4688010675683088,complete
+HR,SwinIR_S__blur_rician,large,HD95_nonempty_mm,119,750,631,,,,74,87,35.88674787735067,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__blur_rician,large,HD95_penalty_mm,119,750,750,85.24988246140974,68.62400339978085,103.40149433425661,87,87,85.24988246140974,complete
+HR,SwinIR_S__blur_rician,medium,Dice,67,750,750,0.6032270710081679,0.5436114920547742,0.6594810795161203,119,119,0.6032270710081679,complete
+HR,SwinIR_S__blur_rician,medium,HD95_nonempty_mm,67,750,683,,,,100,119,23.70778008643091,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__blur_rician,medium,HD95_penalty_mm,67,750,750,62.90418657998145,49.431697553832706,77.2794731625646,119,119,62.90418657998145,complete
+HR,SwinIR_S__blur_rician,overall,Dice,284,2250,2250,0.5402696542545663,0.4983363921625209,0.5817054307401232,212,212,0.5402696542545663,complete
+HR,SwinIR_S__blur_rician,overall,HD95_nonempty_mm,284,2250,1966,,,,193,212,31.89308950047735,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__blur_rician,overall,HD95_penalty_mm,284,2250,2250,71.19756244781755,61.54702190050596,81.13309889675048,212,212,71.19756244781755,complete
+HR,SwinIR_S__blur_rician,small,Dice,98,750,750,0.4913100122402301,0.43398474732179537,0.5474833835876006,117,117,0.4913100122402301,complete
+HR,SwinIR_S__blur_rician,small,HD95_nonempty_mm,98,750,652,,,,94,117,30.68511633118371,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__blur_rician,small,HD95_penalty_mm,98,750,750,80.90132814291506,65.41358497621174,97.76887719624862,117,117,80.90132814291506,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,large,Dice,116,750,750,0.4911914094969805,0.41873699266493236,0.5648226781005689,87,87,0.4911914094969805,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,large,HD95_nonempty_mm,116,750,634,,,,75,87,33.58384900062035,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__kspace_rician_ALIGNED,large,HD95_penalty_mm,116,750,750,81.76325758401632,63.88288118207806,100.62900677138974,87,87,81.76325758401632,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,medium,Dice,59,750,750,0.6259706225676065,0.5676488138004445,0.6811116180863476,119,119,0.6259706225676065,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,59,750,691,,,,102,119,21.945556287642066,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__kspace_rician_ALIGNED,medium,HD95_penalty_mm,59,750,750,56.382414119771624,44.512512263387144,69.15587878065367,119,119,56.382414119771624,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,overall,Dice,269,2250,2250,0.5646244616532885,0.5220621409699252,0.6060091436539892,212,212,0.5646244616532885,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,269,2250,1981,,,,195,212,28.826253688122822,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__kspace_rician_ALIGNED,overall,HD95_penalty_mm,269,2250,2250,68.8276681136636,58.57802985356953,79.3963385019943,212,212,68.8276681136636,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,small,Dice,94,750,750,0.5250214875745612,0.46537310696575934,0.5824276575999865,117,117,0.5250214875745612,complete
+HR,SwinIR_S__kspace_rician_ALIGNED,small,HD95_nonempty_mm,94,750,656,,,,93,117,25.64423492113868,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR_S__kspace_rician_ALIGNED,small,HD95_penalty_mm,94,750,750,79.06461236455976,61.96031965603373,96.79998218919457,117,117,79.06461236455976,complete
+HR,SwinIR__bicubic,large,Dice,21,750,750,0.6581002277804755,0.6009297816050033,0.7125478147258404,87,87,0.6581002277804755,complete
+HR,SwinIR__bicubic,large,HD95_nonempty_mm,21,750,729,,,,86,87,35.70357473192059,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__bicubic,large,HD95_penalty_mm,21,750,750,44.973983731703896,36.39802795398963,55.670654847828466,87,87,44.973983731703896,complete
+HR,SwinIR__bicubic,medium,Dice,18,750,750,0.6965273797182444,0.6483406285909153,0.7420482182479107,119,119,0.6965273797182444,complete
+HR,SwinIR__bicubic,medium,HD95_nonempty_mm,18,750,732,,,,115,119,29.061557654736475,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__bicubic,medium,HD95_penalty_mm,18,750,750,37.12204494905027,30.512599217731626,44.16749217397362,119,119,37.12204494905027,complete
+HR,SwinIR__bicubic,overall,Dice,73,2250,2250,0.663849554204253,0.6307130739009046,0.6958572271861191,212,212,0.663849554204253,complete
+HR,SwinIR__bicubic,overall,HD95_nonempty_mm,73,2250,2177,,,,208,212,32.72909715220913,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__bicubic,overall,HD95_penalty_mm,73,2250,2250,42.669023299099244,37.57772975452619,48.164560796479506,212,212,42.669023299099244,complete
+HR,SwinIR__bicubic,small,Dice,34,750,750,0.5926702510730423,0.5413844553589471,0.6422255503824238,117,117,0.5926702510730423,complete
+HR,SwinIR__bicubic,small,HD95_nonempty_mm,34,750,716,,,,104,117,33.19148968756295,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__bicubic,small,HD95_penalty_mm,34,750,750,50.940596165606706,42.29866641967295,59.96756376892748,117,117,50.940596165606706,complete
+HR,SwinIR__blur_rician,large,Dice,121,750,750,0.4694135891595809,0.3982425779187877,0.5406606038233761,87,87,0.4694135891595809,complete
+HR,SwinIR__blur_rician,large,HD95_nonempty_mm,121,750,629,,,,75,87,37.12854159501216,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__blur_rician,large,HD95_penalty_mm,121,750,750,83.85601523884573,66.87097050517222,101.79909997174907,87,87,83.85601523884573,complete
+HR,SwinIR__blur_rician,medium,Dice,61,750,750,0.6088569249019106,0.5511733021578128,0.6638897680674887,119,119,0.6088569249019106,complete
+HR,SwinIR__blur_rician,medium,HD95_nonempty_mm,61,750,689,,,,102,119,24.052701048298893,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__blur_rician,medium,HD95_penalty_mm,61,750,750,55.95707797722905,44.21740251785189,68.87021204253892,119,119,55.95707797722905,complete
+HR,SwinIR__blur_rician,overall,Dice,283,2250,2250,0.5417261864504804,0.4997548595884005,0.5825252818465054,212,212,0.5417261864504804,complete
+HR,SwinIR__blur_rician,overall,HD95_nonempty_mm,283,2250,1967,,,,192,212,31.28016156046087,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__blur_rician,overall,HD95_penalty_mm,283,2250,2250,70.40750800555942,60.81521672437266,80.2799801022176,212,212,70.40750800555942,complete
+HR,SwinIR__blur_rician,small,Dice,101,750,750,0.49518055786131354,0.4371642654937478,0.5517110858632999,117,117,0.49518055786131354,complete
+HR,SwinIR__blur_rician,small,HD95_nonempty_mm,101,750,649,,,,94,117,30.732382973177167,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__blur_rician,small,HD95_penalty_mm,101,750,750,79.41236539949176,64.69663598220397,94.88423344074927,117,117,79.41236539949176,complete
+HR,SwinIR__kspace_rician_ALIGNED,large,Dice,127,750,750,0.4851723564766331,0.4129634321274484,0.5578113860519944,87,87,0.4851723564766331,complete
+HR,SwinIR__kspace_rician_ALIGNED,large,HD95_nonempty_mm,127,750,623,,,,74,87,32.25161609347669,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__kspace_rician_ALIGNED,large,HD95_penalty_mm,127,750,750,84.91742656651198,66.48023069533464,104.42261620502529,87,87,84.91742656651198,complete
+HR,SwinIR__kspace_rician_ALIGNED,medium,Dice,65,750,750,0.6284039951369346,0.5703840899523455,0.683744455712077,119,119,0.6284039951369346,complete
+HR,SwinIR__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,65,750,685,,,,102,119,19.865136382254907,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__kspace_rician_ALIGNED,medium,HD95_penalty_mm,65,750,750,58.56238940087763,44.93687387637299,73.45888125136128,119,119,58.56238940087763,complete
+HR,SwinIR__kspace_rician_ALIGNED,overall,Dice,299,2250,2250,0.5630376349994475,0.5203869471762486,0.6050723103324339,212,212,0.5630376349994475,complete
+HR,SwinIR__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,299,2250,1951,,,,190,212,26.100557105110923,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__kspace_rician_ALIGNED,overall,HD95_penalty_mm,299,2250,2250,71.02113341721396,60.25545370896956,82.1613032204113,212,212,71.02113341721396,complete
+HR,SwinIR__kspace_rician_ALIGNED,small,Dice,107,750,750,0.5258779233868625,0.46497216450803724,0.5838965871700564,117,117,0.5258779233868625,complete
+HR,SwinIR__kspace_rician_ALIGNED,small,HD95_nonempty_mm,107,750,643,,,,94,117,24.188257161781863,not_estimable_on_all_expected_patients; see available mean/counts
+HR,SwinIR__kspace_rician_ALIGNED,small,HD95_penalty_mm,107,750,750,80.77081889096345,63.603037434262234,98.62680928525934,117,117,80.77081889096345,complete
+HR,Waifu2x__bicubic,large,Dice,21,750,750,0.6561189810135392,0.5991312937205701,0.7111918448337464,87,87,0.6561189810135392,complete
+HR,Waifu2x__bicubic,large,HD95_nonempty_mm,21,750,729,,,,85,87,34.923916543023694,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__bicubic,large,HD95_penalty_mm,21,750,750,43.58905989539668,35.865306758556265,51.96599181650382,87,87,43.58905989539668,complete
+HR,Waifu2x__bicubic,medium,Dice,18,750,750,0.6969510589279191,0.6498058843124928,0.7415942343138845,119,119,0.6969510589279191,complete
+HR,Waifu2x__bicubic,medium,HD95_nonempty_mm,18,750,732,,,,113,119,30.437329734907138,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__bicubic,medium,HD95_penalty_mm,18,750,750,40.02791788296813,32.93312133242311,47.72226375444792,119,119,40.02791788296813,complete
+HR,Waifu2x__bicubic,overall,Dice,77,2250,2250,0.6589980844642268,0.6259630937340068,0.6909663340362241,212,212,0.6589980844642268,complete
+HR,Waifu2x__bicubic,overall,HD95_nonempty_mm,77,2250,2173,,,,209,212,33.81713108504328,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__bicubic,overall,HD95_penalty_mm,77,2250,2250,43.50230276840758,38.717913403666,48.40978345569207,212,212,43.50230276840758,complete
+HR,Waifu2x__bicubic,small,Dice,38,750,750,0.5857460611839578,0.5344415154476548,0.6344180530936305,117,117,0.5857460611839578,complete
+HR,Waifu2x__bicubic,small,HD95_nonempty_mm,38,750,712,,,,106,117,34.461490439552534,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__bicubic,small,HD95_penalty_mm,38,750,750,52.35673241751076,43.06350265657615,62.15831411517081,117,117,52.35673241751076,complete
+HR,Waifu2x__blur_rician,large,Dice,103,750,750,0.494272329168108,0.4243286275383525,0.56354422276277,87,87,0.494272329168108,complete
+HR,Waifu2x__blur_rician,large,HD95_nonempty_mm,103,750,647,,,,78,87,37.06208349884343,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__blur_rician,large,HD95_penalty_mm,103,750,750,76.33034504749386,60.74985191259077,93.19390159431097,87,87,76.33034504749386,complete
+HR,Waifu2x__blur_rician,medium,Dice,55,750,750,0.610022899600911,0.5529103334913024,0.6642152436200824,119,119,0.610022899600911,complete
+HR,Waifu2x__blur_rician,medium,HD95_nonempty_mm,55,750,695,,,,102,119,26.045594589024663,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__blur_rician,medium,HD95_penalty_mm,55,750,750,55.881568772539445,44.57412363313776,68.34938184203601,119,119,55.881568772539445,complete
+HR,Waifu2x__blur_rician,overall,Dice,233,2250,2250,0.5593282237443833,0.5191477401826325,0.5991694479478695,212,212,0.5593282237443833,complete
+HR,Waifu2x__blur_rician,overall,HD95_nonempty_mm,233,2250,2017,,,,201,212,32.817926433030074,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__blur_rician,overall,HD95_penalty_mm,233,2250,2250,62.908331204586496,54.67041088007031,71.65681126670212,212,212,62.908331204586496,complete
+HR,Waifu2x__blur_rician,small,Dice,75,750,750,0.5167867729529547,0.46051818220915725,0.5717025171283946,117,117,0.5167867729529547,complete
+HR,Waifu2x__blur_rician,small,HD95_nonempty_mm,75,750,675,,,,100,117,31.829742902436827,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__blur_rician,small,HD95_penalty_mm,75,750,750,69.20079113897125,55.691071810299945,83.36028066654467,117,117,69.20079113897125,complete
+HR,Waifu2x__kspace_rician_ALIGNED,large,Dice,91,750,750,0.5278973356528737,0.4581407861128267,0.597093109363193,87,87,0.5278973356528737,complete
+HR,Waifu2x__kspace_rician_ALIGNED,large,HD95_nonempty_mm,91,750,659,,,,76,87,32.26110523044865,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__kspace_rician_ALIGNED,large,HD95_penalty_mm,91,750,750,70.76868889512085,55.57881938279667,86.99734604831775,87,87,70.76868889512085,complete
+HR,Waifu2x__kspace_rician_ALIGNED,medium,Dice,50,750,750,0.646940440819133,0.590307224876608,0.6998993600377952,119,119,0.646940440819133,complete
+HR,Waifu2x__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,50,750,700,,,,106,119,23.160917237116315,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__kspace_rician_ALIGNED,medium,HD95_penalty_mm,50,750,750,50.37132316104127,39.9284452892669,61.78657497578684,119,119,50.37132316104127,complete
+HR,Waifu2x__kspace_rician_ALIGNED,overall,Dice,219,2250,2250,0.5997243646741326,0.5595925785142095,0.6394070043802993,212,212,0.5997243646741326,complete
+HR,Waifu2x__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,219,2250,2031,,,,199,212,28.18618126050619,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__kspace_rician_ALIGNED,overall,HD95_penalty_mm,219,2250,2250,58.15418112770173,49.75882797508618,66.89662092746082,212,212,58.15418112770173,complete
+HR,Waifu2x__kspace_rician_ALIGNED,small,Dice,78,750,750,0.5622812941285839,0.5053928480108925,0.616895772661683,117,117,0.5622812941285839,complete
+HR,Waifu2x__kspace_rician_ALIGNED,small,HD95_nonempty_mm,78,750,672,,,,96,117,23.94850984018265,not_estimable_on_all_expected_patients; see available mean/counts
+HR,Waifu2x__kspace_rician_ALIGNED,small,HD95_penalty_mm,78,750,750,65.49201727383509,51.22178447624154,80.52178807061948,117,117,65.49201727383509,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,large,Dice,27,750,750,0.6835737724995807,0.6301861881428586,0.7342560151269825,87,87,0.6835737724995807,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,large,HD95_nonempty_mm,27,750,723,,,,84,87,24.09446873412746,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,large,HD95_penalty_mm,27,750,750,36.691819351855706,28.114840961812728,47.09132725155843,87,87,36.691819351855706,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,medium,Dice,16,750,750,0.7124136952912414,0.6640882664147498,0.7575681750524477,119,119,0.7124136952912414,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,medium,HD95_nonempty_mm,16,750,734,,,,113,119,17.654873762821133,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,medium,HD95_penalty_mm,16,750,750,26.238326203063416,20.171133904429485,32.79877687648213,119,119,26.238326203063416,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,overall,Dice,97,2250,2250,0.6702765286036237,0.6376675493169492,0.7014100029233311,212,212,0.6702765286036237,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,overall,HD95_nonempty_mm,97,2250,2153,,,,208,212,22.8243995894252,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,overall,HD95_penalty_mm,97,2250,2250,35.81535742400448,30.622489624609404,41.55351378830502,212,212,35.81535742400448,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,small,Dice,54,750,750,0.5920678813207803,0.5423014199951838,0.6398924662221415,117,117,0.5920678813207803,complete
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,small,HD95_nonempty_mm,54,750,696,,,,108,117,24.342579031773745,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__blur_rician,RealESRGAN__blur_rician,small,HD95_penalty_mm,54,750,750,46.94617782608921,36.73319861460535,57.930959301777854,117,117,46.94617782608921,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,large,Dice,20,750,750,0.6748801849289845,0.6187434493008649,0.7285247053081301,87,87,0.6748801849289845,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,large,HD95_nonempty_mm,20,750,730,,,,85,87,25.371777213486958,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,large,HD95_penalty_mm,20,750,750,35.134497725647236,27.670591972680896,43.736945082139684,87,87,35.134497725647236,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,medium,Dice,21,750,750,0.7085522817055877,0.6583510699162393,0.7547525744328882,119,119,0.7085522817055877,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,21,750,729,,,,111,119,19.17853694515337,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,medium,HD95_penalty_mm,21,750,750,32.17547761120323,24.131340111185978,41.50071519241493,119,119,32.17547761120323,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,overall,Dice,81,2250,2250,0.6773467640528488,0.6454836162174753,0.7087914393215344,212,212,0.6773467640528488,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,81,2250,2169,,,,208,212,24.33534173823621,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,overall,HD95_penalty_mm,81,2250,2250,36.09840327781098,30.97981140547506,41.650054288195555,212,212,36.09840327781098,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,small,Dice,40,750,750,0.6190020032145213,0.5714499257683636,0.6645719173704189,117,117,0.6190020032145213,complete
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,small,HD95_nonempty_mm,40,750,710,,,,109,117,25.557791285372762,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRGAN__kspace_rician_ALIGNED,RealESRGAN__kspace_rician_ALIGNED,small,HD95_penalty_mm,40,750,750,42.36100359702014,33.53058695512974,51.85246241377749,117,117,42.36100359702014,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,large,Dice,11,750,750,0.6803916842697902,0.626764147358705,0.7327651800067492,87,87,0.6803916842697902,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,large,HD95_nonempty_mm,11,750,739,,,,86,87,25.434326020395616,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__blur_rician,RealESRNet__blur_rician,large,HD95_penalty_mm,11,750,750,30.504728093794277,24.770071434635305,37.206293418805174,87,87,30.504728093794277,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,medium,Dice,23,750,750,0.708490629656592,0.6587483598534767,0.7555120748178626,119,119,0.708490629656592,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,medium,HD95_nonempty_mm,23,750,727,,,,113,119,18.14482794679357,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__blur_rician,RealESRNet__blur_rician,medium,HD95_penalty_mm,23,750,750,29.703256767381657,22.56998403856226,37.69277320055243,119,119,29.703256767381657,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,overall,Dice,84,2250,2250,0.6664513141280031,0.6330109527630475,0.6985788038768452,212,212,0.6664513141280031,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,overall,HD95_nonempty_mm,84,2250,2166,,,,208,212,23.635718821964254,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__blur_rician,RealESRNet__blur_rician,overall,HD95_penalty_mm,84,2250,2250,35.79054708422885,30.87632438456927,41.283050452428284,212,212,35.79054708422885,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,small,Dice,50,750,750,0.5802765802649188,0.5293855406932729,0.6288099028661981,117,117,0.5802765802649188,complete
+RealESRNet__blur_rician,RealESRNet__blur_rician,small,HD95_nonempty_mm,50,750,700,,,,107,117,26.768887766266296,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__blur_rician,RealESRNet__blur_rician,small,HD95_penalty_mm,50,750,750,50.27603994828201,40.16936514373255,61.58373028007901,117,117,50.27603994828201,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,large,Dice,16,750,750,0.7027977977132125,0.6494667531536144,0.7537221314366713,87,87,0.7027977977132125,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,large,HD95_nonempty_mm,16,750,734,,,,85,87,22.009846170281907,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,large,HD95_penalty_mm,16,750,750,29.123172465449798,22.732047438781542,36.2283425166978,87,87,29.123172465449798,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,medium,Dice,15,750,750,0.710886234847912,0.6602492376034641,0.7584408267352994,119,119,0.710886234847912,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,medium,HD95_nonempty_mm,15,750,735,,,,114,119,18.701259318449665,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,medium,HD95_penalty_mm,15,750,750,27.080483768813153,20.548530886938355,34.22244987686536,119,119,27.080483768813153,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,overall,Dice,67,2250,2250,0.6855446767496789,0.6526922011367333,0.7175693156959283,212,212,0.6855446767496789,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,overall,HD95_nonempty_mm,67,2250,2183,,,,207,212,22.427880425976564,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,overall,HD95_penalty_mm,67,2250,2250,31.17206954028473,27.011035581825837,35.631186848839064,212,212,31.17206954028473,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,small,Dice,36,750,750,0.6201092130649889,0.5716885320536801,0.6662743423757186,117,117,0.6201092130649889,complete
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,small,HD95_nonempty_mm,36,750,714,,,,108,117,24.94395831557321,not_estimable_on_all_expected_patients; see available mean/counts
+RealESRNet__kspace_rician_ALIGNED,RealESRNet__kspace_rician_ALIGNED,small,HD95_penalty_mm,36,750,750,41.48467975694937,32.188893577588,51.908030448686176,117,117,41.48467975694937,complete

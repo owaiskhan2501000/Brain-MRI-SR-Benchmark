@@ -1,0 +1,6 @@
+Figshare bootstrap unit: documented PID; equal patient weighting; 10,000 resamples, seed 2026 (Step 0's resamples; full-cohort contrasts equal Step 0's Table 2b).
+Paired tests: two-sided Wilcoxon; Holm over six methods separately within each arm and metric.
+CIs are percentile intervals, not multiplicity-adjusted. Sensitivity analyses are exploratory.
+Kaggle no-tumour: 426 slices; unknown patient IDs; cluster_id is only a pHash leakage proxy.
+Kaggle AS_CODED k-space is unaligned and not a replication of the corrected Figshare arm.
+Overlap is pHash-candidate derivation, not confirmed identity or evidence of independence.

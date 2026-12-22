@@ -1,0 +1,67 @@
+{
+  "run_id": "20261217T101210Z",
+  "complete": true,
+  "cells": {
+    "1": {
+      "status": "PASS",
+      "title": "T4 environment, immutable source and honest storage/session budget",
+      "seconds": 55.7
+    },
+    "2": {
+      "status": "PASS",
+      "title": "all750 HR, checkpoints, all2250 LR hashes and Bicubic score gates",
+      "seconds": 306.8
+    },
+    "3": {
+      "status": "PASS",
+      "title": "750 aligned tumour masks, physical spacing and frozen folds/terciles",
+      "seconds": 3.2
+    },
+    "4": {
+      "status": "PASS",
+      "title": "freeze task ImageNet sources and task identity; engine preflight on a few HR slices",
+      "seconds": 37.2
+    },
+    "5": {
+      "status": "PASS",
+      "title": "pin unchanged SR runners; verify/reuse Step 2A's six-model PNGs",
+      "seconds": 2.6
+    },
+    "6": {
+      "status": "PASS",
+      "title": "original7 \u00d7 all750 \u00d7 3 arms, resumable regenerated SR and full saved-score gate",
+      "seconds": 1.7
+    },
+    "7": {
+      "status": "PASS",
+      "title": "lesion-level fidelity, full slice rows and descriptive patient Table 5",
+      "seconds": 28.9
+    },
+    "8": {
+      "status": "PASS",
+      "title": "HR-trained segmentation15 and classifier15; OOF tests on HR + all39 SR conditions",
+      "seconds": 26.5
+    },
+    "9": {
+      "status": "PASS",
+      "title": "matched-domain segmentation90 + classifier90; test each on its own held-out domain",
+      "seconds": 39.4
+    },
+    "10": {
+      "status": "PASS",
+      "title": "complete OOF analysis, Table 6, classifier contrasts and draft Figures 5/6",
+      "seconds": 666.8
+    },
+    "11": {
+      "status": "PASS",
+      "title": "final integrity and STEP2C_SUMMARY.txt",
+      "seconds": 1056.8
+    }
+  },
+  "started_utc": "20261217T101210Z",
+  "regenerated_sr_chunks": {
+    "computed": 0,
+    "reused": 630,
+    "total": 630
+  }
+}

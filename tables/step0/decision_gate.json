@@ -1,0 +1,179 @@
+{
+  "rule": {
+    "endpoint": "head-mask PSNR, patient-level paired difference to bicubic interpolation, bootstrap 95% CI",
+    "gate_family": [
+      "EDSR",
+      "SwinIR"
+    ],
+    "reported_not_counted": [
+      "ESRGAN",
+      "Waifu2x"
+    ],
+    "reversal": "CI entirely > 0 in the bicubic arm and entirely < 0 in the aligned k-space arm"
+  },
+  "n_patients": 212,
+  "n_slices": 750,
+  "rician_sigma": 5.0,
+  "in_mask_snr_median_iqr": [
+    13.654800213248343,
+    12.087773221710712,
+    15.247744910647693
+  ],
+  "models": {
+    "EDSR": {
+      "bicubic_arm": {
+        "mean": 2.9944562294292103,
+        "ci95_lo": 2.926068496945076,
+        "ci95_hi": 3.065120115884917,
+        "p_holm": 9.301413835934262e-36
+      },
+      "kspace_aligned_arm": {
+        "mean": -2.354924823945084,
+        "ci95_lo": -2.3902397030842915,
+        "ci95_hi": -2.319078647384039,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": 0.07554810706346243,
+        "ci95_lo": 0.02304910537755236,
+        "ci95_hi": 0.12751784573408845,
+        "p_holm": 0.001794693637654329
+      },
+      "vs_interpolation_bicubic_arm": "above",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": true,
+      "reverses_in_blur": false
+    },
+    "SwinIR": {
+      "bicubic_arm": {
+        "mean": 3.1576135086616204,
+        "ci95_lo": 3.0791252128509425,
+        "ci95_hi": 3.237559389847893,
+        "p_holm": 9.301413835934262e-36
+      },
+      "kspace_aligned_arm": {
+        "mean": -2.8729345468219285,
+        "ci95_lo": -2.9162422474259486,
+        "ci95_hi": -2.829166898773557,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": -0.2232140160279862,
+        "ci95_lo": -0.2818679602408841,
+        "ci95_hi": -0.1648547386392662,
+        "p_holm": 9.174324233040461e-11
+      },
+      "vs_interpolation_bicubic_arm": "above",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": true,
+      "reverses_in_blur": true
+    },
+    "ESRGAN": {
+      "bicubic_arm": {
+        "mean": -0.7722462964986769,
+        "ci95_lo": -0.8957685643180883,
+        "ci95_hi": -0.6518542097020477,
+        "p_holm": 1.847601187570923e-21
+      },
+      "kspace_aligned_arm": {
+        "mean": -11.134051215050246,
+        "ci95_lo": -11.212612286069524,
+        "ci95_hi": -11.05383339347526,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": -6.805050942971566,
+        "ci95_lo": -6.929495811300139,
+        "ci95_hi": -6.682513286114263,
+        "p_holm": 9.301413835934262e-36
+      },
+      "vs_interpolation_bicubic_arm": "below",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": false,
+      "reverses_in_blur": false
+    },
+    "Waifu2x": {
+      "bicubic_arm": {
+        "mean": 2.30895893853327,
+        "ci95_lo": 2.252926976011634,
+        "ci95_hi": 2.3663865285762573,
+        "p_holm": 9.301413835934262e-36
+      },
+      "kspace_aligned_arm": {
+        "mean": -1.3794027628056287,
+        "ci95_lo": -1.4206609145535822,
+        "ci95_hi": -1.3377575186031307,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": 0.32360925460467604,
+        "ci95_lo": 0.2818714020852264,
+        "ci95_hi": 0.36476492503551483,
+        "p_holm": 6.372787903818522e-26
+      },
+      "vs_interpolation_bicubic_arm": "above",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": true,
+      "reverses_in_blur": false
+    },
+    "RealESRNet": {
+      "bicubic_arm": {
+        "mean": -1.7060031482381313,
+        "ci95_lo": -1.8940956294547167,
+        "ci95_hi": -1.5187032772110862,
+        "p_holm": 1.632778220092373e-33
+      },
+      "kspace_aligned_arm": {
+        "mean": -1.969455320535685,
+        "ci95_lo": -2.1108995249033677,
+        "ci95_hi": -1.826813601376029,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": -0.40031081032633437,
+        "ci95_lo": -0.55622556807367,
+        "ci95_hi": -0.24458195578894287,
+        "p_holm": 0.00014999018627032245
+      },
+      "vs_interpolation_bicubic_arm": "below",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": false,
+      "reverses_in_blur": false
+    },
+    "RealESRGAN": {
+      "bicubic_arm": {
+        "mean": -5.463949995532833,
+        "ci95_lo": -5.646507881582607,
+        "ci95_hi": -5.280179389002037,
+        "p_holm": 9.301413835934262e-36
+      },
+      "kspace_aligned_arm": {
+        "mean": -4.8512890733565275,
+        "ci95_lo": -4.980274511841278,
+        "ci95_hi": -4.721390193774753,
+        "p_holm": 9.301413835934262e-36
+      },
+      "blur_arm": {
+        "mean": -2.933557679878235,
+        "ci95_lo": -3.0931108169311825,
+        "ci95_hi": -2.7721900707559715,
+        "p_holm": 9.301413835934262e-36
+      },
+      "vs_interpolation_bicubic_arm": "below",
+      "vs_interpolation_kspace_aligned_arm": "below",
+      "reverses_in_kspace": false,
+      "reverses_in_blur": false
+    }
+  },
+  "verdict": "RANKING REVERSAL",
+  "models_that_reverse": [
+    "EDSR",
+    "SwinIR"
+  ],
+  "pairwise_reversals_among_all_21_method_pairs": {
+    "bicubic_vs_kspace_aligned": 10,
+    "bicubic_vs_blur": 6
+  },
+  "valid_for_paper": true,
+  "time": "2026-12-11 06:36:40 UTC"
+}

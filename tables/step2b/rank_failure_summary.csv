@@ -1,0 +1,7 @@
+cohort,degradation,cohort_kernel_tau_mean,cohort_kernel_tau_min,cohort_kernel_tau_defined,cohort_kernel_tau_total,cohort_kernel_rank_failures,cohort_kernel_tau_undefined,cohort_kernel_any_rank_failure
+figshare,bicubic,0.9413919413919413,0.846153846153846,7,7,0,0,False
+figshare,blur_rician,0.9194139194139191,0.7179487179487178,7,7,0,0,False
+figshare,kspace_rician_ALIGNED,0.9194139194139191,0.769230769230769,7,7,0,0,False
+ixi,bicubic,0.6593406593406591,0.33333333333333326,7,7,2,0,True
+ixi,blur_rician,0.586080586080586,0.23076923076923073,7,7,1,0,True
+ixi,kspace_rician_ALIGNED,0.7399267399267397,0.5897435897435896,7,7,0,0,False

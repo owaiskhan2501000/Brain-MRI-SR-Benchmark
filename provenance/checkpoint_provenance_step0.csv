@@ -1,0 +1,8 @@
+model,checkpoint_file,sha256,source_url,code
+Bicubic,none (Pillow 13.0.0 Image.BICUBIC),,,Pillow
+EDSR,edsr-base_pytorch_model_4x.pt,9302a679cf3e656a8aefd4ae7cfae4dd86ca60b2e1c50fbe9e06dde9767d32ad,https://huggingface.co/eugenesiow/edsr-base/resolve/d622f68a86f11af7c1c6add1a8fa3790a1173d97/pytorch_model_4x.pt,pip package super-image (eugenesiow)
+Waifu2x,waifu2x_upconv7_photo_scale2x.pth,c650dc16e851eabfc467fcb441a66d93efd3120f4cde175bad7815a950b1056d,nunif: python -m waifu2x.download_models -> waifu2x/pretrained_models/upconv_7/photo/scale2x.pth,https://github.com/nagadomi/nunif.git @ 45abf5eaa5f5a31ebfc93b6e0e1d6c57ed4b64ed
+SwinIR,001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth,129dc773ba2d4c07f3eb0bb116fbe692011b7cc072d9ca12797cd3748198610a,https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth,https://github.com/JingyunLiang/SwinIR.git @ 6545850fbf8df298df73d81f3e8cba638787c8bd
+ESRGAN,ESRGAN_SRx4_DF2KOST_official-ff704c30.pth,ff704c30ff560305e48ed1f4db895e525ab6bc81a46fafe80c0094a271c806d9,https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.1/ESRGAN_SRx4_DF2KOST_official-ff704c30.pth,https://github.com/xinntao/ESRGAN.git @ 73e9b634cf987f5996ac2dd33f4050922398a921
+RealESRNet,RealESRNet_x4plus.pth,a820b9bde89a874d7599d545567308ce6c128fc8754a53208eda016d40aa81df,https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.1/RealESRNet_x4plus.pth,https://github.com/xinntao/ESRGAN.git @ 73e9b634cf987f5996ac2dd33f4050922398a921
+RealESRGAN,RealESRGAN_x4plus.pth,4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1,https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth,https://github.com/xinntao/ESRGAN.git @ 73e9b634cf987f5996ac2dd33f4050922398a921

@@ -1,0 +1,10 @@
+{
+  "task": "seg",
+  "minutes_this_model": 3.3947060822333395,
+  "remaining_models": 0,
+  "projected_training_hours": 0.0,
+  "projected_90min_training_sessions": 0,
+  "measured_setup_minutes_this_session": 12.3595700621,
+  "projected_sessions_with_measured_setup": 0,
+  "caveat": "measured model incl final-weight write; startup-adjusted session estimate also shown; both exclude future evaluation/analysis and Drive variability"
+}

@@ -1,0 +1,350 @@
+[
+  {
+    "run_id": "20261212T140724Z",
+    "environment_sha256": "6791c0e039a015861b615271068cdb57b2d1feafda2256ee91e9dc9115ffb17c",
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "Pillow": "13.0.0",
+      "scikit-image": "0.25.2",
+      "lpips": "0.1.4",
+      "timm": "1.0.31",
+      "super-image": "0.2.0",
+      "huggingface-hub": "1.33.0",
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+    },
+    "preflight_max_abs": {
+      "BSRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "BSRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Bicubic": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 5.551115123125783e-17
+      },
+      "EDSR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "ESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 5.551115123125783e-17,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RRDB_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 9.71445146547012e-17
+      },
+      "RealESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RealESRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_GAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_S": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Waifu2x": {
+        "PSNR_mask": 0.0020519841938870798,
+        "SSIM_mask": 0.00011059499438248466,
+        "LPIPS": 0.0002480447292327326
+      }
+    }
+  },
+  {
+    "run_id": "20261213T020630Z",
+    "environment_sha256": "6791c0e039a015861b615271068cdb57b2d1feafda2256ee91e9dc9115ffb17c",
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "Pillow": "13.0.0",
+      "scikit-image": "0.25.2",
+      "lpips": "0.1.4",
+      "timm": "1.0.31",
+      "super-image": "0.2.0",
+      "huggingface-hub": "1.33.0",
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+    },
+    "preflight_max_abs": {
+      "BSRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "BSRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Bicubic": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 5.551115123125783e-17
+      },
+      "EDSR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "ESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 5.551115123125783e-17,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RRDB_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 9.71445146547012e-17
+      },
+      "RealESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RealESRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_GAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_S": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Waifu2x": {
+        "PSNR_mask": 0.003384183515180439,
+        "SSIM_mask": 7.565418339305907e-05,
+        "LPIPS": 0.0003750696778298257
+      }
+    }
+  },
+  {
+    "run_id": "20261213T050637Z",
+    "environment_sha256": "6791c0e039a015861b615271068cdb57b2d1feafda2256ee91e9dc9115ffb17c",
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "Pillow": "13.0.0",
+      "scikit-image": "0.25.2",
+      "lpips": "0.1.4",
+      "timm": "1.0.31",
+      "super-image": "0.2.0",
+      "huggingface-hub": "1.33.0",
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+    },
+    "preflight_max_abs": {
+      "BSRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "BSRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Bicubic": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 5.551115123125783e-17
+      },
+      "EDSR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "ESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 5.551115123125783e-17,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RRDB_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 9.71445146547012e-17
+      },
+      "RealESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RealESRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_GAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_S": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Waifu2x": {
+        "PSNR_mask": 0.00214751018451409,
+        "SSIM_mask": 8.510798664951302e-05,
+        "LPIPS": 0.0002107322216034352
+      }
+    }
+  },
+  {
+    "run_id": "20261214T144346Z",
+    "environment_sha256": "6791c0e039a015861b615271068cdb57b2d1feafda2256ee91e9dc9115ffb17c",
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "Pillow": "13.0.0",
+      "scikit-image": "0.25.2",
+      "lpips": "0.1.4",
+      "timm": "1.0.31",
+      "super-image": "0.2.0",
+      "huggingface-hub": "1.33.0",
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+    },
+    "preflight_max_abs": {
+      "BSRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "BSRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Bicubic": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 5.551115123125783e-17
+      },
+      "EDSR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "ESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 5.551115123125783e-17,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RRDB_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 9.71445146547012e-17
+      },
+      "RealESRGAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "RealESRNet": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_GAN": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_M_real_PSNR": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 0.0,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "SwinIR_S": {
+        "PSNR_mask": 7.105427357601002e-15,
+        "SSIM_mask": 1.1102230246251565e-16,
+        "LPIPS": 8.326672684688674e-17
+      },
+      "Waifu2x": {
+        "PSNR_mask": 0.0028323646447354633,
+        "SSIM_mask": 0.00015230588976888892,
+        "LPIPS": 0.00025963783264154605
+      }
+    }
+  }
+]

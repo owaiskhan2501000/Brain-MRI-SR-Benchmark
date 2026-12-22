@@ -1,0 +1,9 @@
+{
+  "dataset": "Kaggle Brain Tumor MRI Dataset (Nickparvar)",
+  "declared_version_doi": "10.34740/KAGGLE/DSV/2645886",
+  "verification": "Local files pinned individually by SHA-256 and checked against archived pHash. DOI attribution comes from the benchmark; no claim the original Kaggle zip was verified.",
+  "root": "/content/drive/MyDrive/Brain Tumor Dataset /Training",
+  "manifest_n": 1916,
+  "notumor_n": 426,
+  "patient_ids": "unavailable; cluster_id is not a clinical patient ID"
+}

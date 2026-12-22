@@ -1,0 +1,119 @@
+{
+  "benchmark": {
+    "repository": "owaiskhan2501000/Brain-MRI-SR-Benchmark",
+    "tag": "v3.0.2",
+    "commit": "93decf68fbcb9b82f31003be9ba1f7d3d1ee98bc"
+  },
+  "figshare": {
+    "article": 1512427,
+    "version": 8,
+    "doi": "10.6084/m9.figshare.1512427.v8",
+    "raw_slices": 3064
+  },
+  "kaggle": {
+    "declared_version_doi": "10.34740/KAGGLE/DSV/2645886",
+    "verified_local_manifest_files": 1916,
+    "original_download_archive_verified": false
+  },
+  "ixi": {
+    "url": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "snapshot_archive_sha256": "56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9",
+    "selection_sha256": "3c64b3b6dfe2d18a06a5235bd83fb5cd6e2552df606053d9070b2455d2db3b87",
+    "release_number": "not supplied by host; content-addressed snapshot"
+  },
+  "step0": {
+    "aligned_slice_table": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step0_kspace_fix/tables/kspace_aligned_per_image_metrics.csv",
+    "checkpoint_sha256": {
+      "ESRGAN": "ff704c30ff560305e48ed1f4db895e525ab6bc81a46fafe80c0094a271c806d9",
+      "RealESRNet": "a820b9bde89a874d7599d545567308ce6c128fc8754a53208eda016d40aa81df",
+      "RealESRGAN": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+      "SwinIR": "129dc773ba2d4c07f3eb0bb116fbe692011b7cc072d9ca12797cd3748198610a",
+      "EDSR": "9302a679cf3e656a8aefd4ae7cfae4dd86ca60b2e1c50fbe9e06dde9767d32ad",
+      "Waifu2x": "c650dc16e851eabfc467fcb441a66d93efd3120f4cde175bad7815a950b1056d"
+    },
+    "method_code": {
+      "ESRGAN": "https://github.com/xinntao/ESRGAN.git @ 73e9b634cf987f5996ac2dd33f4050922398a921",
+      "SwinIR": "https://github.com/JingyunLiang/SwinIR.git @ 6545850fbf8df298df73d81f3e8cba638787c8bd",
+      "nunif": "https://github.com/nagadomi/nunif.git @ 45abf5eaa5f5a31ebfc93b6e0e1d6c57ed4b64ed",
+      "EDSR": "pip package super-image, model eugenesiow/edsr-base; weights checked against the pinned checkpoint at load"
+    },
+    "notebook": "Step0_kspace_alignment_fix.ipynb: Cell 2 functions and Cell 5 runners reused"
+  },
+  "perceptual_weights": [
+    {
+      "path": "/root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth",
+      "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "bytes": 244408911
+    },
+    {
+      "path": "/usr/local/lib/python3.13/dist-packages/lpips/weights/v0.0/alex.pth",
+      "sha256": "18720f55913d0af89042f13faa7e536a6ce1444a0914e6db9461355ece1e8cd5",
+      "bytes": 5455
+    },
+    {
+      "path": "/usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth",
+      "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "bytes": 6009
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://codeload.github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark/tar.gz/93decf68fbcb9b82f31003be9ba1f7d3d1ee98bc",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/benchmark_source.tar.gz",
+      "bytes": 6144836,
+      "sha256": "66d002388d14c48ab4acc68eb4299bf4e1f2cbd73881704bedf683cee571d301",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/1512427/versions/8",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/figshare_v8_metadata.json",
+      "bytes": 4059,
+      "sha256": "e1f39cdbb88ef7f130ca47e870954dde06c009ea81055a8960a89d2546e27802",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/3381290",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/brainTumorDataPublic_1-766.zip",
+      "bytes": 214401279,
+      "sha256": "cdac0a7f4152cb34dd79b13543da96c37a6928ad8cb823e2662150b1a73ade54",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/3381293",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/brainTumorDataPublic_1533-2298.zip",
+      "bytes": 215563856,
+      "sha256": "612d9f506c55c54db5f2f38b6d50741ef97a6d7c32b3e1be76e789674a97aefb",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/3381302",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/brainTumorDataPublic_2299-3064.zip",
+      "bytes": 231679762,
+      "sha256": "9a673c55d139133cfbc57097bf155b5ac9f33684ee97f40bf2afba332d416a3a",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/3381296",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/brainTumorDataPublic_767-1532.zip",
+      "bytes": 217848429,
+      "sha256": "d18e896d14f7af791cdd3d9b9342f9f974742a06132effde5a5219209862b4ce",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://brain-development.org/ixi-dataset/",
+      "path": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi/sources/ixi_dataset_page.html",
+      "bytes": 29248,
+      "sha256": "9f5fa55906f6706b9efbdda1277800630942469c1ac3f8e6e474c1979117e911",
+      "retrieved_utc": "20261212T050921Z"
+    },
+    {
+      "url": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+      "path": "/content/step1_work/IXI-T1.tar",
+      "bytes": 4840816640,
+      "sha256": "56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9",
+      "retrieved_utc": "20261212T050921Z"
+    }
+  ],
+  "environment": "sources/environment.json",
+  "run_id": "20261212T050921Z"
+}

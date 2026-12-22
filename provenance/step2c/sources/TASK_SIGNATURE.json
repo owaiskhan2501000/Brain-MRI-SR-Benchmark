@@ -1,0 +1,186 @@
+{
+  "data": {
+    "pipeline": "86c2d3ace1a6bebc5376a64f4a00542b45100c8d167441ecb749131449ce8d5c",
+    "manifest": "6d80858ab03d1f9b5711ebbc69203eb3bd192d679ebe0343e615ff531b634043",
+    "hr": "cd697d35dbc5eb11b0d614345156eec814e6a80bd95ccba8a7a74d7a470aa115",
+    "scores_2a": "c97f793e70b58e2a1879d35bca4010999d47e67a1081954b02b4420bfee60efe",
+    "lr_2a": "8ed46cb7522b074690f46d6776e13146e6fbad3af95be5f4e39451dbf5c5ee33",
+    "checkpoints": {
+      "ESRGAN": "ff704c30ff560305e48ed1f4db895e525ab6bc81a46fafe80c0094a271c806d9",
+      "RealESRNet": "a820b9bde89a874d7599d545567308ce6c128fc8754a53208eda016d40aa81df",
+      "RealESRGAN": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+      "SwinIR": "129dc773ba2d4c07f3eb0bb116fbe692011b7cc072d9ca12797cd3748198610a",
+      "EDSR": "9302a679cf3e656a8aefd4ae7cfae4dd86ca60b2e1c50fbe9e06dde9767d32ad",
+      "Waifu2x": "c650dc16e851eabfc467fcb441a66d93efd3120f4cde175bad7815a950b1056d",
+      "RRDB_PSNR": "f372b59f22929e1bc83fa58d78215c96f976de3b2eaeee736da1b348913da6cc",
+      "BSRNet": "fa633d80ff4db5a546740ae8e3baebe925fc84d3c03e3e9002493acc5e88c3ec",
+      "BSRGAN": "5d505a0766160921e0388d76e1ddf08cb114303990f9080432bf2b1c988b1c54",
+      "SwinIR_M_real_PSNR": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "SwinIR_M_real_GAN": "b9afb61e65e04eb7f8aba5095d070bbe9af28df76acd0c9405aeb33b814bcfc6",
+      "SwinIR_S": "09fad24e32ae62722e1a055efde9921328f4137981bab0a42a4a3a806306c58e"
+    }
+  },
+  "masks": "cd41f0b0b7b8859c010d9122a2046eb2a7563ce61f2cbd6a420d35de8f8dc5e3",
+  "folds_sha256": "482f4aa35892c1bffc5d1e62f1068b1a9636fca81e7bfb8170ffde2880dc7f4a",
+  "terciles_sha256": "46c4763700189e6dbb73cda484cc40b09211ff0d0da2e141806ec19b54c21aa0",
+  "policy": {
+    "status": "prespecified here, before any task result exists",
+    "pipeline": "86c2d3ace1a6bebc5376a64f4a00542b45100c8d167441ecb749131449ce8d5c",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "folds": "5-fold StratifiedGroupKFold, shuffle=True, random_state=42, actual PID groups",
+    "segmentation": {
+      "architecture": "SMP U-Net ResNet34 ImageNet",
+      "smp": "0.5.0",
+      "epochs": 10,
+      "batch": 4,
+      "optimizer": "AdamW",
+      "lr": 0.0001,
+      "wd": 0.01,
+      "loss": "equal-weight Dice+BCE",
+      "amp": true,
+      "augment": "independent horizontal/vertical flips p=.5",
+      "dice_smooth": 1.0,
+      "decoder_channels": [
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "normalization": "ImageNet RGB mean/std after grayscale replication",
+      "threshold": 0.5,
+      "grid": "native, no resize"
+    },
+    "classifier": {
+      "architecture": "ImageNet ResNet18",
+      "epochs": 5,
+      "batch": 32,
+      "optimizer": "AdamW",
+      "lr": 0.0001,
+      "wd": 0.01,
+      "loss": "cross entropy",
+      "amp": false,
+      "augment": "none (existing paper recipe)",
+      "interpolation": "cv2.INTER_AREA 224x224",
+      "normalization": "replicated grayscale [-1,1]",
+      "train_background": "unmasked",
+      "patient_vote": "mean slice+seed probabilities; argmax, lowest class index on tie"
+    },
+    "regions": {
+      "border": 4,
+      "band_px": 5,
+      "min_pixels": 16,
+      "contrast_floor_raw": 1.0,
+      "head_containment_gate": 0.5,
+      "head_containment_reported_below": 0.95,
+      "insufficient": "retain row/count; no CI if any patient lacks valid slices"
+    },
+    "hd95": "pooled symmetric nearest 4-connected surface-pixel distances, scipy EDT with per-slice mm spacing",
+    "empty_prediction": "Dice 0, primary HD95 grid diagonal; secondary nonempty-only HD95 with explicit counts",
+    "spacing": "native/cropped .49mm assumed; resize scales each axis by source/target; 256-native uncertainty disclosed",
+    "terciles": "GT native-grid area mm2, all750, numpy linear quantiles 1/3 and2/3, ties go to lower bin",
+    "bootstrap": {
+      "n": 10000,
+      "seed": 2026,
+      "patient_order": "sorted strings",
+      "segmentation": "slice->patient->mean seeds->boot",
+      "classification": "pooled slices per seed; patient-cluster resampling all slices, seeds fixed"
+    },
+    "mcnemar": "exact two-sided patient votes; HR vs Bicubic Holm12 within arm/background; matched SR vs Bicubic Holm2 within arm/background; masked vs unmasked Holm46 across all regime/condition pairs",
+    "alignment": "accepted tiers in order: (1) pixel-exact; (2) max abs difference <=2 gray levels; (3) native grid only, Pearson r>=.98 and >=.01 above every other D4 orientation. All accepted candidates must give one identical mask and spacing; tier recorded per slice",
+    "resume": "final weights committed per fold/seed; one mid-model snapshot only at a planned session stop",
+    "environment": "package versions recorded per session and per model receipt; a change is disclosed, not a resume gate",
+    "selection": "final epoch only; no validation/test-based selection",
+    "regimes": [
+      "HR",
+      "Bicubic__kspace_rician_ALIGNED",
+      "RealESRNet__kspace_rician_ALIGNED",
+      "RealESRGAN__kspace_rician_ALIGNED",
+      "Bicubic__blur_rician",
+      "RealESRNet__blur_rician",
+      "RealESRGAN__blur_rician"
+    ],
+    "conditions": [
+      "HR",
+      "Bicubic__bicubic",
+      "EDSR__bicubic",
+      "Waifu2x__bicubic",
+      "SwinIR__bicubic",
+      "ESRGAN__bicubic",
+      "RealESRNet__bicubic",
+      "RealESRGAN__bicubic",
+      "RRDB_PSNR__bicubic",
+      "BSRNet__bicubic",
+      "BSRGAN__bicubic",
+      "SwinIR_M_real_PSNR__bicubic",
+      "SwinIR_M_real_GAN__bicubic",
+      "SwinIR_S__bicubic",
+      "Bicubic__kspace_rician_ALIGNED",
+      "EDSR__kspace_rician_ALIGNED",
+      "Waifu2x__kspace_rician_ALIGNED",
+      "SwinIR__kspace_rician_ALIGNED",
+      "ESRGAN__kspace_rician_ALIGNED",
+      "RealESRNet__kspace_rician_ALIGNED",
+      "RealESRGAN__kspace_rician_ALIGNED",
+      "RRDB_PSNR__kspace_rician_ALIGNED",
+      "BSRNet__kspace_rician_ALIGNED",
+      "BSRGAN__kspace_rician_ALIGNED",
+      "SwinIR_M_real_PSNR__kspace_rician_ALIGNED",
+      "SwinIR_M_real_GAN__kspace_rician_ALIGNED",
+      "SwinIR_S__kspace_rician_ALIGNED",
+      "Bicubic__blur_rician",
+      "EDSR__blur_rician",
+      "Waifu2x__blur_rician",
+      "SwinIR__blur_rician",
+      "ESRGAN__blur_rician",
+      "RealESRNet__blur_rician",
+      "RealESRGAN__blur_rician",
+      "RRDB_PSNR__blur_rician",
+      "BSRNet__blur_rician",
+      "BSRGAN__blur_rician",
+      "SwinIR_M_real_PSNR__blur_rician",
+      "SwinIR_M_real_GAN__blur_rician",
+      "SwinIR_S__blur_rician"
+    ]
+  },
+  "initial_weights": {
+    "seg": {
+      "repo": "smp-hub/resnet34.imagenet",
+      "revision": "7a57b34f723329ff020b3f8bc41771163c519d0c",
+      "file": "imagenet_resnet34.safetensors",
+      "sha256": "6549ccd46a2d20a0a74fca866cfc5c6f9b3672d468b0a92aa94a58545a61103e",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "input_range": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 1000
+      }
+    },
+    "cls": {
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "file": "resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+    }
+  }
+}

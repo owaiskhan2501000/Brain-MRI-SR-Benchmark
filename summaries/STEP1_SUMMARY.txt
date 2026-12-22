@@ -1,0 +1,106 @@
+STAGE 1 — STEP 1 SUMMARY / Discover Computer Vision
+RUN_ID : 20261212T050921Z
+GPU : Tesla T4
+BENCHMARK : v3.0.2 / 93decf68fbcb9b82f31003be9ba1f7d3d1ee98bc
+CELL 1 RESULT : PASS
+CELL 2 RESULT : PASS
+CELL 3 RESULT : PASS
+CELL 4 RESULT : PASS
+CELL 5 RESULT : PASS
+CELL 6 RESULT : PASS
+CELL 7 RESULT : PASS
+CELL 8 RESULT : PASS
+CELL 9 RESULT : PASS
+CELL 10 RESULT : PASS
+STEP 0 EQUIVALENCE : PASS — 750 legacy arms; aligned Bicubic PSNR/SSIM/LPIPS; 7-method saved slice/patient means; 6 checkpoint hashes (full SHA-256); 12-slice inference; Table 2b
+CODE : Cell 3 functions and Cell 7 method runners copied from Step0_kspace_alignment_fix.ipynb
+HR FINGERPRINT : cd697d35dbc5eb11 (Step 0: cd697d35dbc5eb11)
+PHANTOM SELF-TEST : (+2.00, -3.00) | (+1.50, +1.50) | (-0.01, -0.00) | 29.17 -> 38.13 dB | True
+  Step 0 printed  : (+2.00, -3.00) | (+1.50, +1.50) | (-0.01, -0.00) | 29.17 -> 38.13 dB | True
+ORIGINAL CODE vs ARCHIVE, max |Bicubic PSNR difference| over 750 slices, dB : bicubic 0.000000, blur_rician 0.000000, kspace_rician_AS_CODED 0.000000
+ALIGNED K-SPACE FUNCTION vs STEP 0 : EXACT; max per-slice |difference| PSNR 0.000000 dB, SSIM 0.0000000, LPIPS 0.0000000 (750 slices)
+STEP 0 METHOD CODE vs ARCHIVE, max |PSNR error| on Step 0's 12 slices, dB : Bicubic 0.00000, EDSR 0.00000, Waifu2x 0.00078, SwinIR 0.00000, ESRGAN 0.00000, RealESRNet 0.00000, RealESRGAN 0.00000
+  same 12 slices vs Step 0's own run, max |PSNR difference|, dB : 0.00065
+TABLE 2 vs STEP 0 TABLE 2b (54 contrasts, means and 95% CIs) : max |difference| 3.55e-15
+FIGSHARE : 3064/3064 native slices audited; v8; 750 saved HR slices reproduced pixel-for-pixel
+TABLE 2 : 750 slices / 212 documented patients / 3 arms / 7 methods / 10000 patient bootstraps (seed 2026, as Step 0)
+ARMS : bicubic, kspace_rician_ALIGNED, blur_rician
+STEP 0 VERDICT : RANKING REVERSAL retained (EDSR, SwinIR)
+OVERLAP : 1457/1916 Kaggle slices have a normal/mirror Figshare pHash candidate at Hamming <=6; not adjudicated identity
+INTERNAL KAGGLE MIRROR CANDIDATES : 512 unordered pairs at Hamming <=6
+TABLE S1 (threshold 6; normal / mirrored / either / mirror-only candidate slice counts):
+  glioma: 108 / 420 / 500 / 392 of 500
+  meningioma: 251 / 236 / 455 / 204 of 499
+  notumor: 18 / 12 / 25 / 7 of 426
+  pituitary: 274 / 216 / 477 / 203 of 491
+TABLE 2, FIGSHARE 212 patients, PSNR_mask minus Bicubic, dB [95% CI] (bicubic | kspace_ALIGNED | blur):
+  EDSR: +2.994 [+2.926,+3.065] | -2.355 [-2.390,-2.319] | +0.076 [+0.023,+0.128]
+  Waifu2x: +2.309 [+2.253,+2.366] | -1.379 [-1.421,-1.338] | +0.324 [+0.282,+0.365]
+  SwinIR: +3.158 [+3.079,+3.238] | -2.873 [-2.916,-2.829] | -0.223 [-0.282,-0.165]
+  ESRGAN: -0.772 [-0.896,-0.652] | -11.134 [-11.213,-11.054] | -6.805 [-6.929,-6.683]
+  RealESRNet: -1.706 [-1.894,-1.519] | -1.969 [-2.111,-1.827] | -0.400 [-0.556,-0.245]
+  RealESRGAN: -5.464 [-5.647,-5.280] | -4.851 [-4.980,-4.721] | -2.934 [-3.093,-2.772]
+PATIENT SENSITIVITY (whole-patient exclusions; non-estimable sets remain disclosed):
+  exclude_whole_patients_linked_to_Kaggle_hamming_le_0: 8 patients / 8 slices; estimable=True
+  exclude_whole_patients_linked_to_Kaggle_hamming_le_2: 7 patients / 7 slices; estimable=True
+  exclude_whole_patients_linked_to_Kaggle_hamming_le_4: 7 patients / 7 slices; estimable=True
+  exclude_whole_patients_linked_to_Kaggle_hamming_le_6: 6 patients / 6 slices; estimable=True
+  leave_out_class_glioma: 133 patients / 500 slices; estimable=True
+  leave_out_class_meningioma: 139 patients / 500 slices; estimable=True
+  leave_out_class_pituitary: 152 patients / 500 slices; estimable=True
+TABLE S2, KAGGLE 426 no-tumour SLICES, mean PSNR_mask, dB (bicubic | kspace AS_CODED, unaligned | blur):
+  Bicubic: 21.91 | 18.63 | 20.61
+  EDSR: 25.05 | 16.74 | 21.67
+  Waifu2x: 24.33 | 17.30 | 21.61
+  SwinIR: 25.36 | 16.55 | 21.68
+  ESRGAN: 22.27 | 13.25 | 18.45
+  RealESRNet: 22.33 | 17.80 | 21.86
+  RealESRGAN: 20.18 | 16.67 | 20.04
+TABLE S2 : Kaggle 426 no-tumour slices; true patient count UNKNOWN; descriptive + cluster sensitivity only
+KAGGLE K-SPACE : historical AS_CODED / unaligned; not substituted for aligned Figshare scores
+IXI : 150 unique nominally healthy subjects; 50 Guys / 50 HH / 50 IOP; selected by ID before scoring
+IXI EXTRACTION : 2 native-acquisition-plane slices/subject; center crop/pad 256x256; no reorientation/resampling
+IXI OUTPUTS : 300 HR + 900 LR + 6300 SR PNGs; 6300 slice rows; 3150 patient rows
+REGISTRATION : PASS — absolute 95% CI bound for each population mean axis <0.05 HR px; NOT a claim that every noisy slice is <0.05 px
+  bicubic / noiseless: dy=+0.0035 [+0.0007,+0.0062], dx=-0.0018 [-0.0047,+0.0010], slice p95 max-axis=0.050; n slices >=0.05=22/300
+  bicubic / noisy: dy=+0.0035 [+0.0007,+0.0062], dx=-0.0018 [-0.0047,+0.0010], slice p95 max-axis=0.050; n slices >=0.05=22/300
+  blur_rician / noiseless: dy=+0.0023 [+0.0003,+0.0043], dx=-0.0038 [-0.0061,-0.0014], slice p95 max-axis=0.040; n slices >=0.05=7/300
+  blur_rician / noisy: dy=+0.0019 [-0.0005,+0.0042], dx=-0.0098 [-0.0124,-0.0070], slice p95 max-axis=0.050; n slices >=0.05=17/300
+  kspace_rician_ALIGNED / noiseless: dy=+0.0040 [+0.0014,+0.0065], dx=+0.0030 [+0.0003,+0.0057], slice p95 max-axis=0.050; n slices >=0.05=21/300
+  kspace_rician_ALIGNED / noisy: dy=+0.0049 [+0.0021,+0.0076], dx=+0.0012 [-0.0017,+0.0041], slice p95 max-axis=0.060; n slices >=0.05=34/300
+IXI PATIENT PSNR_mask mean [95% CI], dB:
+  bicubic / Bicubic: 21.172 [20.979,21.370]
+  bicubic / EDSR: 23.900 [23.584,24.227]
+  bicubic / Waifu2x: 23.303 [23.017,23.602]
+  bicubic / SwinIR: 24.169 [23.834,24.513]
+  bicubic / ESRGAN: 20.222 [19.792,20.662]
+  bicubic / RealESRNet: 21.544 [21.238,21.856]
+  bicubic / RealESRGAN: 18.572 [18.207,18.942]
+  blur_rician / Bicubic: 20.137 [19.972,20.307]
+  blur_rician / EDSR: 21.352 [21.159,21.552]
+  blur_rician / Waifu2x: 21.187 [21.004,21.376]
+  blur_rician / SwinIR: 21.435 [21.244,21.628]
+  blur_rician / ESRGAN: 18.457 [18.382,18.533]
+  blur_rician / RealESRNet: 20.981 [20.702,21.268]
+  blur_rician / RealESRGAN: 18.822 [18.510,19.142]
+  kspace_rician_ALIGNED / Bicubic: 21.219 [21.030,21.415]
+  kspace_rician_ALIGNED / EDSR: 20.617 [20.391,20.851]
+  kspace_rician_ALIGNED / Waifu2x: 21.348 [21.135,21.571]
+  kspace_rician_ALIGNED / SwinIR: 20.320 [20.076,20.569]
+  kspace_rician_ALIGNED / ESRGAN: 13.228 [13.020,13.441]
+  kspace_rician_ALIGNED / RealESRNet: 20.812 [20.528,21.105]
+  kspace_rician_ALIGNED / RealESRGAN: 18.191 [17.864,18.526]
+IXI 150 subjects, PSNR_mask minus Bicubic, dB [95% CI] (bicubic | kspace_ALIGNED | blur):
+  EDSR: +2.728 [+2.584,+2.877] | -0.602 [-0.664,-0.538] | +1.215 [+1.179,+1.253]
+  Waifu2x: +2.131 [+2.021,+2.246] | +0.129 [+0.081,+0.179] | +1.050 [+1.024,+1.078]
+  SwinIR: +2.997 [+2.830,+3.164] | -0.900 [-0.977,-0.820] | +1.298 [+1.261,+1.335]
+  ESRGAN: -0.950 [-1.207,-0.693] | -7.991 [-8.046,-7.936] | -1.680 [-1.790,-1.572]
+  RealESRNet: +0.372 [+0.220,+0.523] | -0.407 [-0.542,-0.274] | +0.844 [+0.702,+0.988]
+  RealESRGAN: -2.600 [-2.814,-2.388] | -3.029 [-3.204,-2.853] | -1.315 [-1.496,-1.134]
+IXI, aligned k-space, gate family below Bicubic (whole 95% CI under 0) : EDSR, SwinIR
+SOURCE PINNING : SOURCE_PINS.json; full lists; selected-volume/header hashes; 7562 file SHA-256 inventory entries
+IXI ARCHIVE SHA-256 : 56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9
+IXI SELECTION SHA-256 : 3c64b3b6dfe2d18a06a5235bd83fb5cd6e2552df606053d9070b2455d2db3b87
+LIMITS : pHash candidates require review; Kaggle clinical patient IDs unavailable; original Kaggle distribution not authenticated; IXI host has no immutable release number; nominal health not individually verified; timing depends on downloads/I/O/GPU.
+OUTPUT FOLDER : /content/drive/MyDrive/BrainMRI_SR_Resubmission/step1_overlap_ixi
+STEP 1 COMPLETE : YES

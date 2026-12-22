@@ -1,0 +1,5 @@
+threshold,unordered_mirror_candidate_pairs,mirror_only_pairs,unique_slices_in_pairs,cross_class_pairs
+0,152,152,304,1
+2,203,203,392,2
+4,300,300,513,9
+6,512,512,734,61

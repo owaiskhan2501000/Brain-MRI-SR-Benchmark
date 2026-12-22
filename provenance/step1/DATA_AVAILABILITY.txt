@@ -1,0 +1,8 @@
+DATA AVAILABILITY — Stage 1 Step 1 / Discover Computer Vision
+Benchmark: owaiskhan2501000/Brain-MRI-SR-Benchmark, v3.0.2, commit 93decf68fbcb9b82f31003be9ba1f7d3d1ee98bc.
+Figshare: Cheng et al., article 1512427 v8, 10.6084/m9.figshare.1512427.v8; four official native archives.
+Kaggle: benchmark attribution 10.34740/KAGGLE/DSV/2645886; individual local manifest files verified by archived pHash and SHA-256. The original Kaggle archive/version was not independently authenticated.
+IXI T1: https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar; no upstream release version supplied; SHA-256 56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9.
+Prospectively selected 150-subject file list SHA-256: 3c64b3b6dfe2d18a06a5235bd83fb5cd6e2552df606053d9070b2455d2db3b87.
+See sources/SOURCE_PINS.json, input file lists, selected-volume hashes/headers, output SHA256SUMS.csv, and pip_freeze.txt for exact content and software pins. The output checksum inventory excludes itself, the changing RUN_STATUS.json, and STEP1_SUMMARY.txt; their hashes are in FINAL_RECEIPT.json.
+Record host terms/licences before redistribution. Local hash pinning is not permission to redistribute medical images. No new data-licence or patient-consent claim is made here.

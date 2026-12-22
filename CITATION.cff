@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Brain-MRI-SR-Benchmark: Multi-degradation, leakage-controlled evaluation pipeline for off-the-shelf brain MRI super-resolution"
-message: "If you use this software or benchmark results, please cite it using the metadata below."
+title: "Brain-MRI-SR-Benchmark: sampling-grid-aligned, patient-level evaluation of off-the-shelf brain MRI super-resolution"
+message: "If you use this software or benchmark results, please cite it using the metadata below. Results of v3.x are superseded by v4.0.0."
 type: software
-version: 3.0.1
-date-released: 2026-12-05
-doi: 10.5281/zenodo.23447803
+version: 4.0.0
+date-released: 2026-12-22   # set to the day the v4.0.0 release is published
+doi: 10.5281/zenodo.23447803   # concept DOI: always resolves to the latest archived version
 url: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
 repository-code: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
 license: MIT
@@ -21,6 +21,8 @@ keywords:
   - brain-mri
   - super-resolution
   - degradation-mismatch
-  - factorial-ablation
-  - data-leakage
-  - perception-distortion-tradeoff
+  - rician-noise
+  - k-space
+  - benchmark
+  - patient-level-evaluation
+  - dataset-provenance

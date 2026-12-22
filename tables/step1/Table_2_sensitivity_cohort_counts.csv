@@ -1,0 +1,8 @@
+analysis,remaining_patients,remaining_slices,excluded_evaluation_patients,estimable
+exclude_whole_patients_linked_to_Kaggle_hamming_le_0,8,8,204,True
+exclude_whole_patients_linked_to_Kaggle_hamming_le_2,7,7,205,True
+exclude_whole_patients_linked_to_Kaggle_hamming_le_4,7,7,205,True
+exclude_whole_patients_linked_to_Kaggle_hamming_le_6,6,6,206,True
+leave_out_class_glioma,133,500,79,True
+leave_out_class_meningioma,139,500,73,True
+leave_out_class_pituitary,152,500,60,True

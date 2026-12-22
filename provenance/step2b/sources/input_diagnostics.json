@@ -1,0 +1,2275 @@
+{
+  "files": 7566,
+  "png_examples": [
+    "ixi/HR/IXI002_Guys_slice1.png",
+    "ixi/HR/IXI002_Guys_slice2.png",
+    "ixi/HR/IXI012_HH_slice1.png",
+    "ixi/HR/IXI012_HH_slice2.png",
+    "ixi/HR/IXI013_HH_slice1.png",
+    "ixi/HR/IXI013_HH_slice2.png",
+    "ixi/HR/IXI014_HH_slice1.png",
+    "ixi/HR/IXI014_HH_slice2.png",
+    "ixi/HR/IXI015_HH_slice1.png",
+    "ixi/HR/IXI015_HH_slice2.png",
+    "ixi/HR/IXI016_Guys_slice1.png",
+    "ixi/HR/IXI016_Guys_slice2.png",
+    "ixi/HR/IXI017_Guys_slice1.png",
+    "ixi/HR/IXI017_Guys_slice2.png",
+    "ixi/HR/IXI019_Guys_slice1.png",
+    "ixi/HR/IXI019_Guys_slice2.png",
+    "ixi/HR/IXI020_Guys_slice1.png",
+    "ixi/HR/IXI020_Guys_slice2.png",
+    "ixi/HR/IXI021_Guys_slice1.png",
+    "ixi/HR/IXI021_Guys_slice2.png",
+    "ixi/HR/IXI022_Guys_slice1.png",
+    "ixi/HR/IXI022_Guys_slice2.png",
+    "ixi/HR/IXI023_Guys_slice1.png",
+    "ixi/HR/IXI023_Guys_slice2.png",
+    "ixi/HR/IXI024_Guys_slice1.png",
+    "ixi/HR/IXI024_Guys_slice2.png",
+    "ixi/HR/IXI025_Guys_slice1.png",
+    "ixi/HR/IXI025_Guys_slice2.png",
+    "ixi/HR/IXI026_Guys_slice1.png",
+    "ixi/HR/IXI026_Guys_slice2.png",
+    "ixi/HR/IXI027_Guys_slice1.png",
+    "ixi/HR/IXI027_Guys_slice2.png",
+    "ixi/HR/IXI028_Guys_slice1.png",
+    "ixi/HR/IXI028_Guys_slice2.png",
+    "ixi/HR/IXI029_Guys_slice1.png",
+    "ixi/HR/IXI029_Guys_slice2.png",
+    "ixi/HR/IXI030_Guys_slice1.png",
+    "ixi/HR/IXI030_Guys_slice2.png",
+    "ixi/HR/IXI031_Guys_slice1.png",
+    "ixi/HR/IXI031_Guys_slice2.png",
+    "ixi/HR/IXI033_HH_slice1.png",
+    "ixi/HR/IXI033_HH_slice2.png",
+    "ixi/HR/IXI034_HH_slice1.png",
+    "ixi/HR/IXI034_HH_slice2.png",
+    "ixi/HR/IXI035_IOP_slice1.png",
+    "ixi/HR/IXI035_IOP_slice2.png",
+    "ixi/HR/IXI036_Guys_slice1.png",
+    "ixi/HR/IXI036_Guys_slice2.png",
+    "ixi/HR/IXI037_Guys_slice1.png",
+    "ixi/HR/IXI037_Guys_slice2.png",
+    "ixi/HR/IXI038_Guys_slice1.png",
+    "ixi/HR/IXI038_Guys_slice2.png",
+    "ixi/HR/IXI039_HH_slice1.png",
+    "ixi/HR/IXI039_HH_slice2.png",
+    "ixi/HR/IXI040_Guys_slice1.png",
+    "ixi/HR/IXI040_Guys_slice2.png",
+    "ixi/HR/IXI041_Guys_slice1.png",
+    "ixi/HR/IXI041_Guys_slice2.png",
+    "ixi/HR/IXI042_Guys_slice1.png",
+    "ixi/HR/IXI042_Guys_slice2.png"
+  ],
+  "png_folders": {
+    "ixi/HR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/Bicubic": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/EDSR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/ESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/LR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/RealESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/RealESRNet": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/SwinIR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/bicubic/Waifu2x": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/Bicubic": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/EDSR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/ESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/LR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/RealESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/RealESRNet": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/SwinIR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/blur_rician/Waifu2x": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/Bicubic": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/EDSR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/ESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/LR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/RealESRGAN": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/RealESRNet": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/SwinIR": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    },
+    "ixi/kspace_rician_ALIGNED/Waifu2x": {
+      "count": 300,
+      "first": "IXI002_Guys_slice1.png"
+    }
+  },
+  "zip_members": {
+    "sources/brainTumorDataPublic_1-766.zip": {
+      "png_count": 0,
+      "examples": []
+    },
+    "sources/brainTumorDataPublic_1533-2298.zip": {
+      "png_count": 0,
+      "examples": []
+    },
+    "sources/brainTumorDataPublic_2299-3064.zip": {
+      "png_count": 0,
+      "examples": []
+    },
+    "sources/brainTumorDataPublic_767-1532.zip": {
+      "png_count": 0,
+      "examples": []
+    }
+  },
+  "csv_headers": [
+    {
+      "path": "SHA256SUMS.csv",
+      "rows": 7562,
+      "columns": [
+        "relative_path",
+        "bytes",
+        "sha256"
+      ]
+    },
+    {
+      "path": "audit/figshare_kaggle_all_candidate_links.csv",
+      "rows": 3650,
+      "columns": [
+        "kaggle_id",
+        "kaggle_class",
+        "kaggle_source",
+        "figshare_raw_id",
+        "figshare_patient",
+        "figshare_class",
+        "hamming_normal",
+        "hamming_mirror",
+        "hamming_min",
+        "class_agrees"
+      ]
+    },
+    {
+      "path": "audit/kaggle_internal_mirror_pairs.csv",
+      "rows": 512,
+      "columns": [
+        "id_a",
+        "id_b",
+        "class_a",
+        "class_b",
+        "normal_distance",
+        "mirror_distance",
+        "mirror_only_at_6"
+      ]
+    },
+    {
+      "path": "audit/kaggle_nearest_figshare.csv",
+      "rows": 1916,
+      "columns": [
+        "id",
+        "min_normal",
+        "min_mirror",
+        "candidate_derived"
+      ]
+    },
+    {
+      "path": "ixi/ixi_patient_level.csv",
+      "rows": 3150,
+      "columns": [
+        "patient",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS",
+        "site"
+      ]
+    },
+    {
+      "path": "ixi/ixi_slice_level_6300.csv",
+      "rows": 6300,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/registration_per_slice.csv",
+      "rows": 1800,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "arm",
+        "kind",
+        "dy",
+        "dx",
+        "seed"
+      ]
+    },
+    {
+      "path": "ixi/registration_summary.csv",
+      "rows": 6,
+      "columns": [
+        "arm",
+        "kind",
+        "n_patients",
+        "p95_slice_max_abs_axis_px",
+        "max_slice_abs_axis_px",
+        "slice_count_ge_0_05_px",
+        "dy_mean",
+        "dy_ci95_low",
+        "dy_ci95_high",
+        "dx_mean",
+        "dx_ci95_low",
+        "dx_ci95_high",
+        "registration_population_CI_lt_0_05_PASS"
+      ]
+    },
+    {
+      "path": "ixi/selected_150_before_scoring.csv",
+      "rows": 150,
+      "columns": [
+        "member",
+        "subject_id",
+        "site",
+        "acquisition_id",
+        "bytes"
+      ]
+    },
+    {
+      "path": "ixi/slice_manifest_300.csv",
+      "rows": 300,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "slice_axis",
+        "slice_index",
+        "source_member",
+        "native_plane_shape",
+        "crop_top",
+        "crop_left",
+        "pad_y",
+        "pad_x",
+        "sha256",
+        "pixel_sha256"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_Bicubic.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_EDSR.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_ESRGAN.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_RealESRGAN.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_RealESRNet.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_SwinIR.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "ixi/slice_scores_Waifu2x.csv",
+      "rows": 900,
+      "columns": [
+        "id",
+        "patient",
+        "site",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "regression/model_regression_12.csv",
+      "rows": 84,
+      "columns": [
+        "id",
+        "model",
+        "PSNR_recomputed",
+        "PSNR_archived",
+        "error_dB"
+      ]
+    },
+    {
+      "path": "regression/regenerated_bicubic_scores.csv",
+      "rows": 3000,
+      "columns": [
+        "id",
+        "degradation",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    },
+    {
+      "path": "regression/step0_aligned_slice_scores.csv",
+      "rows": 5250,
+      "columns": [
+        "id",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS",
+        "degradation"
+      ]
+    },
+    {
+      "path": "sources/IXI_T1_full_archive_filelist.csv",
+      "rows": 581,
+      "columns": [
+        "member",
+        "subject_id",
+        "site",
+        "acquisition_id",
+        "bytes"
+      ]
+    },
+    {
+      "path": "sources/figshare_full_3064_filelist.csv",
+      "rows": 3064,
+      "columns": [
+        "raw_id",
+        "source_zip",
+        "archive_member",
+        "extracted_mat_filename",
+        "patient",
+        "class",
+        "height",
+        "width",
+        "mat_sha256",
+        "pixel_sha256",
+        "phash",
+        "phash_mirror"
+      ]
+    },
+    {
+      "path": "sources/figshare_sample_hr_sha256.csv",
+      "rows": 750,
+      "columns": [
+        "id",
+        "path",
+        "sha256",
+        "pixel_sha256"
+      ]
+    },
+    {
+      "path": "sources/kaggle_manifest_sources_sha256.csv",
+      "rows": 1916,
+      "columns": [
+        "id",
+        "class",
+        "cluster_id",
+        "source_file",
+        "phash",
+        "hr_h",
+        "hr_w",
+        "path",
+        "sha256",
+        "pixel_sha256",
+        "phash_mirror"
+      ]
+    },
+    {
+      "path": "sources/perceptual_weights_sha256.csv",
+      "rows": 3,
+      "columns": [
+        "path",
+        "sha256",
+        "bytes"
+      ]
+    },
+    {
+      "path": "sources/step0_inventory_sha256.csv",
+      "rows": 39,
+      "columns": [
+        "path",
+        "bytes",
+        "sha256"
+      ]
+    },
+    {
+      "path": "tables/IXI_patient_means_CI.csv",
+      "rows": 63,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean",
+        "ci95_low",
+        "ci95_high"
+      ]
+    },
+    {
+      "path": "tables/IXI_patient_paired_contrasts.csv",
+      "rows": 54,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean_difference_vs_Bicubic",
+        "ci95_low",
+        "ci95_high",
+        "better_fraction",
+        "p_wilcoxon",
+        "p_holm_six_methods_within_arm_metric"
+      ]
+    },
+    {
+      "path": "tables/IXI_per_site_patient_CI.csv",
+      "rows": 189,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean",
+        "ci95_low",
+        "ci95_high",
+        "site"
+      ]
+    },
+    {
+      "path": "tables/IXI_site_stratified_patient_CI.csv",
+      "rows": 63,
+      "columns": [
+        "degradation",
+        "model",
+        "metric",
+        "mean",
+        "ci95_low",
+        "ci95_high",
+        "bootstrap"
+      ]
+    },
+    {
+      "path": "tables/Kaggle_no_tumour_archived_slice_scores.csv",
+      "rows": 8946,
+      "columns": [
+        "id",
+        "class",
+        "cluster_id",
+        "degradation",
+        "model",
+        "PSNR_full",
+        "PSNR_mask",
+        "SSIM_full",
+        "SSIM_mask",
+        "LPIPS",
+        "bg_fraction"
+      ]
+    },
+    {
+      "path": "tables/Table_2_paired_contrasts.csv",
+      "rows": 54,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean_difference_vs_Bicubic",
+        "ci95_low",
+        "ci95_high",
+        "better_fraction",
+        "p_wilcoxon",
+        "p_holm_six_methods_within_arm_metric"
+      ]
+    },
+    {
+      "path": "tables/Table_2_patient_means_CI.csv",
+      "rows": 63,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean",
+        "ci95_low",
+        "ci95_high"
+      ]
+    },
+    {
+      "path": "tables/Table_2_sensitivity_cohort_counts.csv",
+      "rows": 7,
+      "columns": [
+        "analysis",
+        "remaining_patients",
+        "remaining_slices",
+        "excluded_evaluation_patients",
+        "estimable"
+      ]
+    },
+    {
+      "path": "tables/Table_2_sensitivity_contrasts.csv",
+      "rows": 378,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean_difference_vs_Bicubic",
+        "ci95_low",
+        "ci95_high",
+        "better_fraction",
+        "p_wilcoxon",
+        "p_holm_six_methods_within_arm_metric"
+      ]
+    },
+    {
+      "path": "tables/Table_2_sensitivity_means.csv",
+      "rows": 441,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean",
+        "ci95_low",
+        "ci95_high"
+      ]
+    },
+    {
+      "path": "tables/Table_S1_internal_mirrors.csv",
+      "rows": 4,
+      "columns": [
+        "threshold",
+        "unordered_mirror_candidate_pairs",
+        "mirror_only_pairs",
+        "unique_slices_in_pairs",
+        "cross_class_pairs"
+      ]
+    },
+    {
+      "path": "tables/Table_S1_overlap.csv",
+      "rows": 16,
+      "columns": [
+        "threshold",
+        "kaggle_class",
+        "kaggle_manifest_slices",
+        "normal_candidate_derived_slices",
+        "mirrored_candidate_derived_slices",
+        "either_candidate_derived_slices",
+        "mirror_only_candidate_derived_slices",
+        "unique_linked_figshare_slices",
+        "unique_linked_figshare_patients",
+        "class_discordant_candidate_links"
+      ]
+    },
+    {
+      "path": "tables/Table_S2_Kaggle_426_no_tumour_descriptive.csv",
+      "rows": 21,
+      "columns": [
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS",
+        "n_slices",
+        "n_true_patients",
+        "interpretation"
+      ]
+    },
+    {
+      "path": "tables/Table_S2_Kaggle_cluster_paired_sensitivity.csv",
+      "rows": 54,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean_difference_vs_Bicubic",
+        "ci95_low",
+        "ci95_high",
+        "better_fraction",
+        "p_wilcoxon",
+        "p_holm_six_methods_within_arm_metric"
+      ]
+    },
+    {
+      "path": "tables/Table_S2_Kaggle_cluster_sensitivity.csv",
+      "rows": 63,
+      "columns": [
+        "analysis",
+        "unit",
+        "degradation",
+        "model",
+        "metric",
+        "n_units",
+        "mean",
+        "ci95_low",
+        "ci95_high"
+      ]
+    },
+    {
+      "path": "tables/figshare_patient_level.csv",
+      "rows": 4452,
+      "columns": [
+        "patient",
+        "degradation",
+        "model",
+        "PSNR_mask",
+        "SSIM_mask",
+        "LPIPS"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "path": "ixi/HR/IXI002_Guys_slice1.png",
+      "subject": "IXI002",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI002_Guys_slice2.png",
+      "subject": "IXI002",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI012_HH_slice1.png",
+      "subject": "IXI012",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI012_HH_slice2.png",
+      "subject": "IXI012",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI013_HH_slice1.png",
+      "subject": "IXI013",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI013_HH_slice2.png",
+      "subject": "IXI013",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI014_HH_slice1.png",
+      "subject": "IXI014",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI014_HH_slice2.png",
+      "subject": "IXI014",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI015_HH_slice1.png",
+      "subject": "IXI015",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI015_HH_slice2.png",
+      "subject": "IXI015",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI016_Guys_slice1.png",
+      "subject": "IXI016",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI016_Guys_slice2.png",
+      "subject": "IXI016",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI017_Guys_slice1.png",
+      "subject": "IXI017",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI017_Guys_slice2.png",
+      "subject": "IXI017",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI019_Guys_slice1.png",
+      "subject": "IXI019",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI019_Guys_slice2.png",
+      "subject": "IXI019",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI020_Guys_slice1.png",
+      "subject": "IXI020",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI020_Guys_slice2.png",
+      "subject": "IXI020",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI021_Guys_slice1.png",
+      "subject": "IXI021",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI021_Guys_slice2.png",
+      "subject": "IXI021",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI022_Guys_slice1.png",
+      "subject": "IXI022",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI022_Guys_slice2.png",
+      "subject": "IXI022",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI023_Guys_slice1.png",
+      "subject": "IXI023",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI023_Guys_slice2.png",
+      "subject": "IXI023",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI024_Guys_slice1.png",
+      "subject": "IXI024",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI024_Guys_slice2.png",
+      "subject": "IXI024",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI025_Guys_slice1.png",
+      "subject": "IXI025",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI025_Guys_slice2.png",
+      "subject": "IXI025",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI026_Guys_slice1.png",
+      "subject": "IXI026",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI026_Guys_slice2.png",
+      "subject": "IXI026",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI027_Guys_slice1.png",
+      "subject": "IXI027",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI027_Guys_slice2.png",
+      "subject": "IXI027",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI028_Guys_slice1.png",
+      "subject": "IXI028",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI028_Guys_slice2.png",
+      "subject": "IXI028",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI029_Guys_slice1.png",
+      "subject": "IXI029",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI029_Guys_slice2.png",
+      "subject": "IXI029",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI030_Guys_slice1.png",
+      "subject": "IXI030",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI030_Guys_slice2.png",
+      "subject": "IXI030",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI031_Guys_slice1.png",
+      "subject": "IXI031",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI031_Guys_slice2.png",
+      "subject": "IXI031",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI033_HH_slice1.png",
+      "subject": "IXI033",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI033_HH_slice2.png",
+      "subject": "IXI033",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI034_HH_slice1.png",
+      "subject": "IXI034",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI034_HH_slice2.png",
+      "subject": "IXI034",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI035_IOP_slice1.png",
+      "subject": "IXI035",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI035_IOP_slice2.png",
+      "subject": "IXI035",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI036_Guys_slice1.png",
+      "subject": "IXI036",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI036_Guys_slice2.png",
+      "subject": "IXI036",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI037_Guys_slice1.png",
+      "subject": "IXI037",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI037_Guys_slice2.png",
+      "subject": "IXI037",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI038_Guys_slice1.png",
+      "subject": "IXI038",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI038_Guys_slice2.png",
+      "subject": "IXI038",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI039_HH_slice1.png",
+      "subject": "IXI039",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI039_HH_slice2.png",
+      "subject": "IXI039",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI040_Guys_slice1.png",
+      "subject": "IXI040",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI040_Guys_slice2.png",
+      "subject": "IXI040",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI041_Guys_slice1.png",
+      "subject": "IXI041",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI041_Guys_slice2.png",
+      "subject": "IXI041",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI042_Guys_slice1.png",
+      "subject": "IXI042",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI042_Guys_slice2.png",
+      "subject": "IXI042",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI043_Guys_slice1.png",
+      "subject": "IXI043",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI043_Guys_slice2.png",
+      "subject": "IXI043",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI044_Guys_slice1.png",
+      "subject": "IXI044",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI044_Guys_slice2.png",
+      "subject": "IXI044",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI045_Guys_slice1.png",
+      "subject": "IXI045",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI045_Guys_slice2.png",
+      "subject": "IXI045",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI046_Guys_slice1.png",
+      "subject": "IXI046",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI046_Guys_slice2.png",
+      "subject": "IXI046",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI048_HH_slice1.png",
+      "subject": "IXI048",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI048_HH_slice2.png",
+      "subject": "IXI048",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI049_HH_slice1.png",
+      "subject": "IXI049",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI049_HH_slice2.png",
+      "subject": "IXI049",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI050_Guys_slice1.png",
+      "subject": "IXI050",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI050_Guys_slice2.png",
+      "subject": "IXI050",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI051_HH_slice1.png",
+      "subject": "IXI051",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI051_HH_slice2.png",
+      "subject": "IXI051",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI052_HH_slice1.png",
+      "subject": "IXI052",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI052_HH_slice2.png",
+      "subject": "IXI052",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI053_Guys_slice1.png",
+      "subject": "IXI053",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI053_Guys_slice2.png",
+      "subject": "IXI053",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI054_Guys_slice1.png",
+      "subject": "IXI054",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI054_Guys_slice2.png",
+      "subject": "IXI054",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI055_Guys_slice1.png",
+      "subject": "IXI055",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI055_Guys_slice2.png",
+      "subject": "IXI055",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI056_HH_slice1.png",
+      "subject": "IXI056",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI056_HH_slice2.png",
+      "subject": "IXI056",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI057_HH_slice1.png",
+      "subject": "IXI057",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI057_HH_slice2.png",
+      "subject": "IXI057",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI058_Guys_slice1.png",
+      "subject": "IXI058",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI058_Guys_slice2.png",
+      "subject": "IXI058",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI059_HH_slice1.png",
+      "subject": "IXI059",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI059_HH_slice2.png",
+      "subject": "IXI059",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI060_Guys_slice1.png",
+      "subject": "IXI060",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI060_Guys_slice2.png",
+      "subject": "IXI060",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI061_Guys_slice1.png",
+      "subject": "IXI061",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI061_Guys_slice2.png",
+      "subject": "IXI061",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI062_Guys_slice1.png",
+      "subject": "IXI062",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI062_Guys_slice2.png",
+      "subject": "IXI062",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI063_Guys_slice1.png",
+      "subject": "IXI063",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI063_Guys_slice2.png",
+      "subject": "IXI063",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI064_Guys_slice1.png",
+      "subject": "IXI064",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI064_Guys_slice2.png",
+      "subject": "IXI064",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI065_Guys_slice1.png",
+      "subject": "IXI065",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI065_Guys_slice2.png",
+      "subject": "IXI065",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI066_Guys_slice1.png",
+      "subject": "IXI066",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI066_Guys_slice2.png",
+      "subject": "IXI066",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI067_HH_slice1.png",
+      "subject": "IXI067",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI067_HH_slice2.png",
+      "subject": "IXI067",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI068_Guys_slice1.png",
+      "subject": "IXI068",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI068_Guys_slice2.png",
+      "subject": "IXI068",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI069_Guys_slice1.png",
+      "subject": "IXI069",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI069_Guys_slice2.png",
+      "subject": "IXI069",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI070_Guys_slice1.png",
+      "subject": "IXI070",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI070_Guys_slice2.png",
+      "subject": "IXI070",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI071_Guys_slice1.png",
+      "subject": "IXI071",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI071_Guys_slice2.png",
+      "subject": "IXI071",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI072_HH_slice1.png",
+      "subject": "IXI072",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI072_HH_slice2.png",
+      "subject": "IXI072",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI073_Guys_slice1.png",
+      "subject": "IXI073",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI073_Guys_slice2.png",
+      "subject": "IXI073",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI074_Guys_slice1.png",
+      "subject": "IXI074",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI074_Guys_slice2.png",
+      "subject": "IXI074",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI075_Guys_slice1.png",
+      "subject": "IXI075",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI075_Guys_slice2.png",
+      "subject": "IXI075",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI076_Guys_slice1.png",
+      "subject": "IXI076",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI076_Guys_slice2.png",
+      "subject": "IXI076",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI077_Guys_slice1.png",
+      "subject": "IXI077",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI077_Guys_slice2.png",
+      "subject": "IXI077",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI078_Guys_slice1.png",
+      "subject": "IXI078",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI078_Guys_slice2.png",
+      "subject": "IXI078",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI079_HH_slice1.png",
+      "subject": "IXI079",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI079_HH_slice2.png",
+      "subject": "IXI079",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI080_HH_slice1.png",
+      "subject": "IXI080",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI080_HH_slice2.png",
+      "subject": "IXI080",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI081_Guys_slice1.png",
+      "subject": "IXI081",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI081_Guys_slice2.png",
+      "subject": "IXI081",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI083_HH_slice1.png",
+      "subject": "IXI083",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI083_HH_slice2.png",
+      "subject": "IXI083",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI084_Guys_slice1.png",
+      "subject": "IXI084",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI084_Guys_slice2.png",
+      "subject": "IXI084",
+      "site": "GUYS"
+    },
+    {
+      "path": "ixi/HR/IXI092_HH_slice1.png",
+      "subject": "IXI092",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI092_HH_slice2.png",
+      "subject": "IXI092",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI093_HH_slice1.png",
+      "subject": "IXI093",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI093_HH_slice2.png",
+      "subject": "IXI093",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI094_HH_slice1.png",
+      "subject": "IXI094",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI094_HH_slice2.png",
+      "subject": "IXI094",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI095_HH_slice1.png",
+      "subject": "IXI095",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI095_HH_slice2.png",
+      "subject": "IXI095",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI096_HH_slice1.png",
+      "subject": "IXI096",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI096_HH_slice2.png",
+      "subject": "IXI096",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI097_HH_slice1.png",
+      "subject": "IXI097",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI097_HH_slice2.png",
+      "subject": "IXI097",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI102_HH_slice1.png",
+      "subject": "IXI102",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI102_HH_slice2.png",
+      "subject": "IXI102",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI104_HH_slice1.png",
+      "subject": "IXI104",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI104_HH_slice2.png",
+      "subject": "IXI104",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI105_HH_slice1.png",
+      "subject": "IXI105",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI105_HH_slice2.png",
+      "subject": "IXI105",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI126_HH_slice1.png",
+      "subject": "IXI126",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI126_HH_slice2.png",
+      "subject": "IXI126",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI127_HH_slice1.png",
+      "subject": "IXI127",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI127_HH_slice2.png",
+      "subject": "IXI127",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI128_HH_slice1.png",
+      "subject": "IXI128",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI128_HH_slice2.png",
+      "subject": "IXI128",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI130_HH_slice1.png",
+      "subject": "IXI130",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI130_HH_slice2.png",
+      "subject": "IXI130",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI131_HH_slice1.png",
+      "subject": "IXI131",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI131_HH_slice2.png",
+      "subject": "IXI131",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI132_HH_slice1.png",
+      "subject": "IXI132",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI132_HH_slice2.png",
+      "subject": "IXI132",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI136_HH_slice1.png",
+      "subject": "IXI136",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI136_HH_slice2.png",
+      "subject": "IXI136",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI137_HH_slice1.png",
+      "subject": "IXI137",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI137_HH_slice2.png",
+      "subject": "IXI137",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI146_HH_slice1.png",
+      "subject": "IXI146",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI146_HH_slice2.png",
+      "subject": "IXI146",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI148_HH_slice1.png",
+      "subject": "IXI148",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI148_HH_slice2.png",
+      "subject": "IXI148",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI150_HH_slice1.png",
+      "subject": "IXI150",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI150_HH_slice2.png",
+      "subject": "IXI150",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI159_HH_slice1.png",
+      "subject": "IXI159",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI159_HH_slice2.png",
+      "subject": "IXI159",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI160_HH_slice1.png",
+      "subject": "IXI160",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI160_HH_slice2.png",
+      "subject": "IXI160",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI161_HH_slice1.png",
+      "subject": "IXI161",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI161_HH_slice2.png",
+      "subject": "IXI161",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI162_HH_slice1.png",
+      "subject": "IXI162",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI162_HH_slice2.png",
+      "subject": "IXI162",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI163_HH_slice1.png",
+      "subject": "IXI163",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI163_HH_slice2.png",
+      "subject": "IXI163",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI165_HH_slice1.png",
+      "subject": "IXI165",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI165_HH_slice2.png",
+      "subject": "IXI165",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI167_HH_slice1.png",
+      "subject": "IXI167",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI167_HH_slice2.png",
+      "subject": "IXI167",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI168_HH_slice1.png",
+      "subject": "IXI168",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI168_HH_slice2.png",
+      "subject": "IXI168",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI173_HH_slice1.png",
+      "subject": "IXI173",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI173_HH_slice2.png",
+      "subject": "IXI173",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI174_HH_slice1.png",
+      "subject": "IXI174",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI174_HH_slice2.png",
+      "subject": "IXI174",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI175_HH_slice1.png",
+      "subject": "IXI175",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI175_HH_slice2.png",
+      "subject": "IXI175",
+      "site": "HH"
+    },
+    {
+      "path": "ixi/HR/IXI230_IOP_slice1.png",
+      "subject": "IXI230",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI230_IOP_slice2.png",
+      "subject": "IXI230",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI231_IOP_slice1.png",
+      "subject": "IXI231",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI231_IOP_slice2.png",
+      "subject": "IXI231",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI232_IOP_slice1.png",
+      "subject": "IXI232",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI232_IOP_slice2.png",
+      "subject": "IXI232",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI233_IOP_slice1.png",
+      "subject": "IXI233",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI233_IOP_slice2.png",
+      "subject": "IXI233",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI234_IOP_slice1.png",
+      "subject": "IXI234",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI234_IOP_slice2.png",
+      "subject": "IXI234",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI238_IOP_slice1.png",
+      "subject": "IXI238",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI238_IOP_slice2.png",
+      "subject": "IXI238",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI290_IOP_slice1.png",
+      "subject": "IXI290",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI290_IOP_slice2.png",
+      "subject": "IXI290",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI291_IOP_slice1.png",
+      "subject": "IXI291",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI291_IOP_slice2.png",
+      "subject": "IXI291",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI292_IOP_slice1.png",
+      "subject": "IXI292",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI292_IOP_slice2.png",
+      "subject": "IXI292",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI293_IOP_slice1.png",
+      "subject": "IXI293",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI293_IOP_slice2.png",
+      "subject": "IXI293",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI294_IOP_slice1.png",
+      "subject": "IXI294",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI294_IOP_slice2.png",
+      "subject": "IXI294",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI303_IOP_slice1.png",
+      "subject": "IXI303",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI303_IOP_slice2.png",
+      "subject": "IXI303",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI305_IOP_slice1.png",
+      "subject": "IXI305",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI305_IOP_slice2.png",
+      "subject": "IXI305",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI306_IOP_slice1.png",
+      "subject": "IXI306",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI306_IOP_slice2.png",
+      "subject": "IXI306",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI307_IOP_slice1.png",
+      "subject": "IXI307",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI307_IOP_slice2.png",
+      "subject": "IXI307",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI309_IOP_slice1.png",
+      "subject": "IXI309",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI309_IOP_slice2.png",
+      "subject": "IXI309",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI310_IOP_slice1.png",
+      "subject": "IXI310",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI310_IOP_slice2.png",
+      "subject": "IXI310",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI314_IOP_slice1.png",
+      "subject": "IXI314",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI314_IOP_slice2.png",
+      "subject": "IXI314",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI315_IOP_slice1.png",
+      "subject": "IXI315",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI315_IOP_slice2.png",
+      "subject": "IXI315",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI322_IOP_slice1.png",
+      "subject": "IXI322",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI322_IOP_slice2.png",
+      "subject": "IXI322",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI331_IOP_slice1.png",
+      "subject": "IXI331",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI331_IOP_slice2.png",
+      "subject": "IXI331",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI332_IOP_slice1.png",
+      "subject": "IXI332",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI332_IOP_slice2.png",
+      "subject": "IXI332",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI333_IOP_slice1.png",
+      "subject": "IXI333",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI333_IOP_slice2.png",
+      "subject": "IXI333",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI337_IOP_slice1.png",
+      "subject": "IXI337",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI337_IOP_slice2.png",
+      "subject": "IXI337",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI340_IOP_slice1.png",
+      "subject": "IXI340",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI340_IOP_slice2.png",
+      "subject": "IXI340",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI345_IOP_slice1.png",
+      "subject": "IXI345",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI345_IOP_slice2.png",
+      "subject": "IXI345",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI347_IOP_slice1.png",
+      "subject": "IXI347",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI347_IOP_slice2.png",
+      "subject": "IXI347",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI371_IOP_slice1.png",
+      "subject": "IXI371",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI371_IOP_slice2.png",
+      "subject": "IXI371",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI372_IOP_slice1.png",
+      "subject": "IXI372",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI372_IOP_slice2.png",
+      "subject": "IXI372",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI373_IOP_slice1.png",
+      "subject": "IXI373",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI373_IOP_slice2.png",
+      "subject": "IXI373",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI378_IOP_slice1.png",
+      "subject": "IXI378",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI378_IOP_slice2.png",
+      "subject": "IXI378",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI382_IOP_slice1.png",
+      "subject": "IXI382",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI382_IOP_slice2.png",
+      "subject": "IXI382",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI388_IOP_slice1.png",
+      "subject": "IXI388",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI388_IOP_slice2.png",
+      "subject": "IXI388",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI395_IOP_slice1.png",
+      "subject": "IXI395",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI395_IOP_slice2.png",
+      "subject": "IXI395",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI423_IOP_slice1.png",
+      "subject": "IXI423",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI423_IOP_slice2.png",
+      "subject": "IXI423",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI424_IOP_slice1.png",
+      "subject": "IXI424",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI424_IOP_slice2.png",
+      "subject": "IXI424",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI425_IOP_slice1.png",
+      "subject": "IXI425",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI425_IOP_slice2.png",
+      "subject": "IXI425",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI426_IOP_slice1.png",
+      "subject": "IXI426",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI426_IOP_slice2.png",
+      "subject": "IXI426",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI427_IOP_slice1.png",
+      "subject": "IXI427",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI427_IOP_slice2.png",
+      "subject": "IXI427",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI430_IOP_slice1.png",
+      "subject": "IXI430",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI430_IOP_slice2.png",
+      "subject": "IXI430",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI433_IOP_slice1.png",
+      "subject": "IXI433",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI433_IOP_slice2.png",
+      "subject": "IXI433",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI434_IOP_slice1.png",
+      "subject": "IXI434",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI434_IOP_slice2.png",
+      "subject": "IXI434",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI435_IOP_slice1.png",
+      "subject": "IXI435",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI435_IOP_slice2.png",
+      "subject": "IXI435",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI442_IOP_slice1.png",
+      "subject": "IXI442",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI442_IOP_slice2.png",
+      "subject": "IXI442",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI462_IOP_slice1.png",
+      "subject": "IXI462",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI462_IOP_slice2.png",
+      "subject": "IXI462",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI463_IOP_slice1.png",
+      "subject": "IXI463",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI463_IOP_slice2.png",
+      "subject": "IXI463",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI464_IOP_slice1.png",
+      "subject": "IXI464",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI464_IOP_slice2.png",
+      "subject": "IXI464",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI469_IOP_slice1.png",
+      "subject": "IXI469",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI469_IOP_slice2.png",
+      "subject": "IXI469",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI470_IOP_slice1.png",
+      "subject": "IXI470",
+      "site": "IOP"
+    },
+    {
+      "path": "ixi/HR/IXI470_IOP_slice2.png",
+      "subject": "IXI470",
+      "site": "IOP"
+    }
+  ]
+}

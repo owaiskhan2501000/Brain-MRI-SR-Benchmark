@@ -1,0 +1,57 @@
+{
+  "data": {
+    "pipeline": "86c2d3ace1a6bebc5376a64f4a00542b45100c8d167441ecb749131449ce8d5c",
+    "manifest": "6d80858ab03d1f9b5711ebbc69203eb3bd192d679ebe0343e615ff531b634043",
+    "hr": "cd697d35dbc5eb11b0d614345156eec814e6a80bd95ccba8a7a74d7a470aa115",
+    "scores_2a": "c97f793e70b58e2a1879d35bca4010999d47e67a1081954b02b4420bfee60efe",
+    "lr_2a": "8ed46cb7522b074690f46d6776e13146e6fbad3af95be5f4e39451dbf5c5ee33",
+    "checkpoints": {
+      "ESRGAN": "ff704c30ff560305e48ed1f4db895e525ab6bc81a46fafe80c0094a271c806d9",
+      "RealESRNet": "a820b9bde89a874d7599d545567308ce6c128fc8754a53208eda016d40aa81df",
+      "RealESRGAN": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+      "SwinIR": "129dc773ba2d4c07f3eb0bb116fbe692011b7cc072d9ca12797cd3748198610a",
+      "EDSR": "9302a679cf3e656a8aefd4ae7cfae4dd86ca60b2e1c50fbe9e06dde9767d32ad",
+      "Waifu2x": "c650dc16e851eabfc467fcb441a66d93efd3120f4cde175bad7815a950b1056d",
+      "RRDB_PSNR": "f372b59f22929e1bc83fa58d78215c96f976de3b2eaeee736da1b348913da6cc",
+      "BSRNet": "fa633d80ff4db5a546740ae8e3baebe925fc84d3c03e3e9002493acc5e88c3ec",
+      "BSRGAN": "5d505a0766160921e0388d76e1ddf08cb114303990f9080432bf2b1c988b1c54",
+      "SwinIR_M_real_PSNR": "1fd8fed99684bd271db55563e4906d36459cf535446820053f7a1081d4781dc5",
+      "SwinIR_M_real_GAN": "b9afb61e65e04eb7f8aba5095d070bbe9af28df76acd0c9405aeb33b814bcfc6",
+      "SwinIR_S": "09fad24e32ae62722e1a055efde9921328f4137981bab0a42a4a3a806306c58e"
+    }
+  },
+  "loaders": [
+    {
+      "repository": "https://github.com/xinntao/ESRGAN.git",
+      "commit": "73e9b634cf987f5996ac2dd33f4050922398a921",
+      "files_sha256": "78b90b6d56a35d511fa0270703f517ddfa800adb8c8c56617f6d28f8b41d7858"
+    },
+    {
+      "repository": "https://github.com/JingyunLiang/SwinIR.git",
+      "commit": "6545850fbf8df298df73d81f3e8cba638787c8bd",
+      "files_sha256": "7c62ca265a1e90c16238034eaa6c6ed6a9c785c12c3bacf6b59c66f2d83b0c0e"
+    },
+    {
+      "repository": "https://github.com/nagadomi/nunif.git",
+      "commit": "45abf5eaa5f5a31ebfc93b6e0e1d6c57ed4b64ed",
+      "files_sha256": "336dd8bb2d7edf4281af98f222e25fb8c6ccd1b7e92bb54ef07d41d5284cb93e"
+    },
+    {
+      "module": "EdsrModel",
+      "sha256": "09838f9157bdc8801644bc0639a28f5fc7145e52c06363d528077038f9b58bd0"
+    },
+    {
+      "module": "EdsrConfig",
+      "sha256": "117ea541328024be60254bfbf5246709714a1b813b046d4a5134cbd0551bf417"
+    },
+    {
+      "module": "ImageLoader",
+      "sha256": "63f538ecd83132b04f453df554cb6bc28148f50c9d23d42ec03949c28d2a6f9c"
+    }
+  ],
+  "lpips": [
+    "18720f55913d0af89042f13faa7e536a6ce1444a0914e6db9461355ece1e8cd5",
+    "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+  ]
+}

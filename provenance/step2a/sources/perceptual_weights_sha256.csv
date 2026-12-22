@@ -1,0 +1,4 @@
+path,sha256,bytes
+/root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth,7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02,244408911
+/usr/local/lib/python3.13/dist-packages/lpips/weights/v0.0/alex.pth,18720f55913d0af89042f13faa7e536a6ce1444a0914e6db9461355ece1e8cd5,5455
+/usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth,df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0,6009

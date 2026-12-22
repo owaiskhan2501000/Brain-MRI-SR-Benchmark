@@ -24,7 +24,12 @@ desktop.ini
 *.nii.gz
 *.zip
 *.tar.gz
+*.npz
 raw_data/
+chunks/
+sr_chunks/
+sr_png/
+checkpoints/
 datasets/
 hr_images/
 lr_images/

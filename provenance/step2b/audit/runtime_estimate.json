@@ -1,0 +1,7 @@
+{
+  "preflight_extrapolated_hours": 10.127365136320813,
+  "ceiling_hours": 10.127365136320813,
+  "networks": 91224,
+  "score_rows": 98826,
+  "caveat": "ceiling: one model load per 36 images, 512-px slices only; Drive variability not included"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "root": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/figshare",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/data/figshare",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/BrainMRI_SR_Resubmission/raw/figshare",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/Brain_MRI_External_Val",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/SR_Benchmark_v3/external_val",
+    "exists": true,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/brain_tumor_dataset",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/drive/MyDrive/BrainTumorDataPublic",
+    "exists": false,
+    "candidates": 0
+  },
+  {
+    "root": "/content/Brain_MRI_External_Val",
+    "exists": false,
+    "candidates": 0
+  }
+]
