@@ -1,0 +1,22 @@
+name: Verify release files
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Check run summaries and headline numbers
+        run: python scripts/verify_v4_summaries.py
+      - name: Check shipped files against the runs' SHA-256 inventories
+        run: python scripts/verify_provenance.py

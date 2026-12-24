@@ -2,7 +2,7 @@
 
 ### Sampling-Grid Alignment, Held-Out SNR Crossover Prediction, and Lesion-Level Task Impact
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23447803.svg)](https://doi.org/10.5281/zenodo.23447803)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25512778.svg)](https://doi.org/10.5281/zenodo.25512778)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-blue.svg)](https://www.python.org/)
 
@@ -49,9 +49,9 @@ All values are patient-level means with 95% bootstrap intervals (10,000 resample
 | :--- | :--- |
 | **The reversal survives alignment** (Figshare, 212 patients, head-mask PSNR minus bicubic interpolation) | EDSR: +2.994 dB [+2.926, +3.065] on clean bicubic inputs, −2.355 dB [−2.390, −2.319] in the aligned k-space arm at σ = 5 (median in-mask SNR 13.7). SwinIR-M: +3.158 dB [+3.079, +3.238] and −2.873 dB [−2.916, −2.829]. |
 | **It replicates on IXI** (150 subjects) | EDSR: +2.728 dB and −0.602 dB [−0.664, −0.538]. SwinIR-M: +2.997 dB and −0.900 dB [−0.977, −0.820]. |
-| **Pretraining degradation changes sign; loss and backbone do not** | All five matched pretraining contrasts reverse in the aligned k-space arm (for example BSRGAN − ESRGAN: −2.564 dB clean, +8.731 dB noisy). All four adversarial-vs-L1 contrasts are negative in every arm. SwinIR-M vs SwinIR-S on clean inputs: +0.010 dB [−0.010, +0.029]. |
+| **Pretraining-degradation contrasts change sign and loss contrasts do not; backbone depends on the pair** | All five matched pretraining contrasts reverse in the aligned k-space arm (for example BSRGAN − ESRGAN: −2.564 dB clean, +8.731 dB noisy). All four adversarial-vs-L1 contrasts are negative in every arm. Three of the four backbone contrasts are also negative in every arm, but SwinIR-M − EDSR changes sign: +0.163 dB (bicubic), −0.518 dB (aligned k-space), −0.299 dB (blur). The capacity contrast SwinIR-M − SwinIR-S is +0.010 dB [−0.010, +0.029] on clean inputs, −0.387 dB in the aligned k-space arm and −0.292 dB in the blur arm. |
 | **Only one checkpoint beats interpolation in all three arms** | BSRNet: +0.299, +0.200 and +1.211 dB (bicubic, aligned k-space, blur). |
-| **Crossovers are predictable within a cohort, not across cohorts** | A two-parameter error model (zero-noise error + noise gain) fitted on 60 patients classifies pairwise crossover events with accuracy 0.9231 / 0.8974 / 0.8718 on 152 held-out Figshare patients (bicubic / k-space / blur) and 0.6795 / 0.6538 / 0.6795 on IXI without recalibration. 61 of 78 model × cohort × kernel cells fail the prespecified error criteria; the failures are reported, not hidden. |
+| **Crossovers are predictable within a cohort, not across cohorts** | A two-parameter error model (zero-noise error + noise gain) fitted on 60 patients classifies pairwise crossover events with accuracy 0.9231 / 0.8974 / 0.8718 on 152 held-out Figshare patients (bicubic / k-space / blur) and 0.6795 / 0.6538 / 0.6795 on IXI without recalibration. On IXI in the aligned k-space arm, the 0.6538 accuracy is below the 0.8333 obtained by always predicting "no crossover" (only 13 of 78 pairs cross): the transferred model finds 10 of those 13 but raises 24 false alarms. The other five cohort × kernel settings beat their majority-class baseline. 61 of 78 model × cohort × kernel cells fail the prespecified error criteria; the failures are reported, not hidden. |
 | **Retraining recovers most of the task loss** | Segmentation Dice in the aligned k-space arm: 0.5927 (HR-trained model on interpolated LR) → 0.6508 [0.6163, 0.6846] (trained on interpolated LR); HR reference 0.6951 [0.6627, 0.7262]. Classification accuracy: 73.64% → 87.29% [83.02, 91.03]; HR reference 89.02% [84.95, 92.55]. |
 | **Never use a bicubic-trained GAN on noisy MRI** | ESRGAN: −11.134 dB against interpolation in the aligned k-space arm; HR-trained segmentation Dice 0.0257 on its output. |
 
@@ -149,11 +149,11 @@ To reproduce, run the notebooks in `notebooks/` in order (Step 0 → 1 → 2A �
   title        = {{Brain-MRI-SR-Benchmark} v4.0.0: sampling-grid-aligned, patient-level evaluation of off-the-shelf brain {MRI} super-resolution},
   howpublished = {Zenodo},
   year         = {2026},
-  doi          = {10.5281/zenodo.23447803}
+  doi          = {10.5281/zenodo.25512778}
 }
 ```
 
-`10.5281/zenodo.23447803` is the concept DOI: it always resolves to the latest archived version. The DOI of each single version, v4.0.0 included, is listed on the Zenodo record page.
+`10.5281/zenodo.25512778` is the DOI of version v4.0.0, the release these results come from.
 
 ## Use of AI tools
 

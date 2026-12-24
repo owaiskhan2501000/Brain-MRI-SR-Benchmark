@@ -3,8 +3,8 @@ title: "Brain-MRI-SR-Benchmark: sampling-grid-aligned, patient-level evaluation 
 message: "If you use this software or benchmark results, please cite it using the metadata below. Results of v3.x are superseded by v4.0.0."
 type: software
 version: 4.0.0
-date-released: 2026-12-22   # set to the day the v4.0.0 release is published
-doi: 10.5281/zenodo.23447803   # concept DOI: always resolves to the latest archived version
+date-released: 2026-12-22
+doi: 10.5281/zenodo.25512778
 url: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
 repository-code: "https://github.com/owaiskhan2501000/Brain-MRI-SR-Benchmark"
 license: MIT
@@ -13,6 +13,7 @@ authors:
     given-names: Mohammad
     affiliation: "Department of Computer Science, Abbottabad University of Science and Technology, Abbottabad, Pakistan"
     email: owaiskhan2501000@gmail.com
+    orcid: "https://orcid.org/0009-0005-2319-3284"
   - family-names: Owais
     given-names: Muhammad
     affiliation: "Faculty of Systems Design, Tokyo Metropolitan University, Tokyo, Japan"
